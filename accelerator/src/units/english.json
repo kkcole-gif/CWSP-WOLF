@@ -477,14 +477,36 @@
    "glitch": "The department's public account of the statement describes moving past moral panic and prohibition, while one of the two paragraphs it offers instructors is a prohibition enforced through the plagiarism policy. Both options route AI through academic integrity, so an undocumented use and a factual error in generated text fall under the sanction for copying."
   },
   {
-   "inst": "Purdue, Illinois Urbana-Champaign, Maryland, UC Davis, Virginia Tech, Michigan State, Minnesota",
+   "inst": "Purdue University",
+   "unit": "Introductory Composition and Professional Writing",
+   "doc": "Syllabus checklist and boilerplate library",
+   "date": "Fall 2025",
+   "url": "https://cla.purdue.edu/academic/english/icap/docs_images/syllabus-checklist-fall-2025-0813.pdf",
+   "peer": "NC State peer, land-grant",
+   "governs": "Every first-year composition and professional writing syllabus",
+   "says": "Every syllabus addresses generative AI beside the integrity policy, using program boilerplate. Instructors are told not to ban generative AI and to help students use it critically, while the boilerplate warns students of a possible integrity report for writing produced largely by generative AI.",
+   "glitch": "The program forbids instructors to ban the tool and tells students that heavy use is reportable, so the line between critical use and a violation sits in the word largely, which no document defines."
+  },
+  {
+   "inst": "Michigan State University",
+   "unit": "First-Year Writing (WRA 101)",
+   "doc": "Syllabus template and sample syllabus",
+   "date": "template AY 2025–26, sample syllabus October 2026",
+   "url": "https://cdn.casl.cal.msu.edu/uploads/sites/2/sites/45/2026/10/WRA-101-Sample-Syllabus.pdf",
+   "peer": "NC State peer, land-grant",
+   "governs": "Every WRA 101 section",
+   "says": "Asks every instructor to carry a GenAI literacy statement with default permitted uses (brainstorming, outlining, feedback, grammar) and prohibited uses (writing drafts, sentences, or papers, completing group work or peer review). States that choosing whether to use a generative AI tool is up to the individual, and no student is required to enter information into an AI system.",
+   "glitch": "The template protects a student's choice not to use AI while listing feedback among the default permitted uses, so a student who declines the tool needs a source of feedback the template does not name."
+  },
+  {
+   "inst": "Virginia Tech, Illinois Urbana-Champaign, Maryland, Minnesota",
    "unit": "English departments and writing programs",
    "doc": "No unit-level AI policy found",
-   "date": "Checked November 10, 2026",
-   "url": "https://www.purdue.edu/innovativelearning/teaching/module-category/generative-ai/",
+   "date": "searched November 19 to 23, 2026",
+   "url": "https://github.com/kkcole-gif/ai-governance-census/blob/main/data/supplement_departments_log.csv",
    "peer": "NC State peers",
    "governs": "",
-   "says": "Silent at the unit level. Each campus leaves AI policy to the instructor through syllabus guidance. Minnesota's first-year writing program, by its directors' account, expects every section to state its policy and discuss AI with students, without a common policy.",
+   "says": "No unit-level AI document was located in the English departments or writing programs at these four peers. Each campus leaves AI policy to the instructor through syllabus guidance. Minnesota's first-year writing program, by its directors' account, expects every section to state its policy and discuss AI with students, without a common policy.",
    "glitch": "The departments whose faculty write the field's scholarship on AI and writing have left the policy to the syllabus, where the reasons a program holds in common are written once per course."
   },
   {

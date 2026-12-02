@@ -38,8 +38,8 @@
   "analyze": "The structural question is the field's home ground: whose data, labor, energy, and interests the tool carries into a student's analysis, and what a generated synthesis leaves out of an account of a sociotechnical system. The proposed STS 214 unit on AI's material and systemic dimensions places this analysis in the curriculum as content. The Accelerator asks the unit to apply the same analysis to its own assignments.",
   "decide": "The operative question is which acts are the judgment the STS degree certifies, and what the program says about a tool supplying the surface of those acts. For each outcome the Lab records the decision and the reason the program gives for it, counting refusal with a reason as a decision."
  },
- "policy_intro": "CWSP read the unit-level record at NC State's twelve official peers and the land-grant set used for FER, then the disciplinary societies and the nearest STS-type departments outside both sets. For each document, the entry gives its scope and CWSP's reading of where its language breaks down, offered for the working group to correct.",
- "policy_finding": "At the unit level the peer record is silent, since the two STS units among NC State's peers (Virginia Tech and UC Davis) have issued no AI policy and defer to campus guidance. Neither 4S nor SHOT has taken a position, although both now host panels on generative AI in teaching and research. The nearest unit-level texts come from outside the peer set, where departments have chosen four different genres: a set of default rules (Stony Brook), a clause folding AI into plagiarism (Georgia Tech), a declaration of principle for the humanities and social sciences (Cambridge), and a prohibition with a dissertation affirmation (Columbia History). NC State STS would write the first STS-specific statement among its peers, with the choice of genre open.",
+ "policy_intro": "CWSP read the unit-level record for STS at 31 universities (land-grant institutions first, then NC State's official peers) between November 19 and 23, 2026, reading the STS department where one exists and otherwise the program carrying the field inside another unit, then the disciplinary societies and the nearest STS-type departments outside the 31. For each document, the entry gives its scope and CWSP's reading of where its language breaks down, offered for the working group to correct.",
+ "policy_finding": "At the unit level the record is nearly silent. Of 31 universities searched in November 2026, two host units carry AI language: Texas A&M History treats claiming AI-generated content as one's own as a ground for dismissal, and Arizona's College of Information Science bars AI-generated text and code unless an instructor permits it. Handbooks at eight more institutions were read and carry no AI language, and 21 publish nothing at the unit level, Virginia Tech and UC Davis among them. Neither 4S nor SHOT has taken a position, although both now host panels on generative AI in teaching and research. The nearest STS-type texts come from outside the 31, where departments have chosen four different genres: a set of default rules (Stony Brook), a clause folding AI into plagiarism (Georgia Tech), a declaration of principle for the humanities and social sciences (Cambridge), and a prohibition with a dissertation affirmation (Columbia History). NC State STS would write the first STS-specific statement among its peers, with the choice of genre open.",
  "policies": [
   {
    "inst": "Stony Brook University",
@@ -64,10 +64,32 @@
    "glitch": "Because the school left \"inappropriate\" undefined and placed the clause under one examination, its graduate students find no AI rule for coursework, the thesis, or the dissertation."
   },
   {
+   "inst": "Texas A&M University",
+   "unit": "Department of History (host of the history of science and technology field)",
+   "doc": "Graduate handbook",
+   "date": "2026, revised October 2026",
+   "url": "https://artsci.tamu.edu/history/academics/graduate/resources-for-prospective-students/handbook.html",
+   "peer": "NC State peer, land-grant",
+   "governs": "Graduate students in history, including the history of science and technology",
+   "says": "Lists academic misconduct, including claiming AI-generated content as one's own under the university's plagiarism rule, as a ground for recommended dismissal from the graduate program on first offense.",
+   "glitch": "The rule names only a sanction, so a student learns what ends a program and nothing about which uses of AI the field's research accepts."
+  },
+  {
+   "inst": "University of Arizona",
+   "unit": "College of Information Science (host of the Information and Society programs)",
+   "doc": "Academic integrity page",
+   "date": "undated",
+   "url": "https://infosci.arizona.edu/students-and-career/academic-integrity",
+   "peer": "NC State peer, land-grant",
+   "governs": "Every course in the college, unless the instructor writes otherwise",
+   "says": "Prohibits generating and submitting, in whole or in part, text or code through artificial intelligence such as ChatGPT, QuillBot, and text summarizers, unless an instructor permits it in writing.",
+   "glitch": "A college whose programs study information and society bans the tools by product name, so the rule dates with each product and gives students no reason grounded in the field."
+  },
+  {
    "inst": "Virginia Tech",
    "unit": "Department of Science, Technology, and Society",
    "doc": "No unit-level AI policy found",
-   "date": "Checked November 10, 2026",
+   "date": "searched November 19 to 23, 2026",
    "url": "https://liberalarts.vt.edu/sts.html",
    "peer": "NC State peer, land-grant",
    "governs": "",
@@ -78,7 +100,7 @@
    "inst": "University of California, Davis",
    "unit": "Science and Technology Studies Program",
    "doc": "No unit-level AI policy found",
-   "date": "Checked November 10, 2026",
+   "date": "searched November 19 to 23, 2026",
    "url": "https://iet.ucdavis.edu/node/9021",
    "peer": "NC State peer, land-grant",
    "governs": "",
@@ -128,7 +150,7 @@
    "reading": "Silent in the record. Two outcomes on file, both cognitive (analyze a topic across disciplines, explain and apply STS concepts), and neither names the writing or presentation in which a student shows the analysis. The program sits one sentence from documenting what it teaches. The proposal's first intended outcome, revised program outcomes naming critical AI analysis, is the sentence the record is missing."
   }
  ],
- "plain_finding": "No STS department among NC State's peers has an AI policy of its own, and neither of the field's two societies (4S and SHOT) has issued one. The nearest examples come from other universities and take four different forms, so NC State STS is free to choose the form its own statement takes.",
+ "plain_finding": "Across 31 universities, only two units carrying STS-type programs have written about AI, and both are host units with a misconduct rule (Texas A&M History and Arizona Information Science). No STS department has an AI policy of its own, and neither of the field's two societies (4S and SHOT) has issued one, so NC State STS is free to choose the form its own statement takes.",
  "policy_minutes": 30,
  "project": {
   "intro": "The STS proposal, from Madhusudan Katti and Patsy Sibley with a graduate assistant, asks five questions and names five outcomes. The table shows where this workbook produces evidence or a draft for each. The EAB labor-market analysis, the literature review, and the course proposal to CIM follow the proposal's own schedule outside this workbook.",
