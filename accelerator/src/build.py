@@ -164,6 +164,7 @@ def build(u):
     n = len(u['outcomes'])
     ex = u['example']
     outcomes_js = json.dumps([o['text'] for o in u['outcomes']])
+    meta_js = json.dumps([[o['program'], o['counted']] for o in u['outcomes']])
     example_js = json.dumps({k: ex[k] for k in ('site', 'who', 'act', 'model')})
     progs = list(dict.fromkeys(o['program'] for o in u['outcomes']))
     if len(progs) > 1:
@@ -502,10 +503,11 @@ const KEY = 'acc-{u["slug"]}:';
 const MODULE = '{u["module"]}';
 const UNIT = {json.dumps(u["unit"])};
 const OUTCOMES = {outcomes_js};
+const OUTCOME_META = {meta_js};
 const EXAMPLE = {example_js};
 const DEFAULT_PROGRAM = {json.dumps(u.get('default_program', ''))};
 </script>
-<script src="js/workbook.js?v=3"></script>
+<script src="js/workbook.js?v=4"></script>
 </body>
 </html>
 '''

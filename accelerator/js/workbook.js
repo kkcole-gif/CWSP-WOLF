@@ -80,9 +80,9 @@ function insertFrame(id) {
 }
 
 /* Worksheet rows, in the column order of the unit's Google Sheet. */
-const HEADERS = ['Outcome as filed', 'Where students show it', 'Who grades it', 'What students produce there', 'What an AI tool does with this work', 'Decision', 'Why', 'What the decision becomes', 'Who writes it, and by when'];
+const HEADERS = ['Outcome as filed', 'Counted as communication in the record?', 'Where students show it', 'Who grades it', 'What students produce there', 'What an AI tool does with this work', 'Decision', 'Why', 'What the decision becomes', 'Who writes it, and by when'];
 function rows() {
-  return OUTCOMES.map((t, i) => { const k = i + 1; return [t, val('m' + k + '-site'), val('m' + k + '-who'), val('m' + k + '-act'), val('m' + k + '-model'), val('d' + k + '-decision'), val('d' + k + '-reason'), val('d' + k + '-product'), val('d' + k + '-owner')]; });
+  return OUTCOMES.map((t, i) => { const k = i + 1; const m = (typeof OUTCOME_META !== 'undefined' && OUTCOME_META[i]) || ['', '']; return [(m[0] ? '[' + m[0] + '] ' : '') + t, m[1], val('m' + k + '-site'), val('m' + k + '-who'), val('m' + k + '-act'), val('m' + k + '-model'), val('d' + k + '-decision'), val('d' + k + '-reason'), val('d' + k + '-product'), val('d' + k + '-owner')]; });
 }
 function renderRows() {
   const h = '<table><caption>Worksheet rows, ' + esc(UNIT) + '</caption><thead><tr>' + HEADERS.map(x => '<th scope="col">' + esc(x) + '</th>').join('') + '</tr></thead><tbody>' +
