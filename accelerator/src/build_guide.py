@@ -45,7 +45,7 @@ p{max-width:70ch;margin:0 0 12px}.lede{font-size:19px;color:var(--soft)}
 .picker{display:flex;flex-wrap:wrap;gap:8px;margin:18px 0 6px}
 .picker button{font:inherit;font-size:16px;font-weight:700;min-height:44px;padding:0 18px;border:2px solid var(--ink);background:var(--bg);color:var(--ink);border-radius:2px;cursor:pointer}
 .picker button[aria-pressed=true]{background:var(--redbg);border-color:var(--redbg);color:#fff}
-.note{font-size:15px;color:var(--soft)}
+.note{font-size:15px;color:var(--soft)}.note.need{color:var(--red);font-weight:700}
 .map{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.25fr);gap:28px;margin-top:22px}
 .folder{background:var(--panel);border:1px solid var(--line);border-top:10px solid var(--redbg);padding:18px 18px 20px;position:relative}
 .folder::before{content:"";position:absolute;top:-24px;left:-1px;width:42%;height:16px;background:var(--redbg)}
@@ -90,14 +90,14 @@ footer{font-size:15px}.site{display:flex;flex-wrap:wrap;gap:6px 22px;padding:12p
 @media(prefers-reduced-motion:no-preference){.files li{transition:background .3s}.files li.flash{background:#f3f3f3}}
 </style></head><body>
 <div class="strip"><img alt="NC State University" src="data:image/png;base64,__NC__"><a href="../index.html">Campus Writing and Speaking Program</a></div>
-<nav class="site" aria-label="Site"><span class="lbl">On this site:</span><a href="../index.html">CWSP home</a><a href="index.html">All workbooks</a><a data-k="wbl" href="#">Your unit's workbook</a><a href="../ai-policy-lab.html">AI Policy Lab</a><a href="../ai_literacy_unified.html">AI Literacy Is Not One Thing</a></nav>
+<nav class="site" aria-label="Site"><span class="lbl">On this site:</span><a href="../index.html">CWSP home</a><span class="lbl">Workbooks:</span><a href="english.html">English</a><a href="psychology.html">Psychology</a><a href="sts.html">Science, Technology and Society</a><a href="../ai-policy-lab.html">AI Policy Lab</a><a href="../ai_literacy_unified.html">AI Literacy Is Not One Thing</a></nav>
 <header class="band"><div class="wrap">
  <div class="head"><div>
   <h1>AI Policy Lab: how to read your unit's folder</h1>
   <p class="lede">For each unit in the CHASS Curriculum Accelerator, the Campus Writing and Speaking Program prepared a set of files. Since most working groups are new to this work, department heads and members will find below where to begin, what each file holds, and which file to open at each stage.</p>
  </div><img alt="CWSP logo" src="data:image/png;base64,__CW__"></div>
  <p class="note" id="pickl">Choose your unit, and every link on this page opens the files for it.</p>
- <div class="picker" role="group" aria-labelledby="pickl">
+ <div class="picker" id="pick" role="group" aria-labelledby="pickl">
   <button type="button" data-u="english">English</button><button type="button" data-u="psychology">Psychology</button><button type="button" data-u="sts">Science, Technology and Society</button>
  </div>
  <div class="map">
@@ -210,12 +210,15 @@ function set(u,flash){const d=U[u];if(!d)return;
  document.getElementById('grec').textContent=d.record;
  document.getElementById('glead').textContent='Proposal leads: '+d.lead+'.';
  if(flash)document.querySelectorAll('.files li').forEach(li=>{li.classList.add('flash');setTimeout(()=>li.classList.remove('flash'),400)});
- try{localStorage.setItem('aplg-unit',u)}catch(e){}
- if(flash){try{history.replaceState(null,'','#'+u)}catch(e){}}}
+ document.getElementById('pickl').classList.remove('need');
+ if(flash){try{localStorage.setItem('aplg-unit2',u)}catch(e){}try{history.replaceState(null,'','#'+u)}catch(e){}}}
 btns.forEach(b=>b.addEventListener('click',()=>set(b.dataset.u,true)));
-let u='english';try{u=localStorage.getItem('aplg-unit')||u}catch(e){}
+let u='';try{u=localStorage.getItem('aplg-unit2')||''}catch(e){}
 const h=location.hash.slice(1);if(U[h])u=h;
-set(u,false);}
+if(U[u])set(u,false);else{
+ document.querySelectorAll('[data-k]').forEach(a=>{a.href='#pick';a.addEventListener('click',ev=>{if(a.getAttribute('href')==='#pick'){ev.preventDefault();document.getElementById('pick').scrollIntoView({block:'center'});btns[0].focus();document.getElementById('pickl').classList.add('need')}})});
+ document.getElementById('uname').textContent='No unit chosen yet. Choose yours above, and these links open its files.';
+ document.getElementById('gprog').textContent='Choose your unit at the top of the page to see its programs, counts, and peer record here.';}}
 </script></body></html>'''
 html=html.replace('__NC__',NC).replace('__CW__',CW).replace('__U__',U)
 open('/home/claude/cwsp-wolf/accelerator/guide.html','w').write(html)
