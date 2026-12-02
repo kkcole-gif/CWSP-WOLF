@@ -68,10 +68,7 @@ td:first-child{font-weight:700;width:22%}td.time{white-space:nowrap}
 .steps li{display:grid;grid-template-columns:170px minmax(0,1fr);gap:20px;padding:16px 0;border-bottom:1px solid var(--line)}
 .steps .when{font-weight:700;color:var(--red)}.steps .when small{display:block;color:var(--soft);font-weight:400;font-size:14px}
 .anat{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:28px;margin-top:16px}
-.entry{border:2px solid var(--ink);background:var(--bg)}
-.entry div{padding:10px 14px;border-bottom:1px solid var(--line);position:relative}
-.entry div:last-child{border-bottom:0}
-.entry b{display:block;font-size:13px;color:var(--red)}
+.entry{border:2px solid var(--ink);margin-top:0;align-self:start}.entry caption{text-align:left;font-size:14px;color:var(--soft);padding-bottom:6px}.entry th{width:38%;font-size:15px;color:var(--ink);border-bottom:1px solid var(--line);border-right:1px solid var(--line)}.entry td:first-child{font-weight:400;width:auto}.entry tr:last-child th,.entry tr:last-child td{border-bottom:0}
 .keys{margin:0;padding-left:20px}.keys li{margin-bottom:8px}
 .glance{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:16px;margin:18px 0}
 .stat{background:#fff;border:1px solid var(--line);padding:16px;border-left:6px solid var(--redbg)}
@@ -120,7 +117,7 @@ footer{font-size:15px}.site{display:flex;flex-wrap:wrap;gap:6px 22px;padding:12p
    </ol></div>
  </div>
 </div></header>
-<nav class="scroll" aria-label="Sections"><a href="#roles">Start by role</a><a href="#files">What each file holds</a><a href="#order">Order of work</a><a href="#entry">Reading a policy entry</a><a href="#glance">Your unit at a glance</a><a href="#terms">Terms</a></nav>
+<nav class="scroll" aria-label="Sections"><a href="#roles">Start by role</a><a href="#files">What each file holds</a><a href="#order">Order of work</a><a href="#entry">Reading a policy entry</a><a href="#terms">Terms</a></nav>
 <section class="band" id="roles"><div class="wrap">
  <h2>Start with the job you hold in the group</h2>
  <p>Because the workbook saves in one browser at a time, each department head names a recorder, and the recorder keeps the group's draft between sessions.</p>
@@ -158,12 +155,12 @@ footer{font-size:15px}.site{display:flex;flex-wrap:wrap;gap:6px 22px;padding:12p
  <h2>How to read a policy entry</h2>
  <p>Every peer entry, in the Unit Baseline document and in Part 4 of the workbook, has the same parts, and only the last part is CWSP's interpretation.</p>
  <div class="anat">
-  <div class="entry" aria-label="Sample entry, from the Psychology baseline">
-   <div><b>Program</b>Maryland, Department of Psychology (all graduate programs)</div>
-   <div><b>What the document requires</b>Disclosure of AI-produced text, code, images, and analysis, and first drafts of theses and dissertations written without AI.</div>
-   <div><b>Edition</b>Interim policy, April 29, 2026</div>
-   <div><b>Where the language breaks down (workbook only)</b>CWSP's reading, offered for the working group to correct.</div>
-  </div>
+  <table class="entry"><caption>Sample entry, from the Psychology baseline</caption><tbody>
+   <tr><th scope="row">Program</th><td>Maryland, Department of Psychology (all graduate programs)</td></tr>
+   <tr><th scope="row">What the document requires</th><td>Disclosure of AI-produced text, code, images, and analysis, and first drafts of theses and dissertations written without AI.</td></tr>
+   <tr><th scope="row">Edition</th><td>Interim policy, April 29, 2026</td></tr>
+   <tr><th scope="row">Where the language breaks down (workbook only)</th><td>CWSP's reading, offered for the working group to correct.</td></tr>
+  </tbody></table>
   <ul class="keys">
    <li>Quoted words in an entry are the source's own, and everything else is a summary checked against the source on the date given.</li>
    <li>The edition tells you which state of the tools a document answers, and a document without a date is marked undated.</li>
@@ -172,13 +169,6 @@ footer{font-size:15px}.site{display:flex;flex-wrap:wrap;gap:6px 22px;padding:12p
    <li>Where your group reads a document differently, record the correction in the workbook, and CWSP updates the corpus index.</li>
   </ul>
  </div>
-</div></section>
-<section class="band" id="glance"><div class="wrap">
- <h2 id="gh">Your unit at a glance</h2>
- <p id="gprog"></p>
- <div class="glance" id="gstats"></div>
- <p id="grec"></p>
- <p class="note" id="glead"></p>
 </div></section>
 <section class="band" id="terms"><div class="wrap">
  <h2>Terms used in the files</h2>
@@ -203,12 +193,6 @@ function set(u,flash){const d=U[u];if(!d)return;
  document.querySelectorAll('[data-k]').forEach(a=>{a.href=d[a.dataset.k]});
  btns.forEach(b=>b.setAttribute('aria-pressed',String(b.dataset.u===u)));
  document.getElementById('uname').textContent=d.name+', CHASS Accelerator 2026-27';
- document.getElementById('gh').textContent=d.name+' at a glance';
- document.getElementById('gprog').textContent='Programs in this baseline: '+d.programs+'.';
- const g=document.getElementById('gstats');g.textContent='';
- d.stats.forEach(s=>{const e=document.createElement('div');e.className='stat';const v=document.createElement('div');v.className='v';v.textContent=s[0];const l=document.createElement('div');l.className='l';l.textContent=s[1];e.append(v,l);g.append(e)});
- document.getElementById('grec').textContent=d.record;
- document.getElementById('glead').textContent='Proposal leads: '+d.lead+'.';
  if(flash)document.querySelectorAll('.files li').forEach(li=>{li.classList.add('flash');setTimeout(()=>li.classList.remove('flash'),400)});
  document.getElementById('pickl').classList.remove('need');
  if(flash){try{localStorage.setItem('aplg-unit2',u)}catch(e){}try{history.replaceState(null,'','#'+u)}catch(e){}}}
@@ -217,8 +201,7 @@ let u='';try{u=localStorage.getItem('aplg-unit2')||''}catch(e){}
 const h=location.hash.slice(1);if(U[h])u=h;
 if(U[u])set(u,false);else{
  document.querySelectorAll('[data-k]').forEach(a=>{a.href='#pick';a.addEventListener('click',ev=>{if(a.getAttribute('href')==='#pick'){ev.preventDefault();document.getElementById('pick').scrollIntoView({block:'center'});btns[0].focus();document.getElementById('pickl').classList.add('need')}})});
- document.getElementById('uname').textContent='No unit chosen yet. Choose yours above, and these links open its files.';
- document.getElementById('gprog').textContent='Choose your unit at the top of the page to see its programs, counts, and peer record here.';}}
+ document.getElementById('uname').textContent='No unit chosen yet. Choose yours above, and these links open its files.';}}
 </script></body></html>'''
 html=html.replace('__NC__',NC).replace('__CW__',CW).replace('__U__',U)
 open('/home/claude/cwsp-wolf/accelerator/guide.html','w').write(html)
