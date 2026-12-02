@@ -95,7 +95,7 @@ footer{background:var(--panel);font-size:15px}
 <header class="band"><div class="wrap">
  <div class="head"><div>
   <h1>AI Policy Lab: how to read your unit's folder</h1>
-  <p class="lede">The Campus Writing and Speaking Program prepared a set of files for each unit in the CHASS Curriculum Accelerator. This guide shows department heads and working groups where to begin, what each file holds, and which file to open at each stage, so a group new to this work arrives at its first session with the right page open.</p>
+  <p class="lede">For each unit in the CHASS Curriculum Accelerator, the Campus Writing and Speaking Program prepared a set of files. Since most working groups are new to this work, department heads and members will find below where to begin, what each file holds, and which file to open at each stage.</p>
  </div><img alt="CWSP logo" src="data:image/png;base64,__CW__"></div>
  <p class="note" id="pickl">Choose your unit, and every link on this page opens the files for it.</p>
  <div class="picker" role="group" aria-labelledby="pickl">
@@ -126,34 +126,33 @@ footer{background:var(--panel);font-size:15px}
  <h2>Start with the job you hold in the group</h2>
  <p>Because the workbook saves in one browser at a time, each department head names a recorder, and the recorder keeps the group's draft between sessions.</p>
  <div class="roles">
-  <div class="role"><h3>Department head</h3><div class="t">About 30 minutes before the first session</div><ol><li>Read <a data-k="doc" href="#">What governs AI now</a> in the Unit Baseline document.</li><li>Read the Program summary tab of the <a data-k="sheet" href="#">baseline sheet</a>.</li><li>Name a recorder, and decide whether the group sees CWSP's readings before the session.</li></ol></div>
+  <div class="role"><h3>Department head</h3><div class="t">Before the first session (about 30 minutes)</div><ol><li>Read <a data-k="doc" href="#">What governs AI now</a> in the Unit Baseline document.</li><li>Read the Program summary tab of the <a data-k="sheet" href="#">baseline sheet</a>.</li><li>Name a recorder, and decide whether the group sees CWSP's readings before the session.</li></ol></div>
   <div class="role"><h3>Recorder</h3><div class="t">Before and after each session</div><ol><li>Open the <a data-k="wb" href="#">workbook</a> on one computer and choose Recorder under Who you are.</li><li>Save a draft and keep the emailed link to continue elsewhere.</li><li>After each session, paste the agreed rows into the <a data-k="ws" href="#">Unit Worksheet</a>.</li></ol></div>
-  <div class="role"><h3>Working group member</h3><div class="t">About 20 minutes before the first session</div><ol><li>Read the How to read this tab of the <a data-k="sheet" href="#">baseline sheet</a>.</li><li>Run one of your own assignment prompts through the university's AI tool (the workbook's Try one assignment).</li><li>Bring one document of your own: a syllabus, an assignment, a rubric, or program guidelines.</li></ol></div>
+  <div class="role"><h3>Working group member</h3><div class="t">Before the first session (about 20 minutes)</div><ol><li>Read the How to read this tab of the <a data-k="sheet" href="#">baseline sheet</a>.</li><li>Run one of your own assignment prompts through the university's AI tool (the workbook's Try one assignment).</li><li>Bring one document of your own: a syllabus, an assignment, a rubric, or program guidelines.</li></ol></div>
   <div class="role"><h3>Accelerator leads and CHASS</h3><div class="t">For the view across units</div><ol><li>Read the three unit baselines side by side for the peer record by discipline.</li><li>Use the <a href="https://docs.google.com/spreadsheets/d/1Rf3TxL69lKtPRSxQZUX_egaa7y8ZIZ0tKPrSwH_ztow/edit">corpus index</a>, sorted by its Run column, for any one document.</li><li>Submissions arrive at CWSP with a permission checkbox, which governs any use in reports.</li></ol></div>
  </div>
 </div></section>
 <section class="band" id="files"><div class="wrap">
  <h2>What each file holds, and what to read it for</h2>
- <p>The rows of the baseline sheet's Coded statements tab are the rows of the Unit Worksheet, and the workbook's Part 4 draws on the Unit Baseline document, so the files repeat one another by design, and a group works from whichever one is open.</p>
+ <p>Two files carry the name Unit Baseline: the sheet reads the unit's filed learning outcomes, and the document reads the peer policy record. Since the rows of the sheet's Coded statements tab are the rows of the Unit Worksheet, and Part 4 of the workbook draws on the document, the files repeat one another by design.</p>
  <table class="stack"><thead><tr><th>File</th><th>What it holds</th><th>Read it for</th><th>Time</th></tr></thead><tbody>
   <tr><td><a data-k="sheet" href="#">CWSP Unit Baseline</a> (sheet)</td><td>Three tabs: How to read this, Program summary (counts and a reading for each program), and Coded statements (each filed outcome with the codes CWSP matched).</td><td>What the unit's filed outcomes say now, in its own words, before anyone maps a course.</td><td class="time">10 min</td></tr>
   <tr><td><a data-k="wb" href="#">Accelerator workbook</a> (web)</td><td>Your project, a finished worked example, terms, then five parts: AI literacy, the baseline, mapping, the policy reading, and the Lab decisions. It saves, resumes from an emailed link, and submits.</td><td>The working sequence across every session.</td><td class="time">Each session</td></tr>
   <tr><td><a data-k="ws" href="#">Unit Worksheet</a> (sheet)</td><td>One row per outcome, from the outcome as filed through the decision and who writes it, with a Worked example tab.</td><td>The unit's lasting record of decisions, kept by the recorder.</td><td class="time">Filled in sessions</td></tr>
   <tr><td><a data-k="doc" href="#">Unit Baseline</a> (doc)</td><td>What governs AI in the discipline at 31 universities, NC State's own record, the three questions, the menu of decisions, the Round 1 and Round 2 tables, the five principles, the sort, the norming tests, and draft frames.</td><td>The policy session and the Lab.</td><td class="time">30 to 45 min</td></tr>
   <tr><td><a data-k="corpus" href="#">Policy corpus</a> (folder)</td><td>Downloaded copies of cited documents, for the day a web page changes.</td><td>Checking a quotation against its source.</td><td class="time">As needed</td></tr>
-  <tr><td><a href="https://docs.google.com/spreadsheets/d/1Rf3TxL69lKtPRSxQZUX_egaa7y8ZIZ0tKPrSwH_ztow/edit">Corpus index</a> (shared sheet)</td><td>One row per document, with institution, unit, edition, date retrieved, land-grant and NC State peer status, and notes ending in CWSP's reading.</td><td>Finding any document across units, or citing one.</td><td class="time">As needed</td></tr>
  </tbody></table>
 </div></section>
 <section class="band" id="order"><div class="wrap">
  <h2>The order of work, session by session</h2>
  <p>Months differ by unit and follow each proposal's schedule, so the workbook's How this works section gives your unit's own timing.</p>
  <ol class="steps">
-  <li><div class="when">Before the first session<small>Everyone</small></div><div>Read the baseline sheet's first tab and Part 1 of the workbook, where the three questions appear in the discipline's terms. Each member tries one assignment in the university's AI tool, so the group's account of what a tool does rests on its own courses.</div></div></li>
+  <li><div class="when">Before the first session<small>Everyone</small></div><div>Each person completes the steps listed for their role above, then reads Part 1 of the workbook, where the three questions appear in the discipline's terms.</div></div></li>
   <li><div class="when">Mapping sessions<small>Workbook Part 3, worksheet columns B to E</small></div><div>For each outcome, the group names where students show it, who grades it, what students produce there, and what an AI tool does with the work. The course inventory records where critical thinking about AI is introduced, reinforced, or assessed.</div></div></li>
-  <li><div class="when">Policy reading<small>Workbook Part 4, Unit Baseline document</small></div><div>The group reads the plain-language finding, then the peer entries, and corrects any reading it judges wrong. NC State's own record closes the section, since the campus rule governs wherever the unit has none.</div></div></li>
+  <li><div class="when">Policy reading<small>Workbook Part 4, Unit Baseline document</small></div><div>The group reads the plain-language finding, then the peer entries, and corrects any reading it judges wrong. NC State's own record sits in the same section, since the campus rule governs wherever the unit has none.</div></div></li>
   <li><div class="when">Lab sessions<small>Unit Baseline, Rounds 1 and 2 to the draft frames</small></div><div>Each member reads their own document through the three questions, then takes a position on each menu item with a reason tied to the task. The group sorts items into unit recommendations or instructors' calls, norms each position against the eight tests, and drafts in the frames.</div></div></li>
   <li><div class="when">Decisions<small>Workbook Part 5, worksheet columns F to I</small></div><div>For each outcome the group records use, limit, or refuse, the reason in the discipline's terms, the product the decision becomes, and who writes it by when.</div></div></li>
-  <li><div class="when">Submit<small>Recorder</small></div><div>The recorder submits the workbook, checking the permission box if the unit agrees to CWSP using its work, and pastes the final rows into the Unit Worksheet. A copy of the answers arrives as a Google Doc.</div></div></li>
+  <li><div class="when">Submit<small>Recorder</small></div><div>The recorder submits the workbook, checking the permission box if the unit agrees to CWSP using its work, and pastes the final rows into the Unit Worksheet. The recorder then receives a copy of the group's answers by email.</div></div></li>
  </ol>
 </div></section>
 <section class="band" id="entry"><div class="wrap">
@@ -167,9 +166,9 @@ footer{background:var(--panel);font-size:15px}
    <div><b>Where the language breaks down (workbook only)</b>CWSP's reading, offered for the working group to correct.</div>
   </div>
   <ul class="keys">
-   <li>Quoted words in an entry are the source's own. Everything else is a summary, checked against the source on the date given.</li>
-   <li>The edition tells you which state of the tools a document answers. An undated document is marked undated.</li>
-   <li>A silent handbook records what a unit has written, not what its faculty teach, and the same holds for the outcome codes in the baseline sheet.</li>
+   <li>Quoted words in an entry are the source's own, and everything else is a summary checked against the source on the date given.</li>
+   <li>The edition tells you which state of the tools a document answers, and a document without a date is marked undated.</li>
+   <li>A handbook's silence describes the written record alone, since a unit's faculty often teach what no document states, and the same limit holds for the outcome codes in the baseline sheet.</li>
    <li>Peer status comes in two sets: land-grant institutions first, then NC State's official peers. Entries outside both are labeled.</li>
    <li>Where your group reads a document differently, record the correction in the workbook, and CWSP updates the corpus index.</li>
   </ul>
@@ -193,7 +192,6 @@ footer{background:var(--panel);font-size:15px}
   <dt>Principled refusal</dt><dd>A student who declines AI completes the same task without it, or an equivalent task, graded on the same criteria.</dd>
   <dt>Unit recommendation or instructor's call</dt><dd>An item belongs to the unit when students meet it across courses or milestones, when courses would contradict each other, or when it concerns grading, held data, or what the unit says in public.</dd>
   <dt>Five principles</dt><dd>A draft names tools by function, carries a date, names its condition for revision, separates the durable principle from the term's rule, and states its reasons.</dd>
-  <dt>Recorder</dt><dd>The member who holds the group's draft in the workbook and pastes agreed rows into the Unit Worksheet.</dd>
  </dl>
 </div></section>
 <footer class="band"><div class="wrap">
