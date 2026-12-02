@@ -242,13 +242,19 @@ def build(u):
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Source+Sans+3:ital,wght@0,400;0,600;0,700;1,400&family=Source+Serif+4:opsz,wght@8..60,600;8..60,700&display=swap">
-<link rel="stylesheet" href="css/workbook.css?v=3">
+<link rel="stylesheet" href="css/workbook.css?v=4">
 </head>
 <body>
 <a class="skip" href="#main">Skip to content</a>
 <header class="site-header">
-  <p class="brand">CWSP · NC State</p>
+  <p class="brand"><a href="../index.html">CWSP · NC State</a></p>
   <p class="brand-sub">CHASS Curriculum Accelerator · {e(u["unit"])}</p>
+  <nav class="site-links" aria-label="Site">
+    <a href="guide.html#{e(u["slug"])}">Reader's guide</a>
+    <a href="index.html">All workbooks</a>
+    <a href="../ai-policy-lab.html">AI Policy Lab</a>
+    <a href="../ai_literacy_unified.html">AI literacy framework</a>
+  </nav>
 </header>
 
 <div class="wb-layout">
@@ -293,6 +299,8 @@ def build(u):
     <p class="sidebar-part">Finish</p>
     <a href="#rows">Your worksheet rows</a>
     <a href="#submit">Submit to CWSP</a>
+    <p class="sidebar-part">Your unit's files</p>
+    <a href="#files">Files and links for this unit</a>
   </nav>
 </aside>
 
@@ -301,6 +309,21 @@ def build(u):
   <h1>{e(u["unit"])}: AI Literacy and Policy Workbook</h1>
   <p class="lede">This workbook is for the {e(u["short"])} {e(G)} and its department head, including members who have not worked on learning outcomes or AI policy before. Working through it, the group decides what the program does about AI for each of its learning outcomes, and CWSP has already filled in the unit's record and the policy research.</p>
   <div id="banner-slot"></div>
+  <div class="files-box" id="files">
+    <h2 class="files-h">Files and links for this unit</h2>
+    <p class="small">New to the folder? The <a href="guide.html#{e(u["slug"])}">reader's guide</a> names which file to open at each stage.</p>
+    <ul class="files-list">
+      <li><a href="{e(u["folder_url"])}" target="_blank" rel="noopener">Unit folder<span class="sr-only"> (opens in a new window)</span></a></li>
+      <li><a href="{e(u["baseline_url"])}" target="_blank" rel="noopener">CWSP Unit Baseline (sheet)<span class="sr-only"> (opens in a new window)</span></a></li>
+      <li><a href="{e(u["worksheet_url"])}" target="_blank" rel="noopener">Unit Worksheet (sheet)<span class="sr-only"> (opens in a new window)</span></a></li>
+      <li><a href="{e(u["doc_url"])}" target="_blank" rel="noopener">Writing AI Policy: Unit Baseline (document)<span class="sr-only"> (opens in a new window)</span></a></li>
+      <li><a href="{e(u["corpus_url"])}" target="_blank" rel="noopener">Policy corpus folder<span class="sr-only"> (opens in a new window)</span></a></li>
+      <li><a href="https://docs.google.com/spreadsheets/d/1Rf3TxL69lKtPRSxQZUX_egaa7y8ZIZ0tKPrSwH_ztow/edit" target="_blank" rel="noopener">CWSP AI Policy Corpus index<span class="sr-only"> (opens in a new window)</span></a></li>
+      <li><a href="../ai-policy-lab.html">AI Policy Lab</a></li>
+      <li><a href="../ai_literacy_unified.html">AI Literacy Is Not One Thing</a></li>
+      <li><a href="https://kirstikcole.com/ai-governance-census/" target="_blank" rel="noopener">AI Governance Census<span class="sr-only"> (opens in a new window)</span></a></li>
+    </ul>
+  </div>
 
 {project}
   <h2 id="produces">What your unit produces</h2>
@@ -422,6 +445,7 @@ def build(u):
   <p class="small">Full peer record: <a href="{e(u["unit_baseline_doc_url"])}" target="_blank" rel="noopener">Writing AI Policy in {e(u["unit"])}: Unit Baseline<span class="sr-only"> (opens in a new window)</span></a>, read from the AI Governance Census department layer (31 institutions, November 2026), with the menu and the Lab frames. It sits in the unit's <a href="{e(u["unit_folder_url"])}" target="_blank" rel="noopener">AI Policy Lab folder<span class="sr-only"> (opens in a new window)</span></a> beside this workbook's Google Sheet and baseline.</p>
   <details class="panel"><summary>The full finding and each document ({len(u["policies"])})</summary><div class="panel-body">
     <p>{e(u["policy_intro"])}</p>
+    <p class="small">The full peer record, with the menu of decisions and the Lab tables, is in <a href="{e(u["doc_url"])}" target="_blank" rel="noopener">Writing AI Policy in {e(u["unit"])}: Unit Baseline<span class="sr-only"> (opens in a new window)</span></a>.</p>
     <p class="reading">{e(u["policy_finding"])}</p>
     <div class="policies">{''.join(policy_card(p) for p in u["policies"])}</div>
   </div></details>

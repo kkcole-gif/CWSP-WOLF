@@ -2,17 +2,17 @@ import json
 CW=open('/home/claude/cwsp-wolf/accelerator/src/assets/cwsp.b64').read(); NC=open('/home/claude/cwsp-wolf/accelerator/src/assets/ncs.b64').read()
 D='https://docs.google.com/document/d/'; S='https://docs.google.com/spreadsheets/d/'; F='https://drive.google.com/drive/folders/'
 units={
- 'sts':{'name':'Science, Technology and Society','short':'STS','wb':'https://cwspwolf.com/accelerator/sts.html','folder':F+'1xVyAVOmBtP-X85tMaZK3cTqB8CZHRf1l',
+ 'sts':{'name':'Science, Technology and Society','short':'STS','wb':'https://cwspwolf.com/accelerator/sts.html','wbl':'sts.html','folder':F+'1xVyAVOmBtP-X85tMaZK3cTqB8CZHRf1l',
   'doc':D+'1MlbPZWD53KrPYBL9RMHtToJtBF3e5MU1OgZd-LwpH3w/edit','sheet':S+'1ZCB3YD8tuJKnrfoTeF4kujB2dHmppA7VxcvY3EBDdTA/edit','ws':S+'1TsyC8udpZjqhvwnrlHxfLeUrYjj8btqtZF3op8eXGns/edit','corpus':F+'1w7NKpTlNZed3eM2vjUbeQe1l7PmFDWdW',
   'programs':'STS BA and BS, which file one set of outcomes','lead':'Madhusudan Katti and Patsy Sibley, with a graduate assistant',
   'stats':[['2','outcome statements on file'],['0','counted as communication (both name a cognitive verb only)'],['2 of 31','universities with unit-level AI language, both in host units'],['9','menu items, including AI as object of study']],
   'record':"Texas A&M History and Arizona's College of Information Science carry AI language. Handbooks at eight more institutions were read and are silent, and 21 publish nothing at the unit level. NC State STS has no unit document, so the campus rule governs."},
- 'english':{'name':'English','short':'English','wb':'https://cwspwolf.com/accelerator/english.html','folder':F+'1ghtYvXH1we9591CQRq4K3UCYE506uu_i',
+ 'english':{'name':'English','short':'English','wb':'https://cwspwolf.com/accelerator/english.html','wbl':'english.html','folder':F+'1ghtYvXH1we9591CQRq4K3UCYE506uu_i',
   'doc':D+'1IW0XWKNLFFRV6cyOXQXTvlyiEie5F_FX-TloJWdPFqI/edit','sheet':S+'1z9q_tteKa24pVQYin_WSLekbonhiZop3Gd-kDsnixd8/edit','ws':S+'1-npUJrL4BN72ovVEIyr3IfLIn-PoPh6kcdspkzQjSVs/edit','corpus':F+'1b1ys0d644uAA5xtp4tHalqCx1BfU2oxf',
   'programs':'English BA, English MA, Creative Writing MFA, and Technical Communication MS, with the CRDM PhD and the Digital Humanities certificate, and the AI Learning Pathway as a planned certificate','lead':'Huiling Ding and Jason Swarts (AI Learning Pathway), Christin Phelps and Elizabeth Wagner (Professional Writing)',
   'stats':[['72','outcome statements on file across six programs'],['30 of 46','learning outcomes counted as communication'],['17 of 31','universities with unit-level AI documents in English'],['10','menu items, including writing support outside class']],
   'record':"Most English units leave the rule to each instructor, and first-year writing programs, writing centers, and graduate handbooks hold the rules there are. NC State English has no published policy, but the faculty has decided against AI in grading or responding to student work and against detectors."},
- 'psychology':{'name':'Psychology','short':'Psychology','wb':'https://cwspwolf.com/accelerator/psychology.html','folder':F+'1lxLjr037CkyfsTRjVLGYeAziwgP-335N',
+ 'psychology':{'name':'Psychology','short':'Psychology','wb':'https://cwspwolf.com/accelerator/psychology.html','wbl':'psychology.html','folder':F+'1lxLjr037CkyfsTRjVLGYeAziwgP-335N',
   'doc':D+'13QWrz_gzjI4PsUus-K3WxP75K-E1N2hOaXRNMAr-XIE/edit','sheet':S+'1soOTYe-L4vtKV3_DM4XithCTh3n4WsBC-JAB8Pabo5c/edit','ws':S+'1Pg-LFe7_ydfoRrQjJ8NpR-7y2BIrcjXGHLkOMIY5Om8/edit','corpus':F+'1qMsorIf0TCRhCOjH687zbpGiJlg5bLea',
   'programs':'Psychology BA, MS, and PhD, where the MS and PhD file the same six outcomes','lead':'Daniel Gruehn, with the undergraduate committee',
   'stats':[['5 + 6','outcome statements on file (BA, then MS and PhD)'],['1 + 1','counted as communication'],['15 of 31','universities with unit-level AI documents in psychology'],['11','menu items, including exams, theses, and clinical training']],
@@ -27,8 +27,7 @@ html=r'''<!DOCTYPE html>
    PICTURE: a folder map with numbered files, rewired by the unit picker
    COLOUR and TYPE: NC State Wolfpack Red #CC0000, black, white, light gray panels; Arial
    LAYOUT: red brand strip, title and unit picker, folder map, then role, files, order, entry anatomy, glance, terms */
-:root{color-scheme:light dark;--bg:light-dark(#fff,#121212);--ink:light-dark(#000,#f1f1f1);--soft:light-dark(#4a4a4a,#c4c4c4);--panel:light-dark(#f3f3f3,#1e1e1e);--line:light-dark(#d4d4d4,#3a3a3a);--red:light-dark(#CC0000,#ff5a50);--redbg:#CC0000;--tab:light-dark(#fff,#262626)}
-:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+:root{color-scheme:only light;--bg:#fff;--ink:#000;--soft:#4a4a4a;--panel:#fff;--line:#bdbdbd;--red:#CC0000;--redbg:#CC0000;--tab:#fff}
 *{box-sizing:border-box;min-width:0}
 body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.55 Arial,"Helvetica Neue",Helvetica,sans-serif;overflow-x:clip}
 a{color:var(--red);text-underline-offset:2px}a:focus-visible,button:focus-visible{outline:3px solid var(--red);outline-offset:2px}
@@ -42,8 +41,7 @@ h2{font-size:clamp(24px,3vw,32px);line-height:1.1;margin:0 0 10px;text-wrap:bala
 h3{font-size:19px;margin:0 0 6px}
 p{max-width:70ch;margin:0 0 12px}.lede{font-size:19px;color:var(--soft)}
 .head{display:grid;grid-template-columns:minmax(0,1fr) 120px;gap:24px;align-items:start}
-.head img{width:120px;height:120px}:root[data-theme=dark] .head img{filter:invert(1)}
-@media(prefers-color-scheme:dark){:root:not([data-theme=light]) .head img{filter:invert(1)}}
+.head img{width:120px;height:120px}
 .picker{display:flex;flex-wrap:wrap;gap:8px;margin:18px 0 6px}
 .picker button{font:inherit;font-size:16px;font-weight:700;min-height:44px;padding:0 18px;border:2px solid var(--ink);background:var(--bg);color:var(--ink);border-radius:2px;cursor:pointer}
 .picker button[aria-pressed=true]{background:var(--redbg);border-color:var(--redbg);color:#fff}
@@ -72,11 +70,11 @@ td:first-child{font-weight:700;width:22%}td.time{white-space:nowrap}
 .anat{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:28px;margin-top:16px}
 .entry{border:2px solid var(--ink);background:var(--bg)}
 .entry div{padding:10px 14px;border-bottom:1px solid var(--line);position:relative}
-.entry div:last-child{border-bottom:0;background:var(--panel)}
+.entry div:last-child{border-bottom:0}
 .entry b{display:block;font-size:13px;color:var(--red)}
 .keys{margin:0;padding-left:20px}.keys li{margin-bottom:8px}
 .glance{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:16px;margin:18px 0}
-.stat{background:var(--panel);padding:16px;border-left:6px solid var(--redbg)}
+.stat{background:#fff;border:1px solid var(--line);padding:16px;border-left:6px solid var(--redbg)}
 .stat .v{font-size:clamp(26px,3vw,34px);font-weight:700;line-height:1.1;white-space:nowrap}
 .stat .l{font-size:15px;color:var(--soft)}
 dl{display:grid;grid-template-columns:220px minmax(0,1fr);gap:10px 24px;margin:16px 0 0}
@@ -84,14 +82,15 @@ dt{font-weight:700}dd{margin:0}
 .scroll{display:flex;gap:18px;overflow-x:auto;padding:12px max(5vw,16px);border-bottom:1px solid var(--line);font-size:15px;white-space:nowrap}
 .scroll a{color:var(--ink);font-weight:700;text-decoration:none}.scroll a:hover{color:var(--red)}
 @media(min-width:900px){.scroll{position:sticky;top:0;background:var(--bg);z-index:5}}
-footer{background:var(--panel);font-size:15px}
+footer{font-size:15px}.site{display:flex;flex-wrap:wrap;gap:6px 22px;padding:12px max(5vw,16px);border-bottom:1px solid var(--line);font-size:16px}.site a{color:var(--ink);font-weight:700;min-height:28px}.site a:hover{color:var(--red)}.site .lbl{color:var(--soft)}.strip a{color:#fff;font-size:15px;font-weight:700}
 @media(max-width:900px){.roles,.glance{grid-template-columns:repeat(2,minmax(0,1fr))}.map,.anat{grid-template-columns:minmax(0,1fr)}}
 @media(max-width:600px){.head{grid-template-columns:minmax(0,1fr)}.head img{width:56px;height:56px;order:-1}.strip span{font-size:13px;text-align:right}.roles,.glance{grid-template-columns:minmax(0,1fr)}
  .steps li{grid-template-columns:minmax(0,1fr);gap:4px}dl{grid-template-columns:minmax(0,1fr)}dd{margin-bottom:8px}
  table{font-size:15px}.stack thead{display:none}.stack tr{display:grid;padding-block:10px;border-bottom:1px solid var(--line)}.stack td{display:flow-root;border:0;padding:3px 0;padding-inline-start:7.5em;width:auto!important}.stack td::before{content:attr(data-l);float:inline-start;width:7em;margin-inline-start:-7.5em;color:var(--soft);font-weight:700;font-size:13px}}
-@media(prefers-reduced-motion:no-preference){.files li{transition:background .3s}.files li.flash{background:var(--panel)}}
+@media(prefers-reduced-motion:no-preference){.files li{transition:background .3s}.files li.flash{background:#f3f3f3}}
 </style></head><body>
-<div class="strip"><img alt="NC State University" src="data:image/png;base64,__NC__"><span>Campus Writing and Speaking Program</span></div>
+<div class="strip"><img alt="NC State University" src="data:image/png;base64,__NC__"><a href="../index.html">Campus Writing and Speaking Program</a></div>
+<nav class="site" aria-label="Site"><span class="lbl">On this site:</span><a href="../index.html">CWSP home</a><a href="index.html">All workbooks</a><a data-k="wbl" href="#">Your unit's workbook</a><a href="../ai-policy-lab.html">AI Policy Lab</a><a href="../ai_literacy_unified.html">AI Literacy Is Not One Thing</a></nav>
 <header class="band"><div class="wrap">
  <div class="head"><div>
   <h1>AI Policy Lab: how to read your unit's folder</h1>
@@ -111,7 +110,7 @@ footer{background:var(--panel);font-size:15px}
     <li><span class="n">4</span><span><a data-k="doc" href="#">Writing AI Policy: Unit Baseline (Google Doc)</a><span class="k">The peer record, the menu, and the Lab tables.</span></span></li>
     <li><span class="n">5</span><span><a data-k="corpus" href="#">Policy corpus folder</a><span class="k">Copies of the documents the baseline cites.</span></span></li>
    </ol></div>
-  <div class="folder shared"><h3><span>Shared across units</span><a href="https://drive.google.com/drive/folders/1bv94_6JAG9ImekZW_jUYS0LFsnZMNcwi">AI Policy Lab folder</a></h3>
+  <div class="folder shared"><h3><span>Shared across units</span><a href="https://drive.google.com/drive/folders/1bv94_6JAG9ImekZW_jUYS0LFsnZMNcwi">Main program folder</a></h3>
    <ol class="files">
     <li><span class="n">6</span><span><a href="https://docs.google.com/spreadsheets/d/1Rf3TxL69lKtPRSxQZUX_egaa7y8ZIZ0tKPrSwH_ztow/edit">CWSP AI Policy Corpus index</a><span class="k">One row per document read for every unit, with its date and CWSP's reading.</span></span></li>
     <li><span class="n">7</span><span><a href="https://docs.google.com/document/d/1xJvrXbTqJ8LDPZ4lda_X4oxZW1XXroNl9zC3ZOy5Qpc/edit">FER Participant Workbook</a><span class="k">The model the unit baselines follow, built for Forestry and Environmental Resources.</span></span></li>
@@ -195,6 +194,7 @@ footer{background:var(--panel);font-size:15px}
  </dl>
 </div></section>
 <footer class="band"><div class="wrap">
+ <p><a href="../index.html">CWSP home</a> · <a href="index.html">All workbooks</a> · <a href="../ai-policy-lab.html">AI Policy Lab</a> · <a href="https://drive.google.com/drive/folders/1bv94_6JAG9ImekZW_jUYS0LFsnZMNcwi">Main program folder</a></p>
  <p>Prepared by Kirsti Cole, Campus Writing and Speaking Program, NC State University, December 2026. Questions about any file go to kkcole2@ncsu.edu.</p>
 </div></footer>
 <script>

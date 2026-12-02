@@ -153,3 +153,12 @@ table.inventory { min-width: 720px; font-size: .9rem; } table.inventory input, t
 table.inventory td { padding: .35rem; }
 table.project-map td:first-child { width: 55%; }
 .prog-note { font-size: .9rem; color: var(--gray-mid); margin: -.2rem 0 .6rem; }
+
+.brand a { color: inherit; text-decoration: none; } .brand a:hover { color: var(--red); }
+.site-links { margin-left: auto; display: flex; flex-wrap: wrap; gap: .2rem 1.1rem; font-size: .9rem; }
+.site-links a { color: var(--ink); font-weight: 600; } .site-links a:hover { color: var(--red); }
+.files-box { border: 1px solid var(--line); border-left: 4px solid var(--red); padding: .9rem 1.1rem; margin: 1.2rem 0; background: #fff; }
+.files-box .files-h { font-size: 1.1rem; margin: 0 0 .3rem; border: 0; padding: 0; }
+.files-list { margin: .4rem 0 0; padding-left: 1.1rem; columns: 2; column-gap: 2rem; } .files-list li { margin-bottom: .3rem; break-inside: avoid; }
+@media (max-width: 700px) { .files-list { columns: 1; } .site-links { margin-left: 0; } }
+@media print { .files-box { display: none; } }
