@@ -79,7 +79,7 @@ dt{font-weight:700}dd{margin:0}
 .scroll{display:flex;gap:18px;overflow-x:auto;padding:12px max(5vw,16px);border-bottom:1px solid var(--line);font-size:15px;white-space:nowrap}
 .scroll a{color:var(--ink);font-weight:700;text-decoration:none}.scroll a:hover{color:var(--red)}
 @media(min-width:900px){.scroll{position:sticky;top:0;background:var(--bg);z-index:5}}
-footer{font-size:15px}.site{display:flex;flex-wrap:wrap;gap:6px 22px;padding:12px max(5vw,16px);border-bottom:1px solid var(--line);font-size:16px}.site a{color:var(--ink);font-weight:700;min-height:28px}.site a:hover{color:var(--red)}.site .lbl{color:var(--soft)}.strip a{color:#fff;font-size:15px;font-weight:700}
+.dd{position:relative}.dd summary{cursor:pointer;font-weight:700;list-style:none;min-height:28px;text-decoration:underline;text-underline-offset:2px}.dd summary::-webkit-details-marker{display:none}.dd summary::after{content:' \25BE'}.dd summary:hover{color:var(--red)}.ddp{position:absolute;top:calc(100% + 6px);left:0;z-index:10;background:#fff;border:1px solid var(--ink);display:grid;min-width:260px;box-shadow:0 4px 12px rgba(0,0,0,.15)}.ddp a{padding:11px 14px;border-bottom:1px solid var(--line);text-decoration:none}.ddp a:last-child{border-bottom:0}.ddp a:hover{background:#f3f3f3}footer{font-size:15px}.site{display:flex;flex-wrap:wrap;gap:6px 22px;padding:12px max(5vw,16px);border-bottom:1px solid var(--line);font-size:16px}.site a{color:var(--ink);font-weight:700;min-height:28px}.site a:hover{color:var(--red)}.site .lbl{color:var(--soft)}.strip a{color:#fff;font-size:15px;font-weight:700}
 @media(max-width:900px){.roles,.glance{grid-template-columns:repeat(2,minmax(0,1fr))}.map,.anat{grid-template-columns:minmax(0,1fr)}}
 @media(max-width:600px){.head{grid-template-columns:minmax(0,1fr)}.head img{width:56px;height:56px;order:-1}.strip span{font-size:13px;text-align:right}.roles,.glance{grid-template-columns:minmax(0,1fr)}
  .steps li{grid-template-columns:minmax(0,1fr);gap:4px}dl{grid-template-columns:minmax(0,1fr)}dd{margin-bottom:8px}
@@ -87,7 +87,7 @@ footer{font-size:15px}.site{display:flex;flex-wrap:wrap;gap:6px 22px;padding:12p
 @media(prefers-reduced-motion:no-preference){.files li{transition:background .3s}.files li.flash{background:#f3f3f3}}
 </style></head><body>
 <div class="strip"><img alt="NC State University" src="data:image/png;base64,__NC__"><a href="../index.html">Campus Writing and Speaking Program</a></div>
-<nav class="site" aria-label="Site"><span class="lbl">On this site:</span><a href="../index.html">CWSP home</a><span class="lbl">Workbooks:</span><a href="english.html">English</a><a href="psychology.html">Psychology</a><a href="sts.html">Science, Technology and Society</a><a href="../ai-policy-lab.html">AI Policy Lab</a><a href="../ai_literacy_unified.html">AI Literacy Is Not One Thing</a></nav>
+<nav class="site" aria-label="Site"><span class="lbl">On this site:</span><a href="../index.html">CWSP home</a><details class="dd"><summary>Workbooks</summary><div class="ddp"><a href="english.html">English</a><a href="psychology.html">Psychology</a><a href="sts.html">Science, Technology and Society</a></div></details><a href="../ai-policy-lab.html">AI Policy Lab</a><a href="../ai_literacy_unified.html">AI Literacy Is Not One Thing</a></nav>
 <header class="band"><div class="wrap">
  <div class="head"><div>
   <h1>AI Policy Lab: how to read your unit's folder</h1>
@@ -130,15 +130,15 @@ footer{font-size:15px}.site{display:flex;flex-wrap:wrap;gap:6px 22px;padding:12p
  <p>Months differ by unit, so the workbook's How this works section gives your unit's own timing.</p>
  <ol class="steps">
   <li><div class="when">1. Before the first session</div><div>Each person completes the steps for their role above.</div></li>
-  <li><div class="when">2. Map<small>Workbook Part 3</small></div><div>For each outcome, the group names where students show it, who grades it, what students produce there, and what an AI tool does with the work.</div></li>
-  <li><div class="when">3. Read the policies<small>Workbook Part 4, Unit Baseline document</small></div><div>The group reads what peer departments and the field's societies have written, and corrects any reading it judges wrong.</div></li>
+  <li><div class="when">2. Read the policies<small>Workbook Part 3, Unit Baseline document</small></div><div>The group reads what peer departments and the field's societies have written, and corrects any reading it judges wrong.</div></li>
+  <li><div class="when">3. Map<small>Workbook Part 4</small></div><div>For each outcome, the group names where students show it, who grades it, what students produce there, and what an AI tool does with the work.</div></li>
   <li><div class="when">4. Decide<small>Workbook Part 5, Unit Baseline document</small></div><div>For each outcome the group records use, limit, or refuse, with its reason, and drafts the unit's recommendations.</div></li>
-  <li><div class="when">5. Submit<small>Recorder</small></div><div>The recorder submits the workbook and pastes the final rows into the Unit Worksheet.</div></li>
+  <li><div class="when">5. Submit<small>Recorder</small></div><div>The recorder submits the workbook and pastes the final rows into the Unit Worksheet, and the unit carries its revised outcomes into its assessment plan.</div></li>
  </ol>
 </div></section>
 <section class="band" id="entry"><div class="wrap">
  <h2>How to read a policy entry</h2>
- <p>Every peer entry, in the Unit Baseline document and in Part 4 of the workbook, has the same parts, and only the last part is CWSP's interpretation.</p>
+ <p>Every peer entry, in the Unit Baseline document and in Part 3 of the workbook, has the same parts, and only the last part is CWSP's interpretation.</p>
  <div class="anat">
   <table class="entry"><caption>Sample entry, from the Psychology baseline</caption><tbody>
    <tr><th scope="row">Program</th><td>Maryland, Department of Psychology (all graduate programs)</td></tr>
@@ -168,7 +168,8 @@ footer{font-size:15px}.site{display:flex;flex-wrap:wrap;gap:6px 22px;padding:12p
  <p>Prepared by Kirsti Cole, Campus Writing and Speaking Program, NC State University, December 2026. Questions about any file go to kkcole2@ncsu.edu.</p>
 </div></footer>
 <script>
-{const U=__U__;const btns=[...document.querySelectorAll('.picker button')];
+{document.addEventListener('click',e=>{document.querySelectorAll('details.dd[open]').forEach(d=>{if(!d.contains(e.target))d.open=false})});document.addEventListener('keydown',e=>{if(e.key==='Escape')document.querySelectorAll('details.dd[open]').forEach(d=>{d.open=false})});
+const U=__U__;const btns=[...document.querySelectorAll('.picker button')];
 function set(u,flash){const d=U[u];if(!d)return;
  document.querySelectorAll('[data-k]').forEach(a=>{a.href=d[a.dataset.k]});
  btns.forEach(b=>b.setAttribute('aria-pressed',String(b.dataset.u===u)));

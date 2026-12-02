@@ -55,13 +55,13 @@ function updateProgress() {
   document.getElementById('progress-label').textContent = pct + '%';
 }
 
-/* The act written in Part 3 appears above the decision in Part 5, so the Lab decides on the act. */
+/* The act written in Part 4 appears above the decision in Part 5, so the Lab decides on the act. */
 function mirrorActs() {
   OUTCOMES.forEach((_, i) => {
     const k = i + 1, m = document.getElementById('d' + k + '-act-mirror');
     if (!m) return;
     const act = val('m' + k + '-act');
-    m.textContent = act ? 'What students produce there: ' + act : 'Question 2 for this outcome is not yet answered in Part 3.';
+    m.textContent = act ? 'What students produce there: ' + act : 'Question 2 for this outcome is not yet answered in Part 4.';
   });
 }
 
@@ -150,7 +150,7 @@ function submitWork() {
   const note = document.getElementById('req-note'), st = document.getElementById('submit-status'), btn = document.getElementById('submit-btn');
   const who = identity(); if (!who) { note.textContent = 'Enter your name and NC State email under "Who you are" first.'; return; }
   const mapped = OUTCOMES.some((_, i) => val('m' + (i + 1) + '-act').length > 15);
-  if (!mapped) { note.textContent = 'Map at least one outcome in Part 3 before submitting.'; toast(note.textContent); const c = document.getElementById('o1'); if (c && c.tagName === 'DETAILS') c.open = true; document.getElementById('m1-act').focus(); return; }
+  if (!mapped) { note.textContent = 'Map at least one outcome in Part 4 before submitting.'; toast(note.textContent); const c = document.getElementById('o1'); if (c && c.tagName === 'DETAILS') c.open = true; document.getElementById('m1-act').focus(); return; }
   note.textContent = '';
   const data = describe({ certificate_name: who.name, certificate_email: who.email, module: MODULE, page: PAGE, timestamp: new Date().toISOString(), program: 'CHASS Accelerator', unit: UNIT });
   Object.assign(data, answers());
@@ -239,3 +239,6 @@ document.addEventListener('DOMContentLoaded', () => {
   fields().forEach(el => { el.addEventListener('input', save); el.addEventListener('change', save); });
   load(); restoreFromLink(); updateSidebar(); renderRows();
 });
+
+document.addEventListener('click', e => { document.querySelectorAll('details.dd[open]').forEach(d => { if (!d.contains(e.target)) d.open = false; }); });
+document.addEventListener('keydown', e => { if (e.key === 'Escape') document.querySelectorAll('details.dd[open]').forEach(d => { d.open = false; }); });

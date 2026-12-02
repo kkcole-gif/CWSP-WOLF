@@ -24,6 +24,9 @@ PRODUCTS = [
     ('prod-philosophy', 'Program philosophy of use',
      'In [program], [acts] are the judgment the degree certifies. We [use, limit, refuse] AI for [acts] because [reasons grounded in the discipline]. Students are accountable for [ ]. Reviewed [when].',
      'One page recording the program\'s decisions and their reasons, kept as the Lab\'s written record.'),
+    ('prod-assess', 'Assessment plan update',
+     'Outcome as revised: [ ].\nWhere it is assessed: [course and assignment].\nMeasure: [rubric criterion or other evidence].\nTarget: [ ].\nWho reports, and when: [ ].',
+     'Once the unit adopts a revised outcome, the same wording goes into the program\'s assessment plan, so the outcome on file with the university matches the one the faculty decided.'),
 ]
 
 GLOSSARY = [
@@ -85,7 +88,7 @@ def outcome_block(i, o, n, collapse):
     {field(f"m{k}-site", "1. Where do students show this outcome?", "Name the course and the assignment, for example a capstone paper in a 400-level course.", 2, o.get("site", ""))}
     {field(f"m{k}-who", "Who grades it?", "The instructor, a committee, a program review, or someone else.", 2)}
     {field(f"m{k}-act", "2. What do students produce or perform there?", "Describe the work in a sentence, for example a ten-page paper presented to the class. Where the outcome names only thinking (analyze, explain), this sentence supplies what it leaves out.", 3)}
-    {field(f"m{k}-model", "3. What does an AI tool do with this kind of work?", "Use your notes from the exercise at the start of Part 3. Say what the tool did well and what it got wrong or left out, and, where EAB's findings on AI skills in your graduates' occupations apply, what they show.", 4)}'''
+    {field(f"m{k}-model", "3. What does an AI tool do with this kind of work?", "Use your notes from the exercise at the start of Part 4. Say what the tool did well and what it got wrong or left out, and, where EAB's findings on AI skills in your graduates' occupations apply, what they show.", 4)}'''
     return wrap(k, 'o', o['text'], body, collapse, o['program'])
 
 
@@ -243,7 +246,7 @@ def build(u):
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Source+Sans+3:ital,wght@0,400;0,600;0,700;1,400&family=Source+Serif+4:opsz,wght@8..60,600;8..60,700&display=swap">
-<link rel="stylesheet" href="css/workbook.css?v=4">
+<link rel="stylesheet" href="css/workbook.css?v=5">
 </head>
 <body>
 <a class="skip" href="#main">Skip to content</a>
@@ -252,7 +255,7 @@ def build(u):
   <p class="brand-sub">CHASS Curriculum Accelerator · {e(u["unit"])}</p>
   <nav class="site-links" aria-label="Site">
     <a href="guide.html#{e(u["slug"])}">Reader's guide</a>
-    <a href="index.html">All workbooks</a>
+    <details class="dd"><summary>Workbooks</summary><div class="ddp"><a href="english.html">English</a><a href="psychology.html">Psychology</a><a href="sts.html">Science, Technology and Society</a></div></details>
     <a href="../ai-policy-lab.html">AI Policy Lab</a>
     <a href="../ai_literacy_unified.html">AI literacy framework</a>
   </nav>
@@ -286,14 +289,14 @@ def build(u):
     <a href="#literacy">Three levels, in {e(u["short"])}</a>
     <p class="sidebar-part">2 · Baseline</p>
     <a href="#baseline">Your record</a>
-    <p class="sidebar-part">3 · Map</p>
+    <p class="sidebar-part">3 · Policy</p>
+    <a href="#policy">What peers and the field say</a>
+    <a href="#policy-read">Your reading</a>
+    <p class="sidebar-part">4 · Map</p>
     <a href="#tryit">Try one assignment</a>
     <a href="#inventory">Course inventory</a>
     <a href="#example">Worked example</a>
     {nav_o}
-    <p class="sidebar-part">4 · Policy</p>
-    <a href="#policy">What peers and the field say</a>
-    <a href="#policy-read">Your reading</a>
     <p class="sidebar-part">5 · Lab</p>
     {nav_d}
     <a href="#products">Products</a>
@@ -346,11 +349,11 @@ def build(u):
   <ol class="steps">
     <li><strong>Part 1, Literacy.</strong> Read CWSP's short account of AI in your discipline and answer three questions. <span class="time">{sch["lit"]}</span></li>
     <li><strong>Part 2, Baseline.</strong> Look over the outcomes your programs filed and CWSP's notes on them. <span class="time">{sch["base"]}</span></li>
-    <li><strong>Part 3, Map.</strong> Try one of your own assignments in an AI tool, then answer the first three questions for each outcome in a session. <span class="time">{sch["map"]}</span></li>
-    <li><strong>Part 4, Policy.</strong> Read a short summary of what other departments and the field's organizations have decided. <span class="time">{sch["policy"]}</span></li>
+    <li><strong>Part 3, Policy.</strong> Read a short summary of what other departments and the field's organizations have decided. <span class="time">{sch["policy"]}</span></li>
+    <li><strong>Part 4, Map.</strong> Try one of your own assignments in an AI tool, then answer the first three questions for each outcome in a session. <span class="time">{sch["map"]}</span></li>
     <li><strong>Part 5, Lab.</strong> Answer the fourth question for each outcome, give the reason, and write up the decision. <span class="time">{sch["lab"]}</span></li>
   </ol>
-  <p>CWSP and your department head set the session dates. To submit, the group needs answers for at least one outcome in Part 3.</p>
+  <p>CWSP and your department head set the session dates. To submit, the group needs answers for at least one outcome in Part 4.</p>
   <h3>One recorder, one copy</h3>
   <p>Because the workbook saves in one web browser at a time, the department head names one recorder (often the head), who keeps the unit's copy and types for the group during and between sessions. Everyone else reads the same pages. Members who want to jot down answers before a session do so in their own browser, where no one else sees them until they bring them to the session. After each session the recorder downloads the rows at the end of the page and pastes them into the unit's <a href="{e(u["worksheet_url"])}" target="_blank" rel="noopener">Google Sheet<span class="sr-only"> (opens in a new window)</span></a>, which holds what the group agreed.</p>
   <details class="panel"><summary>How saving works</summary><div class="panel-body">
@@ -378,9 +381,9 @@ def build(u):
   <p class="time">{sch["lit"]}</p>
   <p>CWSP's framework reads AI at three levels, taken in order: describe what the system is and what it does to an act, analyze whose interests and labor it carries and what it leaves out, and decide what the program does about it. Above each prompt is CWSP's reading of the level in your discipline, which the {e(G)} corrects wherever it misdescribes the field.</p>
   <div class="level"><h3>Describe</h3><p class="reading">{e(u["literacy"]["describe"])}</p>
-    {field("lit-acts", "Name the acts your outcomes ask of students", "List what students write, say, build, or present in the program, such as a seminar paper, a poster, a lab report, or a capstone talk. These acts return in Part 3, one per outcome.", 3)}</div>
+    {field("lit-acts", "Name the acts your outcomes ask of students", "List what students write, say, build, or present in the program, such as a seminar paper, a poster, a lab report, or a capstone talk. These acts return in Part 4, one per outcome.", 3)}</div>
   <div class="level"><h3>Analyze</h3><p class="reading">{e(u["literacy"]["analyze"])}</p>
-    {field("lit-analyze", "What does a model carry into those acts, and what does it leave out?", "A sentence or two is enough. The exercise at the start of Part 3 gives the group evidence for this answer.", 3)}</div>
+    {field("lit-analyze", "What does a model carry into those acts, and what does it leave out?", "A sentence or two is enough. The exercise at the start of Part 4 gives the group evidence for this answer.", 3)}</div>
   <div class="level"><h3>Decide</h3><p class="reading">{e(u["literacy"]["decide"])}</p>
     {field("lit-certify", "Which acts are the judgment the degree certifies?", "Name two or three, which the Lab returns to. See Terms used here for what the phrase means.", 3)}</div>
   {stuck}
@@ -404,7 +407,28 @@ def build(u):
   {field("base-hold", "Does the reading hold?", "Say where the reading matches the program you teach and where it misses.", 3)}
   {stuck}
 
-  <h2 id="tryit"><span class="part">Part 3 · Map</span>Try one assignment</h2>
+  <h2 id="policy"><span class="part">Part 3 · Policy</span>What peers and the field say</h2>
+  <p class="time">{sch["policy"]}</p>
+  <p>These readings let the {e(G)} see what other departments and the field's societies have written, and where their wording created problems for the people following it, so the unit's own statement avoids the same problems.</p>
+  {f'<p>{e(u["policy_note"])}</p>' if u.get("policy_note") else ''}
+  <p class="reading"><strong>In brief.</strong> {e(u["plain_finding"])}</p>
+  <p class="small">Full peer record: <a href="{e(u["unit_baseline_doc_url"])}" target="_blank" rel="noopener">Writing AI Policy in {e(u["unit"])}: Unit Baseline<span class="sr-only"> (opens in a new window)</span></a>, read from the AI Governance Census department layer (31 institutions, November 2026), with the menu and the Lab frames. It sits in the unit's <a href="{e(u["unit_folder_url"])}" target="_blank" rel="noopener">AI Policy Lab folder<span class="sr-only"> (opens in a new window)</span></a> beside this workbook's Google Sheet and baseline.</p>
+  <details class="panel"><summary>The full finding and each document ({len(u["policies"])})</summary><div class="panel-body">
+    <p>{e(u["policy_intro"])}</p>
+    <p class="small">The full peer record, with the menu of decisions and the Lab tables, is in <a href="{e(u["doc_url"])}" target="_blank" rel="noopener">Writing AI Policy in {e(u["unit"])}: Unit Baseline<span class="sr-only"> (opens in a new window)</span></a>.</p>
+    <p class="reading">{e(u["policy_finding"])}</p>
+    <div class="policies">{''.join(policy_card(p) for p in u["policies"])}</div>
+  </div></details>
+  <details class="panel"><summary>How to read a policy for where its language breaks</summary><div class="panel-body">
+    <p>When authors write governance documents under institutional pressure, the language records more than they intended. Look for hedging (strongly discouraged), contradictions between sections or between two documents on one campus, silences where governance should be explicit, frameworks borrowed beyond their scope, and dates (language accurate when written and no longer true). The full method and the AI Governance Census are in the <a href="https://cwspwolf.com/ai-policy-workbook.html" target="_blank" rel="noopener">AI Policy Workbook<span class="sr-only"> (opens in a new window)</span></a>.</p>
+  </div></details>
+  <h3 id="policy-read">Your reading</h3>
+  {field("pol-nearest", "Which document comes nearest to what your program would write, and why?", "Open the full finding above to see each document.", 3)}
+  {field("pol-break", "Where does one of these documents break, in your reading?", "Choose one and name the sentence. The panel above lists what to look for.", 3)}
+  {field("pol-genre", "What form should your unit's statement take?", "A set of rules, a clause added to an existing policy, a statement of principle, a policy for each assignment, or something else.", 3)}
+  {stuck}
+
+  <h2 id="tryit"><span class="part">Part 4 · Map</span>Try one assignment</h2>
   <p class="time">{sch["try"]}</p>
   <p>Before mapping, each member tries one of their own assignments in the AI tool NC State provides (Gemini, signed in with your NC State account, or another tool on OIT's approved list, so the prompt stays within university data protections). Paste the assignment prompt as students receive it, read what comes back, and note what the response does well and what it gets wrong or leaves out for your discipline. The group brings these notes to the mapping session, where they become evidence for the column on what a model does to the act.</p>
   {field("try-prompt", "The assignment you tried", "Name the course and paste or summarize the prompt.", 3)}
@@ -434,31 +458,10 @@ def build(u):
   {grouped(u, lambda i, o, c: outcome_block(i, o, n, c), 'map')}
   {stuck}
 
-  <h2 id="policy"><span class="part">Part 4 · Policy</span>What peers and the field say</h2>
-  <p class="time">{sch["policy"]}</p>
-  <p>These readings let the {e(G)} see what other departments and the field's societies have written, and where their wording created problems for the people following it, so the unit's own statement avoids the same problems.</p>
-  {f'<p>{e(u["policy_note"])}</p>' if u.get("policy_note") else ''}
-  <p class="reading"><strong>In brief.</strong> {e(u["plain_finding"])}</p>
-  <p class="small">Full peer record: <a href="{e(u["unit_baseline_doc_url"])}" target="_blank" rel="noopener">Writing AI Policy in {e(u["unit"])}: Unit Baseline<span class="sr-only"> (opens in a new window)</span></a>, read from the AI Governance Census department layer (31 institutions, November 2026), with the menu and the Lab frames. It sits in the unit's <a href="{e(u["unit_folder_url"])}" target="_blank" rel="noopener">AI Policy Lab folder<span class="sr-only"> (opens in a new window)</span></a> beside this workbook's Google Sheet and baseline.</p>
-  <details class="panel"><summary>The full finding and each document ({len(u["policies"])})</summary><div class="panel-body">
-    <p>{e(u["policy_intro"])}</p>
-    <p class="small">The full peer record, with the menu of decisions and the Lab tables, is in <a href="{e(u["doc_url"])}" target="_blank" rel="noopener">Writing AI Policy in {e(u["unit"])}: Unit Baseline<span class="sr-only"> (opens in a new window)</span></a>.</p>
-    <p class="reading">{e(u["policy_finding"])}</p>
-    <div class="policies">{''.join(policy_card(p) for p in u["policies"])}</div>
-  </div></details>
-  <details class="panel"><summary>How to read a policy for where its language breaks</summary><div class="panel-body">
-    <p>When authors write governance documents under institutional pressure, the language records more than they intended. Look for hedging (strongly discouraged), contradictions between sections or between two documents on one campus, silences where governance should be explicit, frameworks borrowed beyond their scope, and dates (language accurate when written and no longer true). The full method and the AI Governance Census are in the <a href="https://cwspwolf.com/ai-policy-workbook.html" target="_blank" rel="noopener">AI Policy Workbook<span class="sr-only"> (opens in a new window)</span></a>.</p>
-  </div></details>
-  <h3 id="policy-read">Your reading</h3>
-  {field("pol-nearest", "Which document comes nearest to what your program would write, and why?", "Open the full finding above to see each document.", 3)}
-  {field("pol-break", "Where does one of these documents break, in your reading?", "Choose one and name the sentence. The panel above lists what to look for.", 3)}
-  {field("pol-genre", "What form should your unit's statement take?", "A set of rules, a clause added to an existing policy, a statement of principle, a policy for each assignment, or something else.", 3)}
-  {stuck}
-
   <h2 id="lab"><span class="part">Part 5 · Lab</span>Decisions</h2>
   <p class="time">{sch["lab"]}</p>
   {'<p class="small">The program chosen under Who you are applies here as well.</p>' if len(progs) > 1 else ''}
-  <p>In the Lab, the group answers the fourth question for each outcome: a decision, the reason in the discipline's terms, and what the decision becomes in writing. The Lab counts refusal with a reason as a decision. The answer to question 2 from Part 3 appears above each decision for reference.</p>
+  <p>In the Lab, the group answers the fourth question for each outcome: a decision, the reason in the discipline's terms, and what the decision becomes in writing. The Lab counts refusal with a reason as a decision. The answer to question 2 from Part 4 appears above each decision for reference.</p>
   <dl class="decisions">{decisions_dl}</dl>
   {grouped(u, decision_block, 'lab')}
 
@@ -503,7 +506,7 @@ const OUTCOME_META = {meta_js};
 const EXAMPLE = {example_js};
 const DEFAULT_PROGRAM = {json.dumps(u.get('default_program', ''))};
 </script>
-<script src="js/workbook.js?v=4"></script>
+<script src="js/workbook.js?v=5"></script>
 </body>
 </html>
 '''
