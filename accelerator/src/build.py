@@ -322,7 +322,7 @@ def build(u):
       <li><a href="{e(u["baseline_url"])}" target="_blank" rel="noopener">CWSP Unit Baseline (sheet)<span class="sr-only"> (opens in a new window)</span></a></li>
       <li><a href="{e(u["worksheet_url"])}" target="_blank" rel="noopener">Unit Worksheet (sheet)<span class="sr-only"> (opens in a new window)</span></a></li>
       <li><a href="{e(u["doc_url"])}" target="_blank" rel="noopener">Peer Policy Record (document)<span class="sr-only"> (opens in a new window)</span></a></li>
-      <li><a href="https://docs.google.com/spreadsheets/d/1Rf3TxL69lKtPRSxQZUX_egaa7y8ZIZ0tKPrSwH_ztow/edit" target="_blank" rel="noopener">CWSP AI Policy Corpus index<span class="sr-only"> (opens in a new window)</span></a></li>
+      <li><a href="{e(u["corpus_url"])}" target="_blank" rel="noopener">CWSP AI Policy Corpus index, filtered to {e(u["unit"])}<span class="sr-only"> (opens in a new window)</span></a></li>
     </ul>
   </div>
 

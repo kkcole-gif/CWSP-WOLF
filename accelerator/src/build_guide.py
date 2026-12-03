@@ -3,17 +3,17 @@ CW=open('/home/claude/cwsp-wolf/accelerator/src/assets/cwsp.b64').read(); NC=ope
 D='https://docs.google.com/document/d/'; S='https://docs.google.com/spreadsheets/d/'; F='https://drive.google.com/drive/folders/'
 units={
  'sts':{'name':'Science, Technology and Society','short':'STS','wb':'https://cwspwolf.com/accelerator/sts.html','wbl':'sts.html','folder':F+'1xVyAVOmBtP-X85tMaZK3cTqB8CZHRf1l',
-  'doc':D+'1MlbPZWD53KrPYBL9RMHtToJtBF3e5MU1OgZd-LwpH3w/edit','sheet':S+'1ZCB3YD8tuJKnrfoTeF4kujB2dHmppA7VxcvY3EBDdTA/edit','ws':S+'1TsyC8udpZjqhvwnrlHxfLeUrYjj8btqtZF3op8eXGns/edit','corpus':F+'1w7NKpTlNZed3eM2vjUbeQe1l7PmFDWdW',
+  'doc':D+'1MlbPZWD53KrPYBL9RMHtToJtBF3e5MU1OgZd-LwpH3w/edit','sheet':S+'1ZCB3YD8tuJKnrfoTeF4kujB2dHmppA7VxcvY3EBDdTA/edit','ws':S+'1TsyC8udpZjqhvwnrlHxfLeUrYjj8btqtZF3op8eXGns/edit','corpus':'https://docs.google.com/spreadsheets/d/1Rf3TxL69lKtPRSxQZUX_egaa7y8ZIZ0tKPrSwH_ztow/edit?gid=831558593&fvid=7003#gid=831558593',
   'programs':'STS BA and BS, which file one set of outcomes','lead':'Madhusudan Katti and Patsy Sibley, with a graduate assistant',
   'stats':[['2','outcome statements on file'],['0','counted as communication (both name a cognitive verb only)'],['2 of 31','universities with unit-level AI language, both in host units'],['9','menu items, including AI as object of study']],
   'record':"Texas A&M History and Arizona's College of Information Science carry AI language. Handbooks at eight more institutions were read and are silent, and 21 publish nothing at the unit level. NC State STS has no unit document, so the campus rule governs."},
  'english':{'name':'English','short':'English','wb':'https://cwspwolf.com/accelerator/english.html','wbl':'english.html','folder':F+'1ghtYvXH1we9591CQRq4K3UCYE506uu_i',
-  'doc':D+'1IW0XWKNLFFRV6cyOXQXTvlyiEie5F_FX-TloJWdPFqI/edit','sheet':S+'1z9q_tteKa24pVQYin_WSLekbonhiZop3Gd-kDsnixd8/edit','ws':S+'1-npUJrL4BN72ovVEIyr3IfLIn-PoPh6kcdspkzQjSVs/edit','corpus':F+'1b1ys0d644uAA5xtp4tHalqCx1BfU2oxf',
+  'doc':D+'1IW0XWKNLFFRV6cyOXQXTvlyiEie5F_FX-TloJWdPFqI/edit','sheet':S+'1z9q_tteKa24pVQYin_WSLekbonhiZop3Gd-kDsnixd8/edit','ws':S+'1-npUJrL4BN72ovVEIyr3IfLIn-PoPh6kcdspkzQjSVs/edit','corpus':'https://docs.google.com/spreadsheets/d/1Rf3TxL69lKtPRSxQZUX_egaa7y8ZIZ0tKPrSwH_ztow/edit?gid=831558593&fvid=7001#gid=831558593',
   'programs':'English BA, English MA, Creative Writing MFA, and Technical Communication MS, with the CRDM PhD and the Digital Humanities certificate, and the AI Learning Pathway as a planned certificate','lead':'Huiling Ding and Jason Swarts (AI Learning Pathway), Christin Phelps and Elizabeth Wagner (Professional Writing)',
   'stats':[['72','outcome statements on file across six programs'],['30 of 46','learning outcomes counted as communication'],['17 of 31','universities with unit-level AI documents in English'],['10','menu items, including writing support outside class']],
   'record':"Most English units leave the rule to each instructor, and first-year writing programs, writing centers, and graduate handbooks hold the rules there are. NC State English has no published policy, but the faculty has decided against AI in grading or responding to student work and against detectors."},
  'psychology':{'name':'Psychology','short':'Psychology','wb':'https://cwspwolf.com/accelerator/psychology.html','wbl':'psychology.html','folder':F+'1lxLjr037CkyfsTRjVLGYeAziwgP-335N',
-  'doc':D+'13QWrz_gzjI4PsUus-K3WxP75K-E1N2hOaXRNMAr-XIE/edit','sheet':S+'1soOTYe-L4vtKV3_DM4XithCTh3n4WsBC-JAB8Pabo5c/edit','ws':S+'1Pg-LFe7_ydfoRrQjJ8NpR-7y2BIrcjXGHLkOMIY5Om8/edit','corpus':F+'1qMsorIf0TCRhCOjH687zbpGiJlg5bLea',
+  'doc':D+'13QWrz_gzjI4PsUus-K3WxP75K-E1N2hOaXRNMAr-XIE/edit','sheet':S+'1soOTYe-L4vtKV3_DM4XithCTh3n4WsBC-JAB8Pabo5c/edit','ws':S+'1Pg-LFe7_ydfoRrQjJ8NpR-7y2BIrcjXGHLkOMIY5Om8/edit','corpus':'https://docs.google.com/spreadsheets/d/1Rf3TxL69lKtPRSxQZUX_egaa7y8ZIZ0tKPrSwH_ztow/edit?gid=831558593&fvid=7002#gid=831558593',
   'programs':'Psychology BA, MS, and PhD, where the MS and PhD file the same six outcomes','lead':'Daniel Gruehn, with the undergraduate committee',
   'stats':[['5 + 6','outcome statements on file (BA, then MS and PhD)'],['1 + 1','counted as communication'],['15 of 31','universities with unit-level AI documents in psychology'],['11','menu items, including exams, theses, and clinical training']],
   'record':"Nearly every rule governs a graduate milestone: comprehensive and qualifying exams, theses and dissertations, or clinical training. No department located sets a rule for undergraduate coursework. NC State Psychology has no unit document, so the campus rule governs every milestone."}}
@@ -107,13 +107,12 @@ dt{font-weight:700}dd{margin:0}
     <li><span class="n">2</span><span><a data-k="wb" href="#">Accelerator workbook (web page)</a><span class="k">The whole sequence in five parts, with saving and submitting.</span></span></li>
     <li><span class="n">3</span><span><a data-k="ws" href="#">CHASS Accelerator Unit Worksheet (Google Sheet)</a><span class="k">The unit's working copy of the group's rows, one per outcome.</span></span></li>
     <li><span class="n">4</span><span><a data-k="doc" href="#">Peer Policy Record (Google Doc)</a><span class="k">What peer departments and the field's societies have written, with the menu of decisions.</span></span></li>
-    <li><span class="n">5</span><span><a data-k="corpus" href="#">Policy corpus folder</a><span class="k">Copies of the documents the Peer Policy Record cites.</span></span></li>
+    <li><span class="n">5</span><span><a data-k="corpus" href="#">CWSP AI Policy Corpus index (Google Sheet)</a><span class="k">Every document read for your unit, with a link to each, its date, and what it governs. Opens filtered to your unit.</span></span></li>
    </ol></div>
   <div class="folder shared"><h3><span>Shared across units</span></h3>
    <ol class="files">
-    <li><span class="n">6</span><span><a href="https://docs.google.com/spreadsheets/d/1Rf3TxL69lKtPRSxQZUX_egaa7y8ZIZ0tKPrSwH_ztow/edit">CWSP AI Policy Corpus index</a><span class="k">One row per document read, for every unit, with its date and CWSP's reading.</span></span></li>
-    <li><span class="n">7</span><span><a href="../ai_literacy_unified.html">AI Literacy Is Not One Thing</a><span class="k">The three questions (describe, analyze, decide) behind every part.</span></span></li>
-    <li><span class="n">8</span><span><a href="../ai-policy-lab.html">AI Policy Lab</a><span class="k">The Lab format: the menu, the five principles, and the norming tests.</span></span></li>
+    <li><span class="n">6</span><span><a href="../ai_literacy_unified.html">AI Literacy Is Not One Thing</a><span class="k">The three questions (describe, analyze, decide) behind every part.</span></span></li>
+    <li><span class="n">7</span><span><a href="../ai-policy-lab.html">AI Policy Lab</a><span class="k">The Lab format: the menu, the five principles, and the norming tests.</span></span></li>
    </ol>
 </div>
  </div>
