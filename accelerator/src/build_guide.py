@@ -21,16 +21,17 @@ U=json.dumps(units)
 html=r'''<!DOCTYPE html>
 <html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
 <title>AI Policy Lab Reader's Guide | NC State CWSP</title><meta name="robots" content="noindex, nofollow">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Roboto:ital,wght@0,400;0,500;0,700;1,400&display=swap">
 <style>
 /* VOICE: a program office's field guide, plain and exact, for faculty new to this work
    IDEA: the folder itself, drawn as tabbed files in the order a working group opens them
    PICTURE: a folder map with numbered files, rewired by the unit picker
-   COLOUR and TYPE: NC State Wolfpack Red #CC0000, black, white, light gray panels; Arial
+   COLOUR and TYPE: NC State Wolfpack Red #CC0000, black, white, light gray panels; Roboto with Arial fallback
    LAYOUT: red brand strip, title and unit picker, folder map, then role, files, order, entry anatomy, glance, terms */
 :root{color-scheme:only light;--bg:#fff;--ink:#000;--soft:#4a4a4a;--panel:#fff;--line:#bdbdbd;--red:#CC0000;--redbg:#CC0000;--tab:#fff}
 *{box-sizing:border-box;min-width:0}
-body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.55 Arial,"Helvetica Neue",Helvetica,sans-serif;overflow-x:clip}
-a{color:var(--red);text-underline-offset:2px}a:focus-visible,button:focus-visible{outline:3px solid var(--red);outline-offset:2px}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.55 Roboto,Arial,"Helvetica Neue",Helvetica,sans-serif;overflow-x:clip}
+a{color:#990000;text-underline-offset:2px}a:focus-visible,button:focus-visible{outline:3px solid var(--red);outline-offset:2px}
 .strip{background:var(--redbg);display:flex;align-items:center;justify-content:space-between;gap:16px;padding:10px max(5vw,16px)}
 .strip img{height:46px;display:block}.strip span{color:#fff;font-size:15px;font-weight:700}
 .wrap{max-width:1240px;margin:0 auto}
@@ -40,8 +41,8 @@ h1{font-size:clamp(32px,4.6vw,48px);line-height:1.05;margin:0 0 14px;text-wrap:b
 h2{font-size:clamp(24px,3vw,32px);line-height:1.1;margin:0 0 10px;text-wrap:balance}
 h3{font-size:19px;margin:0 0 6px}
 p{max-width:70ch;margin:0 0 12px}.lede{font-size:19px;color:var(--soft)}
-.head{display:grid;grid-template-columns:minmax(0,1fr) 120px;gap:24px;align-items:start}
-.head img{width:120px;height:120px}
+.head{display:grid;grid-template-columns:88px minmax(0,1fr);gap:22px;align-items:start}
+.head img{width:88px;height:88px;margin-top:4px}
 .picker{display:flex;flex-wrap:wrap;gap:8px;margin:18px 0 6px}
 .picker button{font:inherit;font-size:16px;font-weight:700;min-height:44px;padding:0 18px;border:2px solid var(--ink);background:var(--bg);color:var(--ink);border-radius:2px;cursor:pointer}
 .picker button[aria-pressed=true]{background:var(--redbg);border-color:var(--redbg);color:#fff}
@@ -53,22 +54,22 @@ p{max-width:70ch;margin:0 0 12px}.lede{font-size:19px;color:var(--soft)}
 .files{list-style:none;margin:12px 0 0;padding:0;display:grid;gap:8px}
 .files li{display:grid;grid-template-columns:36px minmax(0,1fr);gap:12px;align-items:start;background:var(--tab);border:1px solid var(--line);padding:10px 12px}
 .n{width:32px;height:32px;border-radius:50%;background:var(--ink);color:var(--bg);display:grid;place-items:center;font-weight:700;font-size:15px}
-.files .k{font-size:13px;color:var(--soft);display:block}
+.files .k{font-size:15px;color:var(--soft);display:block}
 .files li.dim{opacity:.7}.files li.dim .n{background:var(--soft)}
 .shared{border-top-color:var(--ink)}.shared::before{background:var(--ink)}
 .roles{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px;margin-top:18px}
 .role{border-top:4px solid var(--red);padding-top:12px}
-.role .t{font-size:14px;color:var(--soft);margin-bottom:6px}
+.role .t{font-size:15px;color:var(--soft);margin-bottom:6px}
 .role ol{margin:0;padding-left:20px}.role li{margin-bottom:6px}
 table{border-collapse:collapse;width:100%;margin-top:16px;font-size:16px}
 th,td{text-align:left;vertical-align:top;padding:10px 12px;border-bottom:1px solid var(--line)}
-th{font-size:14px;color:var(--soft);font-weight:700;border-bottom:2px solid var(--ink)}
+th{font-size:15px;color:var(--soft);font-weight:700;border-bottom:2px solid var(--ink)}
 td:first-child{font-weight:700;width:22%}td.time{white-space:nowrap}
 .steps{list-style:none;margin:18px 0 0;padding:0;display:grid;gap:0}
 .steps li{display:grid;grid-template-columns:170px minmax(0,1fr);gap:20px;padding:16px 0;border-bottom:1px solid var(--line)}
-.steps .when{font-weight:700;color:var(--red)}.steps .when small{display:block;color:var(--soft);font-weight:400;font-size:14px}
+.steps .when{font-weight:700;color:var(--red)}.steps .when small{display:block;color:var(--soft);font-weight:400;font-size:15px}
 .anat{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:28px;margin-top:16px}
-.entry{border:2px solid var(--ink);margin-top:0;align-self:start}.entry caption{text-align:left;font-size:14px;color:var(--soft);padding-bottom:6px}.entry th{width:38%;font-size:15px;color:var(--ink);border-bottom:1px solid var(--line);border-right:1px solid var(--line)}.entry td:first-child{font-weight:400;width:auto}.entry tr:last-child th,.entry tr:last-child td{border-bottom:0}
+.entry{border:2px solid var(--ink);margin-top:0;align-self:start}.entry caption{text-align:left;font-size:15px;color:var(--soft);padding-bottom:6px}.entry th{width:38%;font-size:15px;color:var(--ink);border-bottom:1px solid var(--line);border-right:1px solid var(--line)}.entry td:first-child{font-weight:400;width:auto}.entry tr:last-child th,.entry tr:last-child td{border-bottom:0}
 .keys{margin:0;padding-left:20px}.keys li{margin-bottom:8px}
 .glance{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:16px;margin:18px 0}
 .stat{background:#fff;border:1px solid var(--line);padding:16px;border-left:6px solid var(--redbg)}
@@ -81,18 +82,19 @@ dt{font-weight:700}dd{margin:0}
 @media(min-width:900px){.scroll{position:sticky;top:0;background:var(--bg);z-index:5}}
 .dd{position:relative}.dd summary{cursor:pointer;font-weight:700;list-style:none;min-height:28px;text-decoration:underline;text-underline-offset:2px}.dd summary::-webkit-details-marker{display:none}.dd summary::after{content:' \25BE'}.dd summary:hover{color:var(--red)}.ddp{position:absolute;top:calc(100% + 6px);left:0;z-index:10;background:#fff;border:1px solid var(--ink);display:grid;min-width:260px;box-shadow:0 4px 12px rgba(0,0,0,.15)}.ddp a{padding:11px 14px;border-bottom:1px solid var(--line);text-decoration:none}.ddp a:last-child{border-bottom:0}.ddp a:hover{background:#f3f3f3}footer{font-size:15px}.site{display:flex;flex-wrap:wrap;gap:6px 22px;padding:12px max(5vw,16px);border-bottom:1px solid var(--line);font-size:16px}.site a{color:var(--ink);font-weight:700;min-height:28px}.site a:hover{color:var(--red)}.site .lbl{color:var(--soft)}.strip a{color:#fff;font-size:15px;font-weight:700}
 @media(max-width:900px){.roles,.glance{grid-template-columns:repeat(2,minmax(0,1fr))}.map,.anat{grid-template-columns:minmax(0,1fr)}}
-@media(max-width:600px){.head{grid-template-columns:minmax(0,1fr)}.head img{width:56px;height:56px;order:-1}.strip span{font-size:13px;text-align:right}.roles,.glance{grid-template-columns:minmax(0,1fr)}
+@media(max-width:600px){.head{grid-template-columns:minmax(0,1fr)}.head img{width:56px;height:56px;order:-1}.strip span{font-size:15px;text-align:right}.roles,.glance{grid-template-columns:minmax(0,1fr)}
  .steps li{grid-template-columns:minmax(0,1fr);gap:4px}dl{grid-template-columns:minmax(0,1fr)}dd{margin-bottom:8px}
- table{font-size:15px}.stack thead{display:none}.stack tr{display:grid;padding-block:10px;border-bottom:1px solid var(--line)}.stack td{display:flow-root;border:0;padding:3px 0;padding-inline-start:7.5em;width:auto!important}.stack td::before{content:attr(data-l);float:inline-start;width:7em;margin-inline-start:-7.5em;color:var(--soft);font-weight:700;font-size:13px}}
+ table{font-size:15px}.stack thead{display:none}.stack tr{display:grid;padding-block:10px;border-bottom:1px solid var(--line)}.stack td{display:flow-root;border:0;padding:3px 0;padding-inline-start:7.5em;width:auto!important}.stack td::before{content:attr(data-l);float:inline-start;width:7em;margin-inline-start:-7.5em;color:var(--soft);font-weight:700;font-size:15px}}
 @media(prefers-reduced-motion:no-preference){.files li{transition:background .3s}.files li.flash{background:#f3f3f3}}
+.foot{background:var(--redbg);color:#fff;border-top:0!important}.foot a{color:#fff}.foot a:focus-visible{outline-color:#fff}.foot p{max-width:none}
 </style></head><body>
 <div class="strip"><img alt="NC State University" src="data:image/png;base64,__NC__"><a href="../index.html">Campus Writing and Speaking Program</a></div>
 <nav class="site" aria-label="Site"><span class="lbl">On this site:</span><a href="../index.html">CWSP home</a><details class="dd"><summary>Workbooks</summary><div class="ddp"><a href="english.html">English</a><a href="psychology.html">Psychology</a><a href="sts.html">Science, Technology and Society</a></div></details><a href="../ai-policy-lab.html">AI Policy Lab</a><a href="../ai_literacy_unified.html">AI Literacy Is Not One Thing</a></nav>
 <header class="band"><div class="wrap">
- <div class="head"><div>
+ <div class="head"><img alt="CWSP logo" src="data:image/png;base64,__CW__"><div>
   <h1>AI Policy Lab: how to read your unit's folder</h1>
   <p class="lede">For each unit in the CHASS Curriculum Accelerator, the Campus Writing and Speaking Program prepared a set of files. Since most working groups are new to this work, department heads and members will find below where to begin, what each file holds, and which file to open at each stage.</p>
- </div><img alt="CWSP logo" src="data:image/png;base64,__CW__"></div>
+ </div></div>
  <p class="note" id="pickl">Choose your unit, and every link on this page opens the files for it.</p>
  <div class="picker" id="pick" role="group" aria-labelledby="pickl">
   <button type="button" data-u="english">English</button><button type="button" data-u="psychology">Psychology</button><button type="button" data-u="sts">Science, Technology and Society</button>
@@ -163,7 +165,7 @@ dt{font-weight:700}dd{margin:0}
   <dt>Recorder</dt><dd>The member who keeps the group's draft in the workbook, submits it, and pastes agreed rows into the Unit Worksheet.</dd>
  </dl>
 </div></section>
-<footer class="band"><div class="wrap">
+<footer class="band foot"><div class="wrap">
  <p><a href="../index.html">CWSP home</a> · <a href="index.html">All workbooks</a> · <a href="../ai-policy-lab.html">AI Policy Lab</a> · <a href="https://drive.google.com/drive/folders/1bv94_6JAG9ImekZW_jUYS0LFsnZMNcwi">Main program folder</a></p>
  <p>Prepared by Kirsti Cole, Campus Writing and Speaking Program, NC State University, December 2026. </p>
  <p><strong>Contact.</strong> Kirsti Cole answers questions about any file or step: <a href="mailto:kkcole2@ncsu.edu">kkcole2@ncsu.edu</a>.</p>
