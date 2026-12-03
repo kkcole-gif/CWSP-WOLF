@@ -79,7 +79,7 @@ function insertFrame(id) {
   save(); el.focus();
 }
 
-/* Worksheet rows, in the column order of the unit's Google Sheet. */
+/* Worksheet rows, in the column order of the Unit Worksheet. */
 const HEADERS = ['Baseline: Outcome as filed', 'Baseline: Counted as communication in the record?', 'Map: Where students show it (course and assignment)', 'Map: Who grades it', 'Map: What students produce there', 'Map: What an AI tool does with this work', 'Decision: Use, limit, or refuse', "Decision: Why, in the discipline's terms", 'Decision: What the decision becomes', 'Decision: Who writes it, and by when'];
 function rows() {
   return OUTCOMES.map((t, i) => { const k = i + 1; const m = (typeof OUTCOME_META !== 'undefined' && OUTCOME_META[i]) || ['', '']; return [(m[0] ? '[' + m[0] + '] ' : '') + t, m[1], val('m' + k + '-site'), val('m' + k + '-who'), val('m' + k + '-act'), val('m' + k + '-model'), val('d' + k + '-decision'), val('d' + k + '-reason'), val('d' + k + '-product'), val('d' + k + '-owner')]; });
@@ -88,6 +88,15 @@ function renderRows() {
   const h = '<table><caption>Worksheet rows, ' + esc(UNIT) + '</caption><thead><tr>' + HEADERS.map(x => '<th scope="col">' + esc(x) + '</th>').join('') + '</tr></thead><tbody>' +
     rows().map(r => '<tr>' + r.map(c => '<td>' + (c ? esc(c) : '<span class="empty">Not yet</span>') + '</td>').join('') + '</tr>').join('') + '</tbody></table>';
   document.getElementById('rows-table').innerHTML = h;
+}
+function copyRows() {
+  renderRows();
+  const clean = c => String(c == null ? '' : c).replace(/[\t\r\n]+/g, ' ').trim();
+  const tsv = [HEADERS].concat(rows()).map(r => r.map(clean).join('\t')).join('\n');
+  const st = document.getElementById('copy-status');
+  const ok = () => { st.textContent = 'Copied. In the Unit Worksheet, click cell A1 on the Worksheet tab and paste.'; };
+  const fail = () => { st.textContent = 'This browser blocked copying. Select Download as a file, open the file, and copy its rows into the Unit Worksheet from cell A1.'; };
+  if (navigator.clipboard && navigator.clipboard.writeText) navigator.clipboard.writeText(tsv).then(ok, fail); else fail();
 }
 function downloadRows() {
   const q = c => '"' + String(c).replace(/"/g, '""') + '"';

@@ -50,7 +50,7 @@ p{max-width:70ch;margin:0 0 12px}.lede{font-size:19px;color:var(--soft)}
 .map{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.25fr);gap:28px;margin-top:22px}
 .folder{background:var(--panel);border:1px solid var(--line);border-top:10px solid var(--redbg);padding:18px 18px 20px;position:relative}
 .folder::before{content:"";position:absolute;top:-24px;left:-1px;width:42%;height:16px;background:var(--redbg)}
-.folder h3{display:flex;justify-content:space-between;gap:8px;flex-wrap:wrap}
+.folder h2{font-size:19px;line-height:1.3;margin:0 0 6px;display:flex;justify-content:space-between;gap:8px;flex-wrap:wrap}
 .files{list-style:none;margin:12px 0 0;padding:0;display:grid;gap:8px}
 .files li{display:grid;grid-template-columns:36px minmax(0,1fr);gap:12px;align-items:start;background:var(--tab);border:1px solid var(--line);padding:10px 12px}
 .n{width:32px;height:32px;border-radius:50%;background:var(--ink);color:var(--bg);display:grid;place-items:center;font-weight:700;font-size:15px}
@@ -88,9 +88,10 @@ dt{font-weight:700}dd{margin:0}
 @media(prefers-reduced-motion:no-preference){.files li{transition:background .3s}.files li.flash{background:#f3f3f3}}
 .foot{background:var(--redbg);color:#fff;border-top:0!important}.foot a{color:#fff}.foot a:focus-visible{outline-color:#fff}.foot p{max-width:none}
 </style></head><body>
-<div class="strip"><img alt="NC State University" src="data:image/png;base64,__NC__"><a href="../index.html">Campus Writing and Speaking Program</a></div>
+<header class="strip"><img alt="NC State University" src="data:image/png;base64,__NC__"><a href="../index.html">Campus Writing and Speaking Program</a></header>
 <nav class="site" aria-label="Site"><span class="lbl">On this site:</span><a href="../index.html">CWSP home</a><details class="dd"><summary>Workbooks</summary><div class="ddp"><a href="english.html">English</a><a href="psychology.html">Psychology</a><a href="sts.html">Science, Technology and Society</a></div></details><a href="../ai-policy-lab.html">AI Policy Lab</a><a href="../ai_literacy_unified.html">AI Literacy Is Not One Thing</a></nav>
-<header class="band"><div class="wrap">
+<main id="main">
+<div class="band"><div class="wrap">
  <div class="head"><img alt="CWSP logo" src="data:image/png;base64,__CW__"><div>
   <h1>AI Policy Lab: how to read your unit's folder</h1>
   <p class="lede">For each unit in the CHASS Curriculum Accelerator, the Campus Writing and Speaking Program prepared a set of files. Since most working groups are new to this work, department heads and members will find below where to begin, what each file holds, and which file to open at each stage.</p>
@@ -100,7 +101,7 @@ dt{font-weight:700}dd{margin:0}
   <button type="button" data-u="english">English</button><button type="button" data-u="psychology">Psychology</button><button type="button" data-u="sts">Science, Technology and Society</button>
  </div>
  <div class="map">
-  <div class="folder"><h3><span>Your unit folder</span><a data-k="folder" href="#">Open folder</a></h3>
+  <div class="folder"><h2><span>Your unit folder</span><a data-k="folder" href="#">Open folder</a></h2>
    <p class="note" style="margin:0" id="uname"></p>
    <ol class="files">
     <li><span class="n">1</span><span><a data-k="sheet" href="#">CWSP Unit Baseline (Google Sheet)</a><span class="k">Start with its first tab, How to read this. Ten minutes.</span></span></li>
@@ -109,21 +110,21 @@ dt{font-weight:700}dd{margin:0}
     <li><span class="n">4</span><span><a data-k="doc" href="#">Peer Policy Record (Google Doc)</a><span class="k">What peer departments and the field's societies have written, with the menu of decisions.</span></span></li>
     <li><span class="n">5</span><span><a data-k="corpus" href="#">CWSP AI Policy Corpus index (Google Sheet)</a><span class="k">Every document read for your unit, with a link to each, its date, and what it governs. Opens filtered to your unit.</span></span></li>
    </ol></div>
-  <div class="folder shared"><h3><span>Shared across units</span></h3>
+  <div class="folder shared"><h2><span>Shared across units</span></h2>
    <ol class="files">
     <li><span class="n">6</span><span><a href="../ai_literacy_unified.html">AI Literacy Is Not One Thing</a><span class="k">The three questions (describe, analyze, decide) behind every part.</span></span></li>
     <li><span class="n">7</span><span><a href="../ai-policy-lab.html">AI Policy Lab</a><span class="k">The Lab format: the menu, the five principles, and the norming tests.</span></span></li>
    </ol>
 </div>
  </div>
-</div></header>
+</div></div>
 <section class="band" id="roles"><div class="wrap">
  <h2>Start with the job you hold in the group</h2>
  <p>Because the workbook saves in one browser at a time, each department head names a recorder to keep the group's draft.</p>
  <div class="roles">
-  <div class="role"><h3>Department head</h3><div class="t">Before the first session (about 30 minutes)</div><ol><li>Read <a data-k="doc" href="#">What governs AI now</a> in the Peer Policy Record.</li><li>Read the Program summary tab of the <a data-k="sheet" href="#">baseline sheet</a>.</li><li>Name a recorder for the group.</li></ol></div>
-  <div class="role"><h3>Recorder</h3><div class="t">Before and after each session</div><ol><li>Open the <a data-k="wb" href="#">workbook</a> on one computer and choose Recorder under Who you are.</li><li>Save a draft and keep the emailed link to continue elsewhere.</li><li>After each session, paste the agreed rows into the <a data-k="ws" href="#">Unit Worksheet</a>.</li></ol></div>
-  <div class="role"><h3>Working group member</h3><div class="t">Before the first session (about 20 minutes)</div><ol><li>Read the How to read this tab of the <a data-k="sheet" href="#">baseline sheet</a>.</li><li>Run one of your own assignment prompts through the university's AI tool (the workbook's Try one assignment).</li><li>Bring one document of your own: a syllabus, an assignment, a rubric, or program guidelines.</li></ol></div>
+  <div class="role"><h3>Department head</h3><div class="t">Before the first session (about 30 minutes)</div><ol><li>Read <a data-k="doc" href="#">What governs AI now</a> in the Peer Policy Record.</li><li>Read the Program summary tab of the <a data-k="sheet" href="#">CWSP Unit Baseline</a>.</li><li>Name a recorder for the group, and send the name to <a href="mailto:kkcole2@ncsu.edu">kkcole2@ncsu.edu</a>.</li></ol></div>
+  <div class="role"><h3>Recorder</h3><div class="t">Before and after each session</div><ol><li>Open the <a data-k="wb" href="#">workbook</a> on one computer and choose Recorder under Who you are.</li><li>Save a draft and keep the emailed link to continue elsewhere.</li><li>After each session, select Copy rows in the workbook and paste at cell A1 of the <a data-k="ws" href="#">Unit Worksheet</a>.</li></ol></div>
+  <div class="role"><h3>Working group member</h3><div class="t">Before the first session (about 20 minutes)</div><ol><li>Read the How to read this tab of the <a data-k="sheet" href="#">CWSP Unit Baseline</a>.</li><li>Run one of your own assignment prompts through the university's AI tool, following Try one assignment in the workbook, and bring your notes to the session.</li><li>Bring one document of your own: a syllabus, an assignment, a rubric, or program guidelines.</li></ol></div>
  </div>
 </div></section>
 <section class="band" id="order"><div class="wrap">
@@ -164,6 +165,7 @@ dt{font-weight:700}dd{margin:0}
   <dt>Recorder</dt><dd>The member who keeps the group's draft in the workbook, submits it, and pastes agreed rows into the Unit Worksheet.</dd>
  </dl>
 </div></section>
+</main>
 <footer class="band foot"><div class="wrap">
  <p><a href="../index.html">CWSP home</a> · <a href="index.html">All workbooks</a> · <a href="../ai-policy-lab.html">AI Policy Lab</a> · <a href="https://drive.google.com/drive/folders/1bv94_6JAG9ImekZW_jUYS0LFsnZMNcwi">Main program folder</a></p>
  <p>Prepared by Kirsti Cole, Campus Writing and Speaking Program, NC State University, December 2026. </p>

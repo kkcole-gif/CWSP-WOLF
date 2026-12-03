@@ -267,7 +267,7 @@ def build(u):
   <div class="sidebar-save">
     <p class="sidebar-part">Your progress</p>
     <div class="progress-bar"><span id="progress-label">0%</span><span class="progress-track"><span class="progress-fill" id="progress-fill"></span></span></div>
-    <p class="sidebar-lead">Progress counts the map and the decisions. This browser saves your work as you type.</p>
+    <p class="sidebar-lead">Progress counts the map and the decisions. This browser saves your work as you type. One person, the recorder, types in the unit's copy, and the others follow on a shared screen.</p>
     <button type="button" class="btn-sidebar btn-primary-side" id="save-btn" onclick="saveDraft()">Save and email me a link</button>
     <p class="sidebar-status" id="save-status" role="status"></p>
     <details class="save-more">
@@ -356,7 +356,7 @@ def build(u):
   </ol>
   <p>CWSP and your department head set the session dates. To submit, the group needs answers for at least one outcome in Part 4.</p>
   <h3>One recorder, one copy</h3>
-  <p>Because the workbook saves in one web browser at a time, the department head names one recorder (often the head), who keeps the unit's copy and types for the group during and between sessions. Everyone else reads the same pages. Members who want to jot down answers before a session do so in their own browser, where no one else sees them until they bring them to the session. The submitted workbook is the record CWSP keeps. After each session the recorder downloads the rows at the end of the page and pastes them into the unit's <a href="{e(u["worksheet_url"])}" target="_blank" rel="noopener">Google Sheet<span class="sr-only"> (opens in a new window)</span></a>, which is the unit's working copy between sessions.</p>
+  <p>Because the workbook saves in one web browser at a time, the department head names one recorder (often the head), who keeps the unit's copy and types for the group during and between sessions. Everyone else reads the same pages. Members who want to jot down answers before a session do so in their own browser, where no one else sees them until they bring them to the session. The submitted workbook is the record CWSP keeps. After each session the recorder downloads the rows at the end of the page and pastes them into the <a href="{e(u["worksheet_url"])}" target="_blank" rel="noopener">Unit Worksheet<span class="sr-only"> (opens in a new window)</span></a>, which is the unit's working copy between sessions.</p>
   <details class="panel"><summary>How saving works</summary><div class="panel-body">
     <p>Everything typed here stays in this browser until someone clears it. To continue on another computer, or to hand the copy to a new recorder, select Save and email me a link, and whoever opens the link sees the copy as it was left. When the group finishes, Submit sends the workbook to CWSP and emails the recorder a copy.</p>
   </div></details>
@@ -431,7 +431,7 @@ def build(u):
 
   <h2 id="tryit"><span class="part">Part 4 · Map</span>Try one assignment</h2>
   <p class="time">{sch["try"]}</p>
-  <p>Before mapping, each member tries one of their own assignments in the AI tool NC State provides (Gemini, signed in with your NC State account, or another tool on OIT's approved list, so the prompt stays within university data protections). Paste the assignment prompt as students receive it, read what comes back, and note what the response does well and what it gets wrong or leaves out for your discipline. The group brings these notes to the mapping session, where they become evidence for the column on what a model does to the act.</p>
+  <p>Before mapping, each member tries one of their own assignments in the AI tool NC State provides (Gemini, signed in with your NC State account, or another tool on OIT's approved list, so the prompt stays within university data protections). Paste the assignment prompt as students receive it, read what comes back, and note what the response does well and what it gets wrong or leaves out for your discipline. Since the recorder's copy holds one set of answers, each member keeps their own notes, on paper or in their own browser, and brings them to the mapping session. There the recorder enters below what the group found across its members, which becomes evidence for the column on what an AI tool does with the work.</p>
   {field("try-prompt", "The assignment you tried", "Name the course and paste or summarize the prompt.", 3)}
   {field("try-output", "What came back", "Describe the response in a few sentences, or paste a short excerpt.", 4)}
   {field("try-missing", "What the response got wrong or left out", "For example, the reasoning your discipline grades, sources it invented, or the audience it ignored.", 3)}
@@ -473,9 +473,11 @@ def build(u):
   {stuck}
 
   <h2 id="rows">Your worksheet rows</h2>
-  <p>The table assembles the map and the decisions in the column order of the unit worksheet. After each session, the recorder refreshes it, downloads it, and pastes the rows into the Google Sheet, which serves as the unit's working copy. The record CWSP keeps is the workbook the recorder submits.</p>
+  <p>The table assembles the map and the decisions in the column order of the unit worksheet. After each session, the recorder selects Copy rows, opens the <a href="{e(u["worksheet_url"])}" target="_blank" rel="noopener">Unit Worksheet<span class="sr-only"> (opens in a new window)</span></a>, clicks cell A1 on its Worksheet tab, and pastes. Pasting replaces the rows the sheet held with the rows shown here, since the sheet is the unit's working copy and the record CWSP keeps is the workbook the recorder submits.</p>
   <button type="button" class="btn-small" onclick="renderRows()">Refresh the table</button>
-  <button type="button" class="btn-small" onclick="downloadRows()">Download as spreadsheet</button>
+  <button type="button" class="btn-small" onclick="copyRows()">Copy rows</button>
+  <button type="button" class="btn-small" onclick="downloadRows()">Download as a file</button>
+  <p class="hint" id="copy-status" role="status"></p>
   <div id="rows-table" class="table-wrap" tabindex="0" role="region" aria-label="Your worksheet rows"></div>
 
   <h2 id="submit">Submit to CWSP</h2>
@@ -507,7 +509,7 @@ const OUTCOME_META = {meta_js};
 const EXAMPLE = {example_js};
 const DEFAULT_PROGRAM = {json.dumps(u.get('default_program', ''))};
 </script>
-<script src="js/workbook.js?v=6"></script>
+<script src="js/workbook.js?v=7"></script>
 </body>
 </html>
 '''
