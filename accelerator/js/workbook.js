@@ -80,7 +80,7 @@ function insertFrame(id) {
 }
 
 /* Worksheet rows, in the column order of the unit's Google Sheet. */
-const HEADERS = ['Outcome as filed', 'Counted as communication in the record?', 'Where students show it', 'Who grades it', 'What students produce there', 'What an AI tool does with this work', 'Decision', 'Why', 'What the decision becomes', 'Who writes it, and by when'];
+const HEADERS = ['Baseline: Outcome as filed', 'Baseline: Counted as communication in the record?', 'Map: Where students show it (course and assignment)', 'Map: Who grades it', 'Map: What students produce there', 'Map: What an AI tool does with this work', 'Decision: Use, limit, or refuse', "Decision: Why, in the discipline's terms", 'Decision: What the decision becomes', 'Decision: Who writes it, and by when'];
 function rows() {
   return OUTCOMES.map((t, i) => { const k = i + 1; const m = (typeof OUTCOME_META !== 'undefined' && OUTCOME_META[i]) || ['', '']; return [(m[0] ? '[' + m[0] + '] ' : '') + t, m[1], val('m' + k + '-site'), val('m' + k + '-who'), val('m' + k + '-act'), val('m' + k + '-model'), val('d' + k + '-decision'), val('d' + k + '-reason'), val('d' + k + '-product'), val('d' + k + '-owner')]; });
 }
