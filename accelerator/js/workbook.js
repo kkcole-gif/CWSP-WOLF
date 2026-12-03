@@ -92,10 +92,10 @@ function renderRows() {
 function copyRows() {
   renderRows();
   const clean = c => String(c == null ? '' : c).replace(/[\t\r\n]+/g, ' ').trim();
-  const tsv = [HEADERS].concat(rows()).map(r => r.map(clean).join('\t')).join('\n');
+  const tsv = rows().map(r => r.map(clean).join('\t')).join('\n');
   const st = document.getElementById('copy-status');
-  const ok = () => { st.textContent = 'Copied. In the Unit Worksheet, click cell A1 on the Worksheet tab and paste.'; };
-  const fail = () => { st.textContent = 'This browser blocked copying. Select Download as a file, open the file, and copy its rows into the Unit Worksheet from cell A1.'; };
+  const ok = () => { st.textContent = 'Copied. In the Unit Worksheet, click cell A2 on the Worksheet tab and paste.'; };
+  const fail = () => { st.textContent = 'This browser blocked copying. Select Download as a file, open the file, and copy its rows, without the header row, into the Unit Worksheet from cell A2.'; };
   if (navigator.clipboard && navigator.clipboard.writeText) navigator.clipboard.writeText(tsv).then(ok, fail); else fail();
 }
 function downloadRows() {

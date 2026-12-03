@@ -1307,7 +1307,7 @@ Length: [class meetings]."></textarea></div>
   <p class="stuck">Stuck on this part? Email Kirsti Cole at <a href="mailto:kkcole2@ncsu.edu">kkcole2@ncsu.edu</a>.</p>
 
   <h2 id="rows">Your worksheet rows</h2>
-  <p>The table assembles the map and the decisions in the column order of the unit worksheet. After each session, the recorder selects Copy rows, opens the <a href="https://docs.google.com/spreadsheets/d/1-npUJrL4BN72ovVEIyr3IfLIn-PoPh6kcdspkzQjSVs/edit" target="_blank" rel="noopener">Unit Worksheet<span class="sr-only"> (opens in a new window)</span></a>, clicks cell A1 on its Worksheet tab, and pastes. Pasting replaces the rows the sheet held with the rows shown here, since the sheet is the unit's working copy and the record CWSP keeps is the workbook the recorder submits.</p>
+  <p>The table assembles the map and the decisions in the column order of the unit worksheet. After each session, the recorder selects Copy rows, opens the <a href="https://docs.google.com/spreadsheets/d/1-npUJrL4BN72ovVEIyr3IfLIn-PoPh6kcdspkzQjSVs/edit" target="_blank" rel="noopener">Unit Worksheet<span class="sr-only"> (opens in a new window)</span></a>, clicks cell A2 on its Worksheet tab, and pastes. The copy leaves out the header row, so headers the unit has renamed stay as they are. Pasting replaces the rows the sheet held with the rows shown here, since the sheet is the unit's working copy and the record CWSP keeps is the workbook the recorder submits.</p>
   <button type="button" class="btn-small" onclick="renderRows()">Refresh the table</button>
   <button type="button" class="btn-small" onclick="copyRows()">Copy rows</button>
   <button type="button" class="btn-small" onclick="downloadRows()">Download as a file</button>
@@ -1343,6 +1343,6 @@ const OUTCOME_META = [["English BA", "Yes"], ["English BA", "Yes"], ["English BA
 const EXAMPLE = {"site": "Upper-division seminar in the concentration: interpretive essay (the working group names the course and the assignment)", "who": "Seminar instructor", "act": "Write an interpretation of a text applying a named critical framework, and adapt the argument to a stated audience", "model": "Asked to, an AI tool writes a competent interpretation using whatever critical framework the prompt names. Because the outcome as filed does not say what the student must show, a grader has no stated standard for separating the student's choice of framework and evidence from a generated one, and the generated reading leaves out why this framework and this passage."};
 const DEFAULT_PROGRAM = "English BA";
 </script>
-<script src="js/workbook.js?v=7"></script>
+<script src="js/workbook.js?v=8"></script>
 </body>
 </html>

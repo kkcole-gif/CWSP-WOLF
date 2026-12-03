@@ -473,7 +473,7 @@ def build(u):
   {stuck}
 
   <h2 id="rows">Your worksheet rows</h2>
-  <p>The table assembles the map and the decisions in the column order of the unit worksheet. After each session, the recorder selects Copy rows, opens the <a href="{e(u["worksheet_url"])}" target="_blank" rel="noopener">Unit Worksheet<span class="sr-only"> (opens in a new window)</span></a>, clicks cell A1 on its Worksheet tab, and pastes. Pasting replaces the rows the sheet held with the rows shown here, since the sheet is the unit's working copy and the record CWSP keeps is the workbook the recorder submits.</p>
+  <p>The table assembles the map and the decisions in the column order of the unit worksheet. After each session, the recorder selects Copy rows, opens the <a href="{e(u["worksheet_url"])}" target="_blank" rel="noopener">Unit Worksheet<span class="sr-only"> (opens in a new window)</span></a>, clicks cell A2 on its Worksheet tab, and pastes. The copy leaves out the header row, so headers the unit has renamed stay as they are. Pasting replaces the rows the sheet held with the rows shown here, since the sheet is the unit's working copy and the record CWSP keeps is the workbook the recorder submits.</p>
   <button type="button" class="btn-small" onclick="renderRows()">Refresh the table</button>
   <button type="button" class="btn-small" onclick="copyRows()">Copy rows</button>
   <button type="button" class="btn-small" onclick="downloadRows()">Download as a file</button>
@@ -509,7 +509,7 @@ const OUTCOME_META = {meta_js};
 const EXAMPLE = {example_js};
 const DEFAULT_PROGRAM = {json.dumps(u.get('default_program', ''))};
 </script>
-<script src="js/workbook.js?v=7"></script>
+<script src="js/workbook.js?v=8"></script>
 </body>
 </html>
 '''
