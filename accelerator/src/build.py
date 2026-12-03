@@ -182,7 +182,8 @@ def build(u):
     filt_note = ''
     if len(progs) > 1:
         opts = ''.join(f'<option>{e(p)}</option>' for p in progs)
-        filt = f'<div class="filter"><label for="prog-filter">Your program</label><select id="prog-filter" onchange="filterPrograms()"><option value="">Every program</option>{opts}</select><p class="hint">Choose the program you work on, and the map and the Lab show only its outcomes. Choose Every program to see the whole department. Downloads and the submission always include every program.</p></div>'
+        minimum = f'<p class="hint"><strong>Where to start.</strong> {e(u["minimum_note"])}</p>' if u.get('minimum_note') else ''
+        filt = f'<div class="filter"><label for="prog-filter">Your program</label><select id="prog-filter" onchange="filterPrograms()"><option value="">Every program</option>{opts}</select><p class="hint">Choose the program you work on, and the map and the Lab show only its outcomes. Choose Every program to see the whole department. Downloads and the submission always include every program.</p>{minimum}</div>'
         filt_note = '<p class="small">The map shows the program chosen under <a href="#who">Who you are</a>.</p>'
     stuck = '<p class="stuck">Stuck on this part? Email Kirsti Cole at <a href="mailto:kkcole2@ncsu.edu">kkcole2@ncsu.edu</a>.</p>'
     glossary = ''.join(f'<div><dt>{e(t)}</dt><dd>{e(d)}</dd></div>' for t, d in GLOSSARY)
@@ -320,7 +321,7 @@ def build(u):
       <li><a href="{e(u["folder_url"])}" target="_blank" rel="noopener">Unit folder<span class="sr-only"> (opens in a new window)</span></a></li>
       <li><a href="{e(u["baseline_url"])}" target="_blank" rel="noopener">CWSP Unit Baseline (sheet)<span class="sr-only"> (opens in a new window)</span></a></li>
       <li><a href="{e(u["worksheet_url"])}" target="_blank" rel="noopener">Unit Worksheet (sheet)<span class="sr-only"> (opens in a new window)</span></a></li>
-      <li><a href="{e(u["doc_url"])}" target="_blank" rel="noopener">Writing AI Policy: Unit Baseline (document)<span class="sr-only"> (opens in a new window)</span></a></li>
+      <li><a href="{e(u["doc_url"])}" target="_blank" rel="noopener">Peer Policy Record (document)<span class="sr-only"> (opens in a new window)</span></a></li>
       <li><a href="https://docs.google.com/spreadsheets/d/1Rf3TxL69lKtPRSxQZUX_egaa7y8ZIZ0tKPrSwH_ztow/edit" target="_blank" rel="noopener">CWSP AI Policy Corpus index<span class="sr-only"> (opens in a new window)</span></a></li>
     </ul>
   </div>
@@ -355,7 +356,7 @@ def build(u):
   </ol>
   <p>CWSP and your department head set the session dates. To submit, the group needs answers for at least one outcome in Part 4.</p>
   <h3>One recorder, one copy</h3>
-  <p>Because the workbook saves in one web browser at a time, the department head names one recorder (often the head), who keeps the unit's copy and types for the group during and between sessions. Everyone else reads the same pages. Members who want to jot down answers before a session do so in their own browser, where no one else sees them until they bring them to the session. After each session the recorder downloads the rows at the end of the page and pastes them into the unit's <a href="{e(u["worksheet_url"])}" target="_blank" rel="noopener">Google Sheet<span class="sr-only"> (opens in a new window)</span></a>, which holds what the group agreed.</p>
+  <p>Because the workbook saves in one web browser at a time, the department head names one recorder (often the head), who keeps the unit's copy and types for the group during and between sessions. Everyone else reads the same pages. Members who want to jot down answers before a session do so in their own browser, where no one else sees them until they bring them to the session. The submitted workbook is the record CWSP keeps. After each session the recorder downloads the rows at the end of the page and pastes them into the unit's <a href="{e(u["worksheet_url"])}" target="_blank" rel="noopener">Google Sheet<span class="sr-only"> (opens in a new window)</span></a>, which is the unit's working copy between sessions.</p>
   <details class="panel"><summary>How saving works</summary><div class="panel-body">
     <p>Everything typed here stays in this browser until someone clears it. To continue on another computer, or to hand the copy to a new recorder, select Save and email me a link, and whoever opens the link sees the copy as it was left. When the group finishes, Submit sends the workbook to CWSP and emails the recorder a copy.</p>
   </div></details>
@@ -412,10 +413,10 @@ def build(u):
   <p>These readings let the {e(G)} see what other departments and the field's societies have written, and where their wording created problems for the people following it, so the unit's own statement avoids the same problems.</p>
   {f'<p>{e(u["policy_note"])}</p>' if u.get("policy_note") else ''}
   <p class="reading"><strong>In brief.</strong> {e(u["plain_finding"])}</p>
-  <p class="small">Full peer record: <a href="{e(u["unit_baseline_doc_url"])}" target="_blank" rel="noopener">Writing AI Policy in {e(u["unit"])}: Unit Baseline<span class="sr-only"> (opens in a new window)</span></a>, read from the AI Governance Census department layer (31 institutions, November 2026), with the menu and the Lab frames. It sits in the unit's <a href="{e(u["unit_folder_url"])}" target="_blank" rel="noopener">AI Policy Lab folder<span class="sr-only"> (opens in a new window)</span></a> beside this workbook's Google Sheet and baseline.</p>
+  <p class="small">Full peer record: <a href="{e(u["unit_baseline_doc_url"])}" target="_blank" rel="noopener">Peer Policy Record, {e(u["unit"])}<span class="sr-only"> (opens in a new window)</span></a>, read from the AI Governance Census department layer (31 institutions, November 2026), with the menu of decisions. It sits in the unit's <a href="{e(u["unit_folder_url"])}" target="_blank" rel="noopener">AI Policy Lab folder<span class="sr-only"> (opens in a new window)</span></a> beside this workbook's Google Sheet and baseline.</p>
   <details class="panel"><summary>The full finding and each document ({len(u["policies"])})</summary><div class="panel-body">
     <p>{e(u["policy_intro"])}</p>
-    <p class="small">The full peer record, with the menu of decisions and the Lab tables, is in <a href="{e(u["doc_url"])}" target="_blank" rel="noopener">Writing AI Policy in {e(u["unit"])}: Unit Baseline<span class="sr-only"> (opens in a new window)</span></a>.</p>
+    <p class="small">The full peer record, with the menu of decisions, is in <a href="{e(u["doc_url"])}" target="_blank" rel="noopener">Peer Policy Record, {e(u["unit"])}<span class="sr-only"> (opens in a new window)</span></a>.</p>
     <p class="reading">{e(u["policy_finding"])}</p>
     <div class="policies">{''.join(policy_card(p) for p in u["policies"])}</div>
   </div></details>
@@ -472,7 +473,7 @@ def build(u):
   {stuck}
 
   <h2 id="rows">Your worksheet rows</h2>
-  <p>The table assembles the map and the decisions in the column order of the unit worksheet. After each session, the recorder refreshes it, downloads it, and pastes the rows into the Google Sheet.</p>
+  <p>The table assembles the map and the decisions in the column order of the unit worksheet. After each session, the recorder refreshes it, downloads it, and pastes the rows into the Google Sheet, which serves as the unit's working copy. The record CWSP keeps is the workbook the recorder submits.</p>
   <button type="button" class="btn-small" onclick="renderRows()">Refresh the table</button>
   <button type="button" class="btn-small" onclick="downloadRows()">Download as spreadsheet</button>
   <div id="rows-table" class="table-wrap" tabindex="0" role="region" aria-label="Your worksheet rows"></div>
