@@ -169,6 +169,6 @@ table.project-map td:first-child { width: 55%; }
 @media (max-width: 700px) { .ddp { right: auto; left: 0; } }
 
 .start-here { border: 1px solid #808080; border-left: 6px solid var(--red); padding: .9rem 1.1rem; margin: 0 0 1.5rem; }
-.start-here h2 { margin-top: 0; }
+.start-here h2 { margin-top: 0; border-top: 0; padding-top: 0; }
 .start-list { margin: .4rem 0 0; padding-left: 1.1rem; }
 .start-list li { margin: 0 0 .5rem; }
