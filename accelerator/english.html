@@ -1307,9 +1307,15 @@ Length: [class meetings]."></textarea></div>
   <p class="stuck">Stuck on this part? Email Kirsti Cole at <a href="mailto:kkcole2@ncsu.edu">kkcole2@ncsu.edu</a>.</p>
 
   <h2 id="rows">Your worksheet rows</h2>
-  <p>The table assembles the map and the decisions in the column order of the unit worksheet. After each session, the recorder selects Copy rows, opens the <a href="https://docs.google.com/spreadsheets/d/1-npUJrL4BN72ovVEIyr3IfLIn-PoPh6kcdspkzQjSVs/edit" target="_blank" rel="noopener">Unit Worksheet<span class="sr-only"> (opens in a new window)</span></a>, clicks cell A2 on its Worksheet tab, and pastes. The copy leaves out the header row, so headers the unit has renamed stay as they are. Pasting replaces the rows the sheet held with the rows shown here, since the sheet is the unit's working copy and the record CWSP keeps is the workbook the recorder submits.</p>
-  <button type="button" class="btn-small" onclick="renderRows()">Refresh the table</button>
+  <p>After each session, the recorder moves the group's rows into the Unit Worksheet in three steps.</p>
+  <ol class="steps-plain">
+    <li>Select <strong>Copy rows</strong> below.</li>
+    <li>Open the <a href="https://docs.google.com/spreadsheets/d/1-npUJrL4BN72ovVEIyr3IfLIn-PoPh6kcdspkzQjSVs/edit" target="_blank" rel="noopener">Unit Worksheet<span class="sr-only"> (opens in a new window)</span></a> and go to its Worksheet tab.</li>
+    <li>Click the first empty cell under the gray header <strong>Baseline: Outcome as filed</strong>, then paste (Ctrl+V, or Command+V on a Mac).</li>
+  </ol>
+  <p class="hint">Pasting replaces the rows already in the sheet and leaves its headers as they are. The table below shows what you are copying.</p>
   <button type="button" class="btn-small" onclick="copyRows()">Copy rows</button>
+  <button type="button" class="btn-small" onclick="renderRows()">Refresh the table</button>
   <button type="button" class="btn-small" onclick="downloadRows()">Download as a file</button>
   <p class="hint" id="copy-status" role="status"></p>
   <div id="rows-table" class="table-wrap" tabindex="0" role="region" aria-label="Your worksheet rows"></div>
@@ -1343,6 +1349,6 @@ const OUTCOME_META = [["English BA", "Yes"], ["English BA", "Yes"], ["English BA
 const EXAMPLE = {"site": "Upper-division seminar in the concentration: interpretive essay (the working group names the course and the assignment)", "who": "Seminar instructor", "act": "Write an interpretation of a text applying a named critical framework, and adapt the argument to a stated audience", "model": "Asked to, an AI tool writes a competent interpretation using whatever critical framework the prompt names. Because the outcome as filed does not say what the student must show, a grader has no stated standard for separating the student's choice of framework and evidence from a generated one, and the generated reading leaves out why this framework and this passage."};
 const DEFAULT_PROGRAM = "English BA";
 </script>
-<script src="js/workbook.js?v=8"></script>
+<script src="js/workbook.js?v=9"></script>
 </body>
 </html>

@@ -94,8 +94,8 @@ function copyRows() {
   const clean = c => String(c == null ? '' : c).replace(/[\t\r\n]+/g, ' ').trim();
   const tsv = rows().map(r => r.map(clean).join('\t')).join('\n');
   const st = document.getElementById('copy-status');
-  const ok = () => { st.textContent = 'Copied. In the Unit Worksheet, click cell A2 on the Worksheet tab and paste.'; };
-  const fail = () => { st.textContent = 'This browser blocked copying. Select Download as a file, open the file, and copy its rows, without the header row, into the Unit Worksheet from cell A2.'; };
+  const ok = () => { st.textContent = 'Copied. Now open the Unit Worksheet, click the first cell under the header Baseline: Outcome as filed, and paste.'; };
+  const fail = () => { st.textContent = 'This browser blocked copying. Select Download as a file, open the file, and copy every row except the first, and paste them into the Unit Worksheet starting in the first cell under the header Baseline: Outcome as filed.'; };
   if (navigator.clipboard && navigator.clipboard.writeText) navigator.clipboard.writeText(tsv).then(ok, fail); else fail();
 }
 function downloadRows() {
