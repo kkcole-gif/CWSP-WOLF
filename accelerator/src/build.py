@@ -274,8 +274,8 @@ def build(u):
       <summary>Other ways to keep a copy</summary>
       <button type="button" class="btn-sidebar" onclick="window.print()">Download as PDF, or print</button>
       <button type="button" class="btn-sidebar" onclick="downloadAnswers()">Download my answers (Word)</button>
-      <button type="button" class="btn-sidebar" onclick="downloadRows()">Download worksheet rows (spreadsheet)</button>
-      <p class="sidebar-help">The emailed link opens your work on any computer. The spreadsheet file holds one row per outcome, in the column order of the unit worksheet, ready to paste.</p>
+      <button type="button" class="btn-sidebar" onclick="downloadRows()">Download the group's rows (spreadsheet)</button>
+      <p class="sidebar-help">The emailed link opens your work on any computer. The spreadsheet file holds one row per outcome.</p>
       <button type="button" class="btn-clear" onclick="clearWork()">Clear my work from this browser</button>
     </details>
   </div>
@@ -320,7 +320,6 @@ def build(u):
     <ul class="files-list">
       <li><a href="{e(u["folder_url"])}" target="_blank" rel="noopener">Unit folder<span class="sr-only"> (opens in a new window)</span></a></li>
       <li><a href="{e(u["baseline_url"])}" target="_blank" rel="noopener">CWSP Unit Baseline (sheet)<span class="sr-only"> (opens in a new window)</span></a></li>
-      <li><a href="{e(u["worksheet_url"])}" target="_blank" rel="noopener">Unit Worksheet (sheet)<span class="sr-only"> (opens in a new window)</span></a></li>
       <li><a href="{e(u["doc_url"])}" target="_blank" rel="noopener">Peer Policy Record (document)<span class="sr-only"> (opens in a new window)</span></a></li>
       <li><a href="{e(u["corpus_url"])}" target="_blank" rel="noopener">CWSP AI Policy Corpus index, filtered to {e(u["unit"])}<span class="sr-only"> (opens in a new window)</span></a></li>
     </ul>
@@ -356,7 +355,7 @@ def build(u):
   </ol>
   <p>CWSP and your department head set the session dates. To submit, the group needs answers for at least one outcome in Part 4.</p>
   <h3>One recorder, one copy</h3>
-  <p>Because the workbook saves in one web browser at a time, the department head names one recorder (often the head), who keeps the unit's copy and types for the group during and between sessions. Everyone else reads the same pages. Members who want to jot down answers before a session do so in their own browser, where no one else sees them until they bring them to the session. The submitted workbook is the record CWSP keeps. After each session the recorder downloads the rows at the end of the page and pastes them into the <a href="{e(u["worksheet_url"])}" target="_blank" rel="noopener">Unit Worksheet<span class="sr-only"> (opens in a new window)</span></a>, which is the unit's working copy between sessions.</p>
+  <p>Because the workbook saves in one web browser at a time, the department head names one recorder (often the head), who keeps the unit's copy and types for the group during and between sessions. Everyone else reads the same pages. Members who want to jot down answers before a session do so in their own browser, where no one else sees them until they bring them to the session. The submitted workbook is the record CWSP keeps, and the recorder receives a copy by email for the department.</p>
   <details class="panel"><summary>How saving works</summary><div class="panel-body">
     <p>Everything typed here stays in this browser until someone clears it. To continue on another computer, or to hand the copy to a new recorder, select Save and email me a link, and whoever opens the link sees the copy as it was left. When the group finishes, Submit sends the workbook to CWSP and emails the recorder a copy.</p>
   </div></details>
@@ -472,18 +471,10 @@ def build(u):
   {products}
   {stuck}
 
-  <h2 id="rows">Your worksheet rows</h2>
-  <p>After each session, the recorder moves the group's rows into the Unit Worksheet in three steps.</p>
-  <ol class="steps-plain">
-    <li>Select <strong>Copy rows</strong> below.</li>
-    <li>Open the <a href="{e(u["worksheet_url"])}" target="_blank" rel="noopener">Unit Worksheet<span class="sr-only"> (opens in a new window)</span></a> and go to its Worksheet tab.</li>
-    <li>Click the first empty cell under the gray header <strong>Baseline: Outcome as filed</strong>, then paste (Ctrl+V, or Command+V on a Mac).</li>
-  </ol>
-  <p class="hint">Pasting replaces the rows already in the sheet and leaves its headers as they are. The table below shows what you are copying.</p>
-  <button type="button" class="btn-small" onclick="copyRows()">Copy rows</button>
+  <h2 id="rows">Your group's rows</h2>
+  <p>The table gathers the group's map and decisions, one row per outcome, as the recorder enters them. Nothing needs copying anywhere, since the rows go to CWSP with the workbook when the recorder submits, and the recorder receives a copy by email.</p>
   <button type="button" class="btn-small" onclick="renderRows()">Refresh the table</button>
-  <button type="button" class="btn-small" onclick="downloadRows()">Download as a file</button>
-  <p class="hint" id="copy-status" role="status"></p>
+  <button type="button" class="btn-small" onclick="downloadRows()">Download as a spreadsheet</button>
   <div id="rows-table" class="table-wrap" tabindex="0" role="region" aria-label="Your worksheet rows"></div>
 
   <h2 id="submit">Submit to CWSP</h2>
@@ -515,7 +506,7 @@ const OUTCOME_META = {meta_js};
 const EXAMPLE = {example_js};
 const DEFAULT_PROGRAM = {json.dumps(u.get('default_program', ''))};
 </script>
-<script src="js/workbook.js?v=9"></script>
+<script src="js/workbook.js?v=10"></script>
 </body>
 </html>
 '''

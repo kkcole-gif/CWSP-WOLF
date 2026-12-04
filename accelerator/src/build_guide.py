@@ -88,8 +88,8 @@ dt{font-weight:700}dd{margin:0}
 @media(prefers-reduced-motion:no-preference){.files li{transition:background .3s}.files li.flash{background:#f3f3f3}}
 .foot{background:var(--redbg);color:#fff;border-top:0!important}.foot a{color:#fff}.foot a:focus-visible{outline-color:#fff}.foot p{max-width:none}
 </style></head><body>
-<header class="strip"><img alt="NC State University" src="data:image/png;base64,__NC__"><a href="../index.html">Campus Writing and Speaking Program</a></header>
-<nav class="site" aria-label="Site"><span class="lbl">On this site:</span><a href="../index.html">CWSP home</a><details class="dd"><summary>Workbooks</summary><div class="ddp"><a href="english.html">English</a><a href="psychology.html">Psychology</a><a href="sts.html">Science, Technology and Society</a></div></details><a href="../ai-policy-lab.html">AI Policy Lab</a><a href="../ai_literacy_unified.html">AI Literacy Is Not One Thing</a></nav>
+<header class="strip"><img alt="NC State University" src="data:image/png;base64,__NC__"><a href="https://cwspwolf.com/index.html">Campus Writing and Speaking Program</a></header>
+<nav class="site" aria-label="Site"><span class="lbl">On this site:</span><a href="https://cwspwolf.com/index.html">CWSP home</a><details class="dd"><summary>Workbooks</summary><div class="ddp"><a href="https://cwspwolf.com/accelerator/english.html">English</a><a href="https://cwspwolf.com/accelerator/psychology.html">Psychology</a><a href="https://cwspwolf.com/accelerator/sts.html">Science, Technology and Society</a></div></details><a href="https://cwspwolf.com/ai-policy-lab.html">AI Policy Lab</a><a href="https://cwspwolf.com/ai_literacy_unified.html">AI Literacy Is Not One Thing</a></nav>
 <main id="main">
 <div class="band"><div class="wrap">
  <div class="head"><img alt="CWSP logo" src="data:image/png;base64,__CW__"><div>
@@ -106,14 +106,13 @@ dt{font-weight:700}dd{margin:0}
    <ol class="files">
     <li><span class="n">1</span><span><a data-k="sheet" href="#">CWSP Unit Baseline (Google Sheet)</a><span class="k">Start with its first tab, How to read this. Ten minutes.</span></span></li>
     <li><span class="n">2</span><span><a data-k="wb" href="#">Accelerator workbook (web page)</a><span class="k">The whole sequence in five parts, with saving and submitting.</span></span></li>
-    <li><span class="n">3</span><span><a data-k="ws" href="#">CHASS Accelerator Unit Worksheet (Google Sheet)</a><span class="k">The unit's working copy of the group's rows, one per outcome.</span></span></li>
-    <li><span class="n">4</span><span><a data-k="doc" href="#">Peer Policy Record (Google Doc)</a><span class="k">What peer departments and the field's societies have written, with the menu of decisions.</span></span></li>
-    <li><span class="n">5</span><span><a data-k="corpus" href="#">CWSP AI Policy Corpus index (Google Sheet)</a><span class="k">Every document read for your unit, with a link to each, its date, and what it governs. Opens filtered to your unit.</span></span></li>
+    <li><span class="n">3</span><span><a data-k="doc" href="#">Peer Policy Record (Google Doc)</a><span class="k">What peer departments and the field's societies have written, with the menu of decisions.</span></span></li>
+    <li><span class="n">4</span><span><a data-k="corpus" href="#">CWSP AI Policy Corpus index (Google Sheet)</a><span class="k">Every document read for your unit, with a link to each, its date, and what it governs. Opens filtered to your unit.</span></span></li>
    </ol></div>
   <div class="folder shared"><h2><span>Shared across units</span></h2>
    <ol class="files">
-    <li><span class="n">6</span><span><a href="../ai_literacy_unified.html">AI Literacy Is Not One Thing</a><span class="k">The three questions (describe, analyze, decide) behind every part.</span></span></li>
-    <li><span class="n">7</span><span><a href="../ai-policy-lab.html">AI Policy Lab</a><span class="k">The Lab format: the menu, the five principles, and the norming tests.</span></span></li>
+    <li><span class="n">5</span><span><a href="https://cwspwolf.com/ai_literacy_unified.html">AI Literacy Is Not One Thing</a><span class="k">The three questions (describe, analyze, decide) behind every part.</span></span></li>
+    <li><span class="n">6</span><span><a href="https://cwspwolf.com/ai-policy-lab.html">AI Policy Lab</a><span class="k">The Lab format: the menu, the five principles, and the norming tests.</span></span></li>
    </ol>
 </div>
  </div>
@@ -123,7 +122,7 @@ dt{font-weight:700}dd{margin:0}
  <p>Because the workbook saves in one browser at a time, each department head names a recorder to keep the group's draft.</p>
  <div class="roles">
   <div class="role"><h3>Department head</h3><div class="t">Before the first session (about 30 minutes)</div><ol><li>Read <a data-k="doc" href="#">What governs AI now</a> in the Peer Policy Record.</li><li>Read the Program summary tab of the <a data-k="sheet" href="#">CWSP Unit Baseline</a>.</li><li>Name a recorder for the group, and send the name to <a href="mailto:kkcole2@ncsu.edu">kkcole2@ncsu.edu</a>.</li></ol></div>
-  <div class="role"><h3>Recorder</h3><div class="t">Before and after each session</div><ol><li>Open the <a data-k="wb" href="#">workbook</a> on one computer and choose Recorder under Who you are.</li><li>Save a draft and keep the emailed link to continue elsewhere.</li><li>After each session, select Copy rows at the end of the workbook, open the <a data-k="ws" href="#">Unit Worksheet</a>, click the first cell under the header Baseline: Outcome as filed, and paste.</li></ol></div>
+  <div class="role"><h3>Recorder</h3><div class="t">Before and after each session</div><ol><li>Open the <a data-k="wb" href="#">workbook</a> on one computer and choose Recorder under Who you are.</li><li>Save a draft and keep the emailed link to continue elsewhere.</li><li>When the group finishes, select Submit at the end of the workbook. CWSP receives the workbook, and a copy comes back to you by email.</li></ol></div>
   <div class="role"><h3>Working group member</h3><div class="t">Before the first session (about 20 minutes)</div><ol><li>Read the How to read this tab of the <a data-k="sheet" href="#">CWSP Unit Baseline</a>.</li><li>Run one of your own assignment prompts through the university's AI tool, following Try one assignment in the workbook, and bring your notes to the session.</li><li>Bring one document of your own: a syllabus, an assignment, a rubric, or program guidelines.</li></ol></div>
  </div>
 </div></section>
@@ -135,7 +134,7 @@ dt{font-weight:700}dd{margin:0}
   <li><div class="when">2. Read the policies<small>Workbook Part 3, Peer Policy Record</small></div><div>The group reads what peer departments and the field's societies have written, and corrects any reading it judges wrong.</div></li>
   <li><div class="when">3. Map<small>Workbook Part 4</small></div><div>For each outcome, the group names where students show it, who grades it, what students produce there, and what an AI tool does with the work.</div></li>
   <li><div class="when">4. Decide<small>Workbook Part 5</small></div><div>For each outcome the group records use, limit, or refuse, with its reason, and drafts the unit's recommendations.</div></li>
-  <li><div class="when">5. Submit<small>Recorder</small></div><div>The recorder submits the workbook, which is the record CWSP keeps, and pastes the final rows into the Unit Worksheet as the unit's working copy. The unit then carries its revised outcomes into its assessment plan.</div></li>
+  <li><div class="when">5. Submit<small>Recorder</small></div><div>The recorder submits the workbook, which is the record CWSP keeps, and receives a copy by email for the department. The unit then carries its revised outcomes into its assessment plan.</div></li>
  </ol>
 </div></section>
 <section class="band" id="entry"><div class="wrap">
@@ -162,12 +161,12 @@ dt{font-weight:700}dd{margin:0}
   <dt>Counted as communication</dt><dd>An outcome whose wording names writing, speaking, or visual communication.</dd>
   <dt>Use, limit, refuse</dt><dd>The three decisions a group records for an outcome, each with its reason in the discipline's terms.</dd>
   <dt>The menu</dt><dd>The items every course or program addresses (student use, disclosure, refusal, grading, detectors, data), each with a range of positions drawn from the peer record.</dd>
-  <dt>Recorder</dt><dd>The member who keeps the group's draft in the workbook, submits it, and pastes agreed rows into the Unit Worksheet.</dd>
+  <dt>Recorder</dt><dd>The member who keeps the group's draft in the workbook and submits it.</dd>
  </dl>
 </div></section>
 </main>
 <footer class="band foot"><div class="wrap">
- <p><a href="../index.html">CWSP home</a> · <a href="index.html">All workbooks</a> · <a href="../ai-policy-lab.html">AI Policy Lab</a> · <a href="https://drive.google.com/drive/folders/1bv94_6JAG9ImekZW_jUYS0LFsnZMNcwi">Main program folder</a></p>
+ <p><a href="https://cwspwolf.com/index.html">CWSP home</a> · <a href="https://cwspwolf.com/accelerator/index.html">All workbooks</a> · <a href="https://cwspwolf.com/ai-policy-lab.html">AI Policy Lab</a> · <a href="https://drive.google.com/drive/folders/1bv94_6JAG9ImekZW_jUYS0LFsnZMNcwi">Main program folder</a></p>
  <p>Prepared by Kirsti Cole, Campus Writing and Speaking Program, NC State University, December 2026. </p>
  <p><strong>Contact.</strong> Kirsti Cole answers questions about any file or step: <a href="mailto:kkcole2@ncsu.edu">kkcole2@ncsu.edu</a>.</p>
 </div></footer>
@@ -187,7 +186,8 @@ const h=location.hash.slice(1);if(U[h])u=h;
 if(U[u])set(u,false);else{
  document.querySelectorAll('[data-k]').forEach(a=>{a.href='#pick';a.addEventListener('click',ev=>{if(a.getAttribute('href')==='#pick'){ev.preventDefault();document.getElementById('pick').scrollIntoView({block:'center'});btns[0].focus();document.getElementById('pickl').classList.add('need')}})});
  document.getElementById('uname').textContent='No unit chosen yet. Choose yours above, and these links open its files.';}}
-</script></body></html>'''
+</script><script>if(window.top!==window.self){document.addEventListener('click',function(ev){var a=ev.target.closest('a[href]');if(!a)return;var h=a.getAttribute('href');if(!h||h.charAt(0)==='#')return;a.target='_blank';a.rel='noopener';});}</script>
+</body></html>'''
 html=html.replace('__NC__',NC).replace('__CW__',CW).replace('__U__',U)
 open('/home/claude/cwsp-wolf/accelerator/guide.html','w').write(html)
 print(len(html))
