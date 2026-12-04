@@ -20,7 +20,7 @@ units={
 U=json.dumps(units)
 html=r'''<!DOCTYPE html>
 <html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
-<title>AI Policy Lab Reader's Guide | NC State CWSP</title><meta name="robots" content="noindex, nofollow">
+<title>CHASS Accelerator Reader's Guide | NC State CWSP</title><meta name="robots" content="noindex, nofollow">
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Roboto:ital,wght@0,400;0,500;0,700;1,400&display=swap">
 <style>
 /* VOICE: a program office's field guide, plain and exact, for faculty new to this work
@@ -93,7 +93,7 @@ dt{font-weight:700}dd{margin:0}
 <main id="main">
 <div class="band"><div class="wrap">
  <div class="head"><img alt="CWSP logo" src="data:image/png;base64,__CW__"><div>
-  <h1>AI Policy Lab: how to read your unit's folder</h1>
+  <h1>CHASS Accelerator: reader's guide</h1>
   <p class="lede">For each unit in the CHASS Curriculum Accelerator, the Campus Writing and Speaking Program prepared a set of files. Since most working groups are new to this work, department heads and members will find below where to begin, what each file holds, and which file to open at each stage.</p>
  </div></div>
  <p class="note" id="pickl">Choose your unit, and every link on this page opens the files for it.</p>
@@ -104,7 +104,7 @@ dt{font-weight:700}dd{margin:0}
   <div class="folder"><h2><span>Your unit folder</span><a data-k="folder" href="#">Open folder</a></h2>
    <p class="note" style="margin:0" id="uname"></p>
    <ol class="files">
-    <li><span class="n">1</span><span><a data-k="sheet" href="#">CWSP Unit Baseline (Google Sheet)</a><span class="k">Start with its first tab, How to read this. Ten minutes.</span></span></li>
+    <li><span class="n">1</span><span><a data-k="sheet" href="#">CWSP Unit Baseline (Google Sheet)</a><span class="k">Start with its Program summary tab, which gives CWSP's reading of each program's outcomes.</span></span></li>
     <li><span class="n">2</span><span><a data-k="wb" href="#">Accelerator workbook (web page)</a><span class="k">The whole sequence in five parts, with saving and submitting.</span></span></li>
     <li><span class="n">3</span><span><a data-k="doc" href="#">Peer Policy Record (Google Doc)</a><span class="k">What peer departments and the field's societies have written, with the menu of decisions.</span></span></li>
     <li><span class="n">4</span><span><a data-k="corpus" href="#">CWSP AI Policy Corpus index (Google Sheet)</a><span class="k">Every document read for your unit, with a link to each, its date, and what it governs. Opens filtered to your unit.</span></span></li>
@@ -121,9 +121,9 @@ dt{font-weight:700}dd{margin:0}
  <h2>Start with the job you hold in the group</h2>
  <p>Because the workbook saves in one browser at a time, each department head names a recorder to keep the group's draft.</p>
  <div class="roles">
-  <div class="role"><h3>Department head</h3><div class="t">Before the first session (about 30 minutes)</div><ol><li>Read <a data-k="doc" href="#">What governs AI now</a> in the Peer Policy Record.</li><li>Read the Program summary tab of the <a data-k="sheet" href="#">CWSP Unit Baseline</a>.</li><li>Name a recorder for the group, and send the name to <a href="mailto:kkcole2@ncsu.edu">kkcole2@ncsu.edu</a>.</li></ol></div>
+  <div class="role"><h3>Department head</h3><div class="t">Before the first session</div><ol><li>Read Part 3 of the <a data-k="wb" href="#">workbook</a>, which summarizes the Peer Policy Record.</li><li>Read the Program summary tab of the <a data-k="sheet" href="#">CWSP Unit Baseline</a>.</li><li>Name a recorder for the group, and send the name to <a href="mailto:kkcole2@ncsu.edu">kkcole2@ncsu.edu</a>.</li></ol></div>
   <div class="role"><h3>Recorder</h3><div class="t">Before and after each session</div><ol><li>Open the <a data-k="wb" href="#">workbook</a> on one computer and choose Recorder under Who you are.</li><li>Save a draft and keep the emailed link to continue elsewhere.</li><li>When the group finishes, select Submit at the end of the workbook. CWSP receives the workbook, and a copy comes back to you by email.</li></ol></div>
-  <div class="role"><h3>Working group member</h3><div class="t">Before the first session (about 20 minutes)</div><ol><li>Read the How to read this tab of the <a data-k="sheet" href="#">CWSP Unit Baseline</a>.</li><li>Run one of your own assignment prompts through the university's AI tool, following Try one assignment in the workbook, and bring your notes to the session.</li><li>Bring one document of your own: a syllabus, an assignment, a rubric, or program guidelines.</li></ol></div>
+  <div class="role"><h3>Working group member</h3><div class="t">Before the first session</div><ol><li>Read the Program summary tab of the <a data-k="sheet" href="#">CWSP Unit Baseline</a>.</li><li>Run one of your own assignment prompts through the university's AI tool, following Try one assignment in the workbook, and bring your notes to the session.</li><li>Bring one document of your own: a syllabus, an assignment, a rubric, or program guidelines.</li></ol></div>
  </div>
 </div></section>
 <section class="band" id="order"><div class="wrap">

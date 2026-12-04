@@ -199,9 +199,9 @@ def build(u):
     </div>''' for pid, name, frame, when in PRODUCTS)
     principles = ''.join(f'<li><strong>{e(a)}.</strong> {e(b)}</li>' for a, b in PRINCIPLES)
     G = u.get('group', 'working group')
-    sch = {'lit': 'About 20 minutes, before the first session.', 'base': 'About 10 minutes, before the first session.',
-           'map': 'Ten minutes before January, then the January session.', 'policy': f'About {u["policy_minutes"]} minutes, before the first session.',
-           'lab': 'The Lab sessions, February and March.', 'by': 'By the end of March', 'try': 'About ten minutes, before the January session.',
+    sch = {'lit': 'Before the first session.', 'base': 'Before the first session.',
+           'map': 'The mapping session in January.', 'policy': 'Before the first session.',
+           'lab': 'The Lab sessions, February and March.', 'by': 'By the end of March', 'try': 'Before the mapping session.',
            'map_session': 'In the January session'}
     sch.update(u.get('schedule', {}))
     dd = {'Use': 'Students are permitted to use AI for the act, and they disclose what the tool did.',
@@ -247,7 +247,7 @@ def build(u):
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Roboto:ital,wght@0,400;0,500;0,700;1,400&display=swap">
-<link rel="stylesheet" href="css/workbook.css?v=7">
+<link rel="stylesheet" href="css/workbook.css?v=8">
 </head>
 <body>
 <a class="skip" href="#main">Skip to content</a>
@@ -314,6 +314,14 @@ def build(u):
   <h1>{e(u["unit"])}: AI Literacy and Policy Workbook</h1>
   <p class="lede">This workbook is for the {e(u["short"])} {e(G)} and its department head, including members who have not worked on learning outcomes or AI policy before. Working through it, the group decides what the program does about AI for each of its learning outcomes, and CWSP has already filled in the unit's record and the policy research.</p>
   <div id="banner-slot"></div>
+  <div class="start-here" id="start">
+    <h2 class="files-h">Start here</h2>
+    <ul class="start-list">
+      <li><strong>Department head.</strong> Before the first session, read <a href="#policy">Part 3</a> and the program summaries in <a href="#baseline">Part 2</a>, then name a recorder and send the name to <a href="mailto:kkcole2@ncsu.edu">kkcole2@ncsu.edu</a>.</li>
+      <li><strong>Recorder.</strong> Choose Recorder under <a href="#who">Who you are</a>, type for the group during sessions, save a draft after each one, and select Submit when the group finishes.</li>
+      <li><strong>Working group member.</strong> Before the first session, read <a href="#literacy">Part 1</a> and <a href="#baseline">Part 2</a>, try one of your own assignments as <a href="#tryit">Part 4</a> describes, and bring your notes and one document of your own.</li>
+    </ul>
+  </div>
   <div class="files-box" id="files">
     <h2 class="files-h">Files and links for this unit</h2>
     <p class="small">New to the folder? The <a href="guide.html#{e(u["slug"])}">reader's guide</a> names which file to open at each stage.</p>
@@ -355,7 +363,7 @@ def build(u):
   </ol>
   <p>CWSP and your department head set the session dates. To submit, the group needs answers for at least one outcome in Part 4.</p>
   <h3>One recorder, one copy</h3>
-  <p>Because the workbook saves in one web browser at a time, the department head names one recorder (often the head), who keeps the unit's copy and types for the group during and between sessions. Everyone else reads the same pages. Members who want to jot down answers before a session do so in their own browser, where no one else sees them until they bring them to the session. The submitted workbook is the record CWSP keeps, and the recorder receives a copy by email for the department.</p>
+  <p>Because the workbook saves in one web browser at a time, the department head names one recorder (often the head), who keeps the unit's copy and types for the group during and between sessions. Everyone else reads the same pages. Other members keep their own notes, on paper or in a document of their own, and bring them to the session, since the workbook in the recorder's browser holds the group's one copy. The submitted workbook is the record CWSP keeps, and the recorder receives a copy by email for the department.</p>
   <details class="panel"><summary>How saving works</summary><div class="panel-body">
     <p>Everything typed here stays in this browser until someone clears it. To continue on another computer, or to hand the copy to a new recorder, select Save and email me a link, and whoever opens the link sees the copy as it was left. When the group finishes, Submit sends the workbook to CWSP and emails the recorder a copy.</p>
   </div></details>
@@ -409,7 +417,7 @@ def build(u):
 
   <h2 id="policy"><span class="part">Part 3 · Policy</span>What peers and the field say</h2>
   <p class="time">{sch["policy"]}</p>
-  <p>These readings let the {e(G)} see what other departments and the field's societies have written, and where their wording created problems for the people following it, so the unit's own statement avoids the same problems.</p>
+  <p>These readings let the {e(G)} see what other departments and the field's societies have written, and where their wording created problems for the people following it, so the unit's own statement avoids the same problems. This part summarizes the unit's <a href="{e(u["doc_url"])}" target="_blank" rel="noopener">Peer Policy Record<span class="sr-only"> (opens in a new window)</span></a>, so reading this part is enough for a session, and the Record holds the full entries for anyone who wants them.</p>
   {f'<p>{e(u["policy_note"])}</p>' if u.get("policy_note") else ''}
   <p class="reading"><strong>In brief.</strong> {e(u["plain_finding"])}</p>
   <p class="small">Full peer record: <a href="{e(u["unit_baseline_doc_url"])}" target="_blank" rel="noopener">Peer Policy Record, {e(u["unit"])}<span class="sr-only"> (opens in a new window)</span></a>, read from the AI Governance Census department layer (31 institutions, November 2026), with the menu of decisions. It sits in the unit's <a href="{e(u["unit_folder_url"])}" target="_blank" rel="noopener">AI Policy Lab folder<span class="sr-only"> (opens in a new window)</span></a> beside this workbook's Google Sheet and baseline.</p>
