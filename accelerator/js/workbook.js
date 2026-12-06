@@ -195,7 +195,7 @@ function restoreFromLink() {
 }
 
 /* A Word-compatible file of every answer, labeled, built in the browser. */
-function downloadAnswers() {
+function answersHtml() {
   const when = new Date().toLocaleDateString([], { year: 'numeric', month: 'long', day: 'numeric' });
   let h = '<h1>CHASS Accelerator Workbook: ' + esc(UNIT) + '</h1><p><i>' + esc(val('p-name')) + ' · ' + when + '</i></p>';
   let current = '';
@@ -206,9 +206,31 @@ function downloadAnswers() {
     if (sec !== current) { current = sec; h += '<h2>' + esc(sec) + '</h2>'; }
     h += '<h3>' + esc(labelOf(el)) + '</h3><p>' + esc(v).replace(/\n/g, '<br>') + '</p>';
   });
-  h += '<h2>Worksheet rows</h2><table border="1" cellpadding="4" style="border-collapse:collapse"><tr>' + HEADERS.map(x => '<th>' + esc(x) + '</th>').join('') + '</tr>' + rows().map(r => '<tr>' + r.map(c => '<td>' + esc(c) + '</td>').join('') + '</tr>').join('') + '</table>';
-  const doc = '<html xmlns:o="urn:schemas-microsoft-com:office:office" xmlns:w="urn:schemas-microsoft-com:office:word"><head><meta charset="utf-8"><title>CHASS Accelerator Workbook</title><style>body{font-family:Arial,Helvetica,sans-serif;font-size:11pt;line-height:1.45;color:#000}h1{font-size:18pt}h2{font-size:13pt;margin-top:16pt}h3{font-size:11pt;margin:10pt 0 2pt}td,th{font-size:9pt;vertical-align:top}</style></head><body>' + h + '</body></html>';
-  dl(new Blob(['﻿', doc], { type: 'application/msword' }), 'Accelerator Workbook - ' + UNIT + '.doc');
+  const r = rows();
+  if (r.length) h += '<h2>The group\'s rows</h2><table border="1" cellpadding="4" style="border-collapse:collapse"><tr>' + HEADERS.map(x => '<th>' + esc(x) + '</th>').join('') + '</tr>' + r.map(row => '<tr>' + row.map(c => '<td>' + esc(c) + '</td>').join('') + '</tr>').join('') + '</table>';
+  return h;
+}
+function downloadAnswers() {
+  const doc = '<html xmlns:o="urn:schemas-microsoft-com:office:office" xmlns:w="urn:schemas-microsoft-com:office:word"><head><meta charset="utf-8"><title>CHASS Accelerator Workbook</title><style>body{font-family:Arial,Helvetica,sans-serif;font-size:11pt;line-height:1.45;color:#000}h1{font-size:18pt}h2{font-size:13pt;margin-top:16pt}h3{font-size:11pt;margin:10pt 0 2pt}td,th{font-size:9pt;vertical-align:top}</style></head><body>' + answersHtml() + '</body></html>';
+  dl(new Blob(['\ufeff', doc], { type: 'application/msword' }), 'Accelerator Workbook - ' + UNIT + '.doc');
+}
+function copyToGoogleDoc() {
+  const h = '<div style="font-family:Arial,Helvetica,sans-serif">' + answersHtml() + '</div>';
+  const tmp = document.createElement('div'); tmp.innerHTML = h;
+  const plain = tmp.innerText;
+  const done = () => {
+    const w = window.open('https://docs.new', '_blank');
+    toast(w ? 'Your work is copied. In the new Google Doc, paste it (Ctrl+V, or Command+V on a Mac), then select Share to add your group.'
+            : 'Your work is copied. Open a new Google Doc at docs.new, paste it (Ctrl+V, or Command+V on a Mac), then select Share to add your group.');
+  };
+  const fail = () => { downloadAnswers(); toast('Copying did not work in this browser, so your work downloaded as a Word file. In Google Drive, select New, then File upload, choose the file, and open it with Google Docs.'); };
+  try {
+    if (navigator.clipboard && window.ClipboardItem) {
+      navigator.clipboard.write([new ClipboardItem({ 'text/html': new Blob([h], { type: 'text/html' }), 'text/plain': new Blob([plain], { type: 'text/plain' }) })]).then(done, fail);
+    } else if (navigator.clipboard) {
+      navigator.clipboard.writeText(plain).then(done, fail);
+    } else { fail(); }
+  } catch (e) { fail(); }
 }
 
 function toast(text) {
