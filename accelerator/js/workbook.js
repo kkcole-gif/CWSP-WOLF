@@ -79,13 +79,13 @@ function insertFrame(id) {
   save(); el.focus();
 }
 
-/* Worksheet rows, in the column order of the Unit Worksheet. */
+/* The group's rows, one per outcome. */
 const HEADERS = ['Baseline: Outcome as filed', 'Baseline: Counted as communication in the record?', 'Map: Where students show it (course and assignment)', 'Map: Who grades it', 'Map: What students produce there', 'Map: What an AI tool does with this work', 'Decision: Use, limit, or refuse', "Decision: Why, in the discipline's terms", 'Decision: What the decision becomes', 'Decision: Who writes it, and by when'];
 function rows() {
   return OUTCOMES.map((t, i) => { const k = i + 1; const m = (typeof OUTCOME_META !== 'undefined' && OUTCOME_META[i]) || ['', '']; return [(m[0] ? '[' + m[0] + '] ' : '') + t, m[1], val('m' + k + '-site'), val('m' + k + '-who'), val('m' + k + '-act'), val('m' + k + '-model'), val('d' + k + '-decision'), val('d' + k + '-reason'), val('d' + k + '-product'), val('d' + k + '-owner')]; });
 }
 function renderRows() {
-  const h = '<table><caption>Worksheet rows, ' + esc(UNIT) + '</caption><thead><tr>' + HEADERS.map(x => '<th scope="col">' + esc(x) + '</th>').join('') + '</tr></thead><tbody>' +
+  const h = '<table><caption>The group\'s rows, ' + esc(UNIT) + '</caption><thead><tr>' + HEADERS.map(x => '<th scope="col">' + esc(x) + '</th>').join('') + '</tr></thead><tbody>' +
     rows().map(r => '<tr>' + r.map(c => '<td>' + (c ? esc(c) : '<span class="empty">Not yet</span>') + '</td>').join('') + '</tr>').join('') + '</tbody></table>';
   document.getElementById('rows-table').innerHTML = h;
 }
@@ -117,8 +117,19 @@ function dl(blob, name) {
 
 /* Labels and sections travel with the answers, so CWSP's copy reads as a document. */
 function sectionOf(el) {
-  const h2s = [...document.querySelectorAll('main h2')];
-  const h2 = h2s.reverse().find(x => x.compareDocumentPosition(el) & Node.DOCUMENT_POSITION_FOLLOWING);
+  const h2s = [...document.querySelectorAll('main h2')].reverse();
+  const before = x => x.compareDocumentPosition(el) & Node.DOCUMENT_POSITION_FOLLOWING;
+  const oc = el.closest('details.outcome');
+  if (oc) {
+    const ph = h2s.find(x => before(x) && x.querySelector('.part'));
+    const part = ph ? ph.querySelector('.part').textContent.trim() : '';
+    const filed = oc.querySelector('dd.filed');
+    const prog = [...oc.querySelectorAll('dt')].find(dt => dt.textContent.trim() === 'Program');
+    const ot = oc.querySelector('.o-text');
+    const what = (prog ? prog.nextElementSibling.textContent.trim() + ', ' : '') + (filed ? filed.textContent.trim() : (ot ? ot.textContent.trim() : ''));
+    return (part ? part + ': ' : '') + what;
+  }
+  const h2 = h2s.find(before);
   const h3holder = el.closest('section, .level, .product');
   const h3 = h3holder && h3holder.querySelector('h3');
   const t = h2 ? (h2.lastChild.textContent || h2.textContent).trim() : 'Start';
@@ -206,7 +217,7 @@ function answersHtml() {
     if (sec !== current) { current = sec; h += '<h2>' + esc(sec) + '</h2>'; }
     h += '<h3>' + esc(labelOf(el)) + '</h3><p>' + esc(v).replace(/\n/g, '<br>') + '</p>';
   });
-  const r = rows();
+  const r = rows().filter(row => row.slice(2).some(c => c && c !== 'Not yet'));
   if (r.length) h += '<h2>The group\'s rows</h2><table border="1" cellpadding="4" style="border-collapse:collapse"><tr>' + HEADERS.map(x => '<th>' + esc(x) + '</th>').join('') + '</tr>' + r.map(row => '<tr>' + row.map(c => '<td>' + esc(c) + '</td>').join('') + '</tr>').join('') + '</table>';
   return h;
 }
@@ -220,8 +231,8 @@ function copyToGoogleDoc() {
   const plain = tmp.innerText;
   const done = () => {
     const w = window.open('https://docs.new', '_blank');
-    toast(w ? 'Your work is copied. In the new Google Doc, paste it (Ctrl+V, or Command+V on a Mac), then select Share to add your group.'
-            : 'Your work is copied. Open a new Google Doc at docs.new, paste it (Ctrl+V, or Command+V on a Mac), then select Share to add your group.');
+    toast(w ? 'Your work is copied. In the new Google Doc, paste it (Ctrl+V, or Command+V on a Mac), give the document a name, then select Share to add your group.'
+            : 'Your work is copied. Open a new Google Doc at docs.new, paste it (Ctrl+V, or Command+V on a Mac), give the document a name, then select Share to add your group.');
   };
   const fail = () => { downloadAnswers(); toast('Copying did not work in this browser, so your work downloaded as a Word file. In Google Drive, select New, then File upload, choose the file, and open it with Google Docs.'); };
   try {

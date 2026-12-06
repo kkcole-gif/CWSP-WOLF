@@ -323,7 +323,7 @@ def build(u):
       <li><strong>Recorder.</strong> Choose Recorder under <a href="#who">Who you are</a>, type for the group during sessions, save a draft after each one, and select Submit when the group finishes.</li>
       <li><strong>Working group member.</strong> At the kickoff on December 8, begin <a href="#literacy">Part 1</a> and <a href="#baseline">Part 2</a>, try one of your own assignments as <a href="#tryit">Part 4</a> describes, and bring one document of your own to the Lab sessions, where the group drafts AI policies from real course materials: the assignment sheet for the assignment you tried, the AI statement in a syllabus you teach, the grading rubric for a major assignment, or a program document such as thesis or capstone guidelines or a page of the graduate handbook{(", or the syllabus for STS 214 or the STS 403 capstone" if u["slug"]=="sts" else "")}.</li>
     </ul>
-    <p class="start-note">Each person who opens this page keeps a copy of their own, saved in their own browser. When you want to edit with others, select Copy my work to a Google Doc in the left column, paste into the new document, and share it with your group. The recorder's copy is the one sent to CWSP.</p>
+    <p class="start-note">Each person who opens this page keeps a copy of their own, saved in their own browser. When you want to edit with others, select Copy my work to a Google Doc under Your progress, paste into the new document, and share it with your group. The recorder's copy is the one sent to CWSP.</p>
   </div>
   <div class="files-box" id="files">
     <h2 class="files-h">Files and links for this unit</h2>
@@ -518,7 +518,7 @@ const OUTCOME_META = {meta_js};
 const EXAMPLE = {example_js};
 const DEFAULT_PROGRAM = {json.dumps(u.get('default_program', ''))};
 </script>
-<script src="js/workbook.js?v=12"></script>
+<script src="js/workbook.js?v=13"></script>
 </body>
 </html>
 '''
