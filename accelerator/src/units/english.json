@@ -3,7 +3,7 @@
  "module": "accelerator-english",
  "unit": "English",
  "short": "English",
- "programs": "English BA, English MA, Creative Writing MFA, and Technical Communication MS, administered by the department, with the CRDM PhD and the Digital Humanities graduate certificate, in which English faculty teach. The BA's concentrations file one set of outcomes. Service courses (ENG 101, the ENG 33x sequence) have no program-level record, so their rows come from course outcomes",
+ "programs": "English BA, English MA, Creative Writing MFA, and Technical Communication MS, administered by the department, with the CRDM PhD and the Digital Humanities graduate certificate, in which English faculty teach. The BA's concentrations file one set of outcomes. Service courses (ENG 101, the ENG 33x sequence) have no program-level record, so the department enters their course outcomes in the course inventory in Part 4",
  "worksheet_url": "https://docs.google.com/spreadsheets/d/1-npUJrL4BN72ovVEIyr3IfLIn-PoPh6kcdspkzQjSVs/edit",
  "baseline_url": "https://docs.google.com/spreadsheets/d/1z9q_tteKa24pVQYin_WSLekbonhiZop3Gd-kDsnixd8/edit",
  "program_rows": [
@@ -646,7 +646,7 @@
    ]
   ],
   "notes": [
-   "For the Professional Writing project, Part 1 and the decisions in Part 5 supply the program-level terms a list of literacies needs. The course inventory in Part 4 records where the ENG 33x courses teach each literacy, and CWSP adds map rows for those courses on request."
+   "For the Professional Writing project, Part 1 and the decisions in Part 5 supply the program-level terms a list of literacies needs. The department enters the ENG 33x courses and their course outcomes in the course inventory in Part 4, which records where each course teaches each literacy."
   ]
  },
  "unit_baseline_doc_url": "https://docs.google.com/document/d/1IW0XWKNLFFRV6cyOXQXTvlyiEie5F_FX-TloJWdPFqI/edit",
