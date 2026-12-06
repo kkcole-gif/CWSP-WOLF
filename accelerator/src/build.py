@@ -518,7 +518,7 @@ const OUTCOME_META = {meta_js};
 const EXAMPLE = {example_js};
 const DEFAULT_PROGRAM = {json.dumps(u.get('default_program', ''))};
 </script>
-<script src="js/workbook.js?v=13"></script>
+<script src="js/workbook.js?v=14"></script>
 </body>
 </html>
 '''

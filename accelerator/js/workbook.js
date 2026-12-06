@@ -119,12 +119,14 @@ function dl(blob, name) {
 function sectionOf(el) {
   const h2s = [...document.querySelectorAll('main h2')].reverse();
   const before = x => x.compareDocumentPosition(el) & Node.DOCUMENT_POSITION_FOLLOWING;
-  const oc = el.closest('details.outcome');
+  let oc = el.closest('details.outcome');
   if (oc) {
+    const twin = /^d(\d+)$/.test(oc.id) && !oc.querySelector('dd.filed') ? document.getElementById('o' + oc.id.slice(1)) : null;
+    const src = twin || oc;
     const ph = h2s.find(x => before(x) && x.querySelector('.part'));
     const part = ph ? ph.querySelector('.part').textContent.trim() : '';
-    const filed = oc.querySelector('dd.filed');
-    const prog = [...oc.querySelectorAll('dt')].find(dt => dt.textContent.trim() === 'Program');
+    const filed = src.querySelector('dd.filed');
+    const prog = [...src.querySelectorAll('dt')].find(dt => dt.textContent.trim() === 'Program');
     const ot = oc.querySelector('.o-text');
     const what = (prog ? prog.nextElementSibling.textContent.trim() + ', ' : '') + (filed ? filed.textContent.trim() : (ot ? ot.textContent.trim() : ''));
     return (part ? part + ': ' : '') + what;
