@@ -247,7 +247,7 @@ def build(u):
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Roboto:ital,wght@0,400;0,500;0,700;1,400&display=swap">
-<link rel="stylesheet" href="css/workbook.css?v=9">
+<link rel="stylesheet" href="css/workbook.css?v=10">
 </head>
 <body>
 <a class="skip" href="#main">Skip to content</a>
@@ -319,8 +319,9 @@ def build(u):
     <ul class="start-list">
       <li><strong>Department head.</strong> At the kickoff on December 8, read <a href="#policy">Part 3</a> and the program summaries in <a href="#baseline">Part 2</a>, then name a recorder and send the name to <a href="mailto:kkcole2@ncsu.edu">kkcole2@ncsu.edu</a>.</li>
       <li><strong>Recorder.</strong> Choose Recorder under <a href="#who">Who you are</a>, type for the group during sessions, save a draft after each one, and select Submit when the group finishes.</li>
-      <li><strong>Working group member.</strong> At the kickoff on December 8, begin <a href="#literacy">Part 1</a> and <a href="#baseline">Part 2</a>, try one of your own assignments as <a href="#tryit">Part 4</a> describes, and bring your notes and one document of your own.</li>
+      <li><strong>Working group member.</strong> At the kickoff on December 8, begin <a href="#literacy">Part 1</a> and <a href="#baseline">Part 2</a>, try one of your own assignments as <a href="#tryit">Part 4</a> describes, and bring one document of your own to the Lab sessions, where the group drafts AI policies from real course materials: the assignment sheet for the assignment you tried, the AI statement in a syllabus you teach, the grading rubric for a major assignment, or a program document such as thesis or capstone guidelines or a page of the graduate handbook{(", or the syllabus for STS 214 or the STS 403 capstone" if u["slug"]=="sts" else "")}.</li>
     </ul>
+    <p class="start-note">Each person who opens this page keeps a copy of their own, saved in their own browser. The recorder's copy is the group's record and the one sent to CWSP, so members bring what they write to each session, and the recorder adds it there.</p>
   </div>
   <div class="files-box" id="files">
     <h2 class="files-h">Files and links for this unit</h2>
@@ -387,7 +388,7 @@ def build(u):
 
   <h2 id="literacy"><span class="part">Part 1 · Literacy</span>Three levels, in {e(u["short"])}</h2>
   <p class="time">{sch["lit"]}</p>
-  <p>CWSP's framework reads AI at three levels, taken in order: describe what the system is and what it does to an act, analyze whose interests and labor it carries and what it leaves out, and decide what the program does about it. Above each prompt is CWSP's reading of the level in your discipline, which the {e(G)} corrects wherever it misdescribes the field.</p>
+  <p>CWSP's framework reads AI at three levels, taken in order: describe what the system is and what it does to an act, analyze whose interests and labor it carries and what it leaves out, and decide what the program does about it. Above each prompt is CWSP's reading of the level in your discipline, which the {e(G)} corrects wherever it misdescribes the field. Answers typed here stay in your own copy, and the recorder enters the group's answers in the recorder's copy.</p>
   <div class="level"><h3>Describe</h3><p class="reading">{e(u["literacy"]["describe"])}</p>
     {field("lit-acts", "Name the acts your outcomes ask of students", "List what students write, say, build, or present in the program, such as a seminar paper, a poster, a lab report, or a capstone talk. These acts return in Part 4, one per outcome.", 3)}</div>
   <div class="level"><h3>Analyze</h3><p class="reading">{e(u["literacy"]["analyze"])}</p>
