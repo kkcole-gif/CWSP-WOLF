@@ -199,9 +199,9 @@ def build(u):
     </div>''' for pid, name, frame, when in PRODUCTS)
     principles = ''.join(f'<li><strong>{e(a)}.</strong> {e(b)}</li>' for a, b in PRINCIPLES)
     G = u.get('group', 'working group')
-    sch = {'lit': 'Before the first session.', 'base': 'Before the first session.',
-           'map': 'The mapping session in January.', 'policy': 'Before the first session.',
-           'lab': 'The Lab sessions, February and March.', 'by': 'By the end of March', 'try': 'Before the mapping session.',
+    sch = {'lit': 'Begun at the kickoff, December 8.', 'base': 'Begun at the kickoff, December 8.',
+           'map': 'The mapping session in January.', 'policy': 'Begun at the kickoff, December 8.',
+           'lab': 'The Lab sessions, February and March.', 'by': 'By the end of March', 'try': 'Begun at the kickoff, December 8, and finished before the mapping session in January.',
            'map_session': 'In the January session'}
     sch.update(u.get('schedule', {}))
     dd = {'Use': 'Students are permitted to use AI for the act, and they disclose what the tool did.',
@@ -317,9 +317,9 @@ def build(u):
   <div class="start-here" id="start">
     <h2 class="files-h">Start here</h2>
     <ul class="start-list">
-      <li><strong>Department head.</strong> Before the first session, read <a href="#policy">Part 3</a> and the program summaries in <a href="#baseline">Part 2</a>, then name a recorder and send the name to <a href="mailto:kkcole2@ncsu.edu">kkcole2@ncsu.edu</a>.</li>
+      <li><strong>Department head.</strong> At the kickoff on December 8, read <a href="#policy">Part 3</a> and the program summaries in <a href="#baseline">Part 2</a>, then name a recorder and send the name to <a href="mailto:kkcole2@ncsu.edu">kkcole2@ncsu.edu</a>.</li>
       <li><strong>Recorder.</strong> Choose Recorder under <a href="#who">Who you are</a>, type for the group during sessions, save a draft after each one, and select Submit when the group finishes.</li>
-      <li><strong>Working group member.</strong> Before the first session, read <a href="#literacy">Part 1</a> and <a href="#baseline">Part 2</a>, try one of your own assignments as <a href="#tryit">Part 4</a> describes, and bring your notes and one document of your own.</li>
+      <li><strong>Working group member.</strong> At the kickoff on December 8, begin <a href="#literacy">Part 1</a> and <a href="#baseline">Part 2</a>, try one of your own assignments as <a href="#tryit">Part 4</a> describes, and bring your notes and one document of your own.</li>
     </ul>
   </div>
   <div class="files-box" id="files">

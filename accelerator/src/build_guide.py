@@ -121,16 +121,16 @@ dt{font-weight:700}dd{margin:0}
  <h2>Start with the job you hold in the group</h2>
  <p>Because the workbook saves in one browser at a time, each department head names a recorder to keep the group's draft.</p>
  <div class="roles">
-  <div class="role"><h3>Department head</h3><div class="t">Before the first session</div><ol><li>Read Part 3 of the <a data-k="wb" href="#">workbook</a>, which summarizes the Peer Policy Record.</li><li>Read the Program summary tab of the <a data-k="sheet" href="#">CWSP Unit Baseline</a>.</li><li>Name a recorder for the group, and send the name to <a href="mailto:kkcole2@ncsu.edu">kkcole2@ncsu.edu</a>.</li></ol></div>
+  <div class="role"><h3>Department head</h3><div class="t">At the kickoff, December 8</div><ol><li>Read Part 3 of the <a data-k="wb" href="#">workbook</a>, which summarizes the Peer Policy Record.</li><li>Read the Program summary tab of the <a data-k="sheet" href="#">CWSP Unit Baseline</a>.</li><li>Name a recorder for the group, and send the name to <a href="mailto:kkcole2@ncsu.edu">kkcole2@ncsu.edu</a>.</li></ol></div>
   <div class="role"><h3>Recorder</h3><div class="t">Before and after each session</div><ol><li>Open the <a data-k="wb" href="#">workbook</a> on one computer and choose Recorder under Who you are.</li><li>Save a draft and keep the emailed link to continue elsewhere.</li><li>When the group finishes, select Submit at the end of the workbook. CWSP receives the workbook, and a copy comes back to you by email.</li></ol></div>
-  <div class="role"><h3>Working group member</h3><div class="t">Before the first session</div><ol><li>Read the Program summary tab of the <a data-k="sheet" href="#">CWSP Unit Baseline</a>.</li><li>Run one of your own assignment prompts through the university's AI tool, following Try one assignment in the workbook, and bring your notes to the session.</li><li>Bring one document of your own: a syllabus, an assignment, a rubric, or program guidelines.</li></ol></div>
+  <div class="role"><h3>Working group member</h3><div class="t">At the kickoff, December 8</div><ol><li>Read the Program summary tab of the <a data-k="sheet" href="#">CWSP Unit Baseline</a>.</li><li>Run one of your own assignment prompts through the university's AI tool, following Try one assignment in the workbook, and bring your notes to the session.</li><li>Bring one document of your own: a syllabus, an assignment, a rubric, or program guidelines.</li></ol></div>
  </div>
 </div></section>
 <section class="band" id="order"><div class="wrap">
  <h2>The order of work</h2>
  <p>Months differ by unit, so the workbook's How this works section gives your unit's own timing.</p>
  <ol class="steps">
-  <li><div class="when">1. Before the first session</div><div>Each person completes the steps for their role above.</div></li>
+  <li><div class="when">1. At the kickoff, December 8</div><div>Each person completes the steps for their role above.</div></li>
   <li><div class="when">2. Read the policies<small>Workbook Part 3, Peer Policy Record</small></div><div>The group reads what peer departments and the field's societies have written, and corrects any reading it judges wrong.</div></li>
   <li><div class="when">3. Map<small>Workbook Part 4</small></div><div>For each outcome, the group names where students show it, who grades it, what students produce there, and what an AI tool does with the work.</div></li>
   <li><div class="when">4. Decide<small>Workbook Part 5</small></div><div>For each outcome the group records use, limit, or refuse, with its reason, and drafts the unit's recommendations.</div></li>

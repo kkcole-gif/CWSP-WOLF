@@ -294,10 +294,10 @@
   "Psychology MS and PhD": "The undergraduate committee begins with the BA. The graduate rows stay here for the graduate committee in a later year, and the undergraduate committee leaves them blank."
  },
  "schedule": {
-  "lit": "Before the January session.",
-  "base": "Before the January session.",
+  "lit": "Begun at the kickoff, December 8.",
+  "base": "Begun at the kickoff, December 8.",
   "map": "January, identifying the outcomes and courses, and February, mapping where AI appears in psychology courses.",
-  "try": "Before the first mapping session.",
+  "try": "Begun at the kickoff, December 8, and finished before the first mapping session.",
   "map_session": "In the January and February sessions",
   "lab": "March, collecting content and planning the course, and April, finalizing it.",
   "by": "By the end of April"
