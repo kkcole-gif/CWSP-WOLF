@@ -255,7 +255,7 @@ def build(u):
   <p class="brand"><a href="../index.html"><img src="img/ncstate-brick.png" alt="NC State University, Campus Writing and Speaking Program home"></a></p>
   <p class="brand-sub">CHASS Curriculum Accelerator · {e(u["unit"])}</p>
   <nav class="site-links" aria-label="Site">
-    <a href="guide.html#{e(u["slug"])}">Reader's guide</a>
+    <a href="guide.html">Reader's guide</a>
     <details class="dd"><summary>Workbooks</summary><div class="ddp"><a href="english.html">English</a><a href="psychology.html">Psychology</a><a href="sts.html">Science, Technology and Society</a></div></details>
     <a href="../ai-policy-lab.html">AI Policy Lab</a>
     <a href="../ai_literacy_unified.html">AI literacy framework</a>
@@ -324,7 +324,7 @@ def build(u):
   </div>
   <div class="files-box" id="files">
     <h2 class="files-h">Files and links for this unit</h2>
-    <p class="small">New to the folder? The <a href="guide.html#{e(u["slug"])}">reader's guide</a> names which file to open at each stage.</p>
+    <p class="small">New to the folder? The <a href="guide.html">reader's guide</a> names which file to open at each stage.</p>
     <ul class="files-list">
       <li><a href="{e(u["folder_url"])}" target="_blank" rel="noopener">Unit folder<span class="sr-only"> (opens in a new window)</span></a></li>
       <li><a href="{e(u["baseline_url"])}" target="_blank" rel="noopener">CWSP Unit Baseline (sheet)<span class="sr-only"> (opens in a new window)</span></a></li>

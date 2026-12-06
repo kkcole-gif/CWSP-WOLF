@@ -101,11 +101,11 @@
    "unit": "Science and Technology Studies Program",
    "doc": "No unit-level AI policy found",
    "date": "searched November 19 to 23, 2026",
-   "url": "https://iet.ucdavis.edu/node/9021",
+   "url": "https://iet.ucdavis.edu/aggie-ai/student-guide-gen-ai",
    "peer": "NC State peer, land-grant",
    "governs": "",
-   "says": "Silent at the unit level. The campus Code of Academic Conduct treats AI use without instructor permission as misconduct, and the campus does not require syllabus AI statements.",
-   "glitch": "Misconduct turns on instructor permission, and no document is required to state it, so a student's standing depends on a statement the course is not obliged to write."
+   "says": "Silent at the unit level. The campus student guide directs students to the Code of Academic Conduct for AI use and tells them to ask each instructor about class policy.",
+   "glitch": "Because the campus sends students to each instructor for the rule, a student in the program meets as many AI rules as courses on the schedule."
   },
   {
    "inst": "University of Cambridge",
