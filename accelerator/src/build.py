@@ -302,7 +302,7 @@ def build(u):
     {nav_d}
     <a href="#products">Products</a>
     <p class="sidebar-part">Finish</p>
-    <a href="#rows">Your worksheet rows</a>
+    <a href="#rows">Your group's rows</a>
     <a href="#submit">Submit to CWSP</a>
     <p class="sidebar-part">Your unit's files</p>
     <a href="#files">Files and links for this unit</a>
@@ -483,7 +483,7 @@ def build(u):
   <p>The table gathers the group's map and decisions, one row per outcome, as the recorder enters them. Nothing needs copying anywhere, since the rows go to CWSP with the workbook when the recorder submits, and the recorder receives a copy by email.</p>
   <button type="button" class="btn-small" onclick="renderRows()">Refresh the table</button>
   <button type="button" class="btn-small" onclick="downloadRows()">Download as a spreadsheet</button>
-  <div id="rows-table" class="table-wrap" tabindex="0" role="region" aria-label="Your worksheet rows"></div>
+  <div id="rows-table" class="table-wrap" tabindex="0" role="region" aria-label="Your group's rows"></div>
 
   <h2 id="submit">Submit to CWSP</h2>
   <p>Once the recorder submits, CWSP files the workbook in the record of the AI Writing and Speaking Studio, where it supports the unit's later work with CWSP. The department keeps the copy emailed to the recorder. With the permission below, CWSP also draws on the workbook, without names, in its reports to CHASS and as an example for other units.</p>
@@ -515,7 +515,7 @@ const OUTCOME_META = {meta_js};
 const EXAMPLE = {example_js};
 const DEFAULT_PROGRAM = {json.dumps(u.get('default_program', ''))};
 </script>
-<script src="js/workbook.js?v=10"></script>
+<script src="js/workbook.js?v=11"></script>
 </body>
 </html>
 '''

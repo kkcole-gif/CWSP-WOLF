@@ -102,7 +102,7 @@ function downloadRows() {
   const q = c => '"' + String(c).replace(/"/g, '""') + '"';
   const csv = [HEADERS].concat(rows()).map(r => r.map(q).join(',')).join('\r\n');
   const blob = new Blob(['﻿' + csv], { type: 'text/csv' });
-  dl(blob, 'Accelerator worksheet rows - ' + UNIT + '.csv');
+  dl(blob, 'Accelerator group rows - ' + UNIT + '.csv');
 }
 function downloadInventory() {
   const q = c => '"' + String(c).replace(/"/g, '""') + '"';
