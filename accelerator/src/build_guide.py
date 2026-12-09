@@ -12,6 +12,14 @@ units={
   'programs':'English BA, English MA, Creative Writing MFA, and Technical Communication MS, with the CRDM PhD and the Digital Humanities certificate, and the AI Learning Pathway as a planned certificate','lead':'Huiling Ding and Jason Swarts (AI Learning Pathway), Christin Phelps and Elizabeth Wagner (Professional Writing)',
   'stats':[['72','outcome statements on file across six programs'],['30 of 46','learning outcomes counted as communication'],['17 of 31','universities with unit-level AI documents in English'],['10','menu items, including writing support outside class']],
   'record':"Most English units leave the rule to each instructor, and first-year writing programs, writing centers, and graduate handbooks hold the rules there are. NC State English has no published policy, but the faculty has decided against AI in grading or responding to student work and against detectors."},
+ 'communication':{'name':'Communication','short':'Communication','wb':'https://cwspwolf.com/accelerator/communication.html','wbl':'communication.html','folder':F+'1m6re9J9HET0if5f2P1rB6WoltOgr4FdI',
+  'doc':D+'199J_eHy0OLlkcsy2VLoYxNLx4t-5z--JnBqBBqb9yQQ/edit','sheet':S+'1XFDxL1QG5s65l_WnTngKSCePkFtr3PohJ1smltAvOCo/edit','ws':'','corpus':'https://docs.google.com/spreadsheets/d/1Rf3TxL69lKtPRSxQZUX_egaa7y8ZIZ0tKPrSwH_ztow/edit',
+  'programs':'Communication BA, MS, and Professional Communication certificate, the CRDM PhD, and the COM 110 and COM 112 course rows','lead':'AI + Communication instructors',
+  'stats':[],'record':''},
+ 'world-languages':{'name':'World Languages and Cultures','short':'World Languages and Cultures','wb':'https://cwspwolf.com/accelerator/world-languages.html','wbl':'world-languages.html','folder':F+'1nQY8QADCSJfoja6wSyPlaYCzsbxUY7Mp',
+  'doc':D+'1has3q8lpxrc0h9tEMo6mESTO6TPKXDIdNiZF8IEyS4I/edit','sheet':S+'1FMsfUDQvp9o0cFbXcEyVda14beE8AvPXZVbbXlGXzYE/edit','ws':'','corpus':'https://docs.google.com/spreadsheets/d/1Rf3TxL69lKtPRSxQZUX_egaa7y8ZIZ0tKPrSwH_ztow/edit',
+  'programs':'World Languages and Cultures BA and MA, three certificates, and the WLEN 101 and WLEN 201 course rows','lead':'AI + Communication instructors',
+  'stats':[],'record':''},
  'psychology':{'name':'Psychology','short':'Psychology','wb':'https://cwspwolf.com/accelerator/psychology.html','wbl':'psychology.html','folder':F+'1lxLjr037CkyfsTRjVLGYeAziwgP-335N',
   'doc':D+'13QWrz_gzjI4PsUus-K3WxP75K-E1N2hOaXRNMAr-XIE/edit','sheet':S+'1soOTYe-L4vtKV3_DM4XithCTh3n4WsBC-JAB8Pabo5c/edit','ws':S+'1Pg-LFe7_ydfoRrQjJ8NpR-7y2BIrcjXGHLkOMIY5Om8/edit','corpus':'https://docs.google.com/spreadsheets/d/1Rf3TxL69lKtPRSxQZUX_egaa7y8ZIZ0tKPrSwH_ztow/edit?gid=831558593&fvid=7002#gid=831558593',
   'programs':'Psychology BA, MS, and PhD, where the MS and PhD file the same six outcomes','lead':'Daniel Gruehn, with the undergraduate committee',
@@ -89,7 +97,7 @@ dt{font-weight:700}dd{margin:0}
 .foot{background:var(--redbg);color:#fff;border-top:0!important}.foot a{color:#fff}.foot a:focus-visible{outline-color:#fff}.foot p{max-width:none}
 </style></head><body>
 <header class="strip"><img alt="NC State University" src="data:image/png;base64,__NC__"><a href="https://cwspwolf.com/index.html">Campus Writing and Speaking Program</a></header>
-<nav class="site" aria-label="Site"><span class="lbl">On this site:</span><a href="https://cwspwolf.com/index.html">CWSP home</a><details class="dd"><summary>Workbooks</summary><div class="ddp"><a href="https://cwspwolf.com/accelerator/english.html">English</a><a href="https://cwspwolf.com/accelerator/psychology.html">Psychology</a><a href="https://cwspwolf.com/accelerator/sts.html">Science, Technology and Society</a></div></details><a href="https://cwspwolf.com/ai-policy-lab.html">AI Policy Lab</a><a href="https://cwspwolf.com/ai_literacy_unified.html">AI Literacy Is Not One Thing</a></nav>
+<nav class="site" aria-label="Site"><span class="lbl">On this site:</span><a href="https://cwspwolf.com/index.html">CWSP home</a><details class="dd"><summary>Workbooks</summary><div class="ddp"><a href="https://cwspwolf.com/accelerator/english.html">English</a><a href="https://cwspwolf.com/accelerator/psychology.html">Psychology</a><a href="https://cwspwolf.com/accelerator/sts.html">Science, Technology and Society</a><a href="https://cwspwolf.com/accelerator/communication.html">Communication</a><a href="https://cwspwolf.com/accelerator/world-languages.html">World Languages and Cultures</a></div></details><a href="https://cwspwolf.com/ai-policy-lab.html">AI Policy Lab</a><a href="https://cwspwolf.com/ai_literacy_unified.html">AI Literacy Is Not One Thing</a></nav>
 <main id="main">
 <div class="band"><div class="wrap">
  <div class="head"><img alt="CWSP logo" src="data:image/png;base64,__CW__"><div>
@@ -98,7 +106,7 @@ dt{font-weight:700}dd{margin:0}
  </div></div>
  <p class="note" id="pickl">Choose your unit, and every link on this page opens the files for it.</p>
  <div class="picker" id="pick" role="group" aria-labelledby="pickl">
-  <button type="button" data-u="english">English</button><button type="button" data-u="psychology">Psychology</button><button type="button" data-u="sts">Science, Technology and Society</button>
+  <button type="button" data-u="english">English</button><button type="button" data-u="psychology">Psychology</button><button type="button" data-u="sts">Science, Technology and Society</button><button type="button" data-u="communication">Communication</button><button type="button" data-u="world-languages">World Languages and Cultures</button>
  </div>
  <div class="map">
   <div class="folder"><h2><span>Your unit folder</span><a data-k="folder" href="#">Open folder</a></h2>
@@ -119,7 +127,7 @@ dt{font-weight:700}dd{margin:0}
 </div></div>
 <section class="band" id="roles"><div class="wrap">
  <h2>Start with the job you hold in the group</h2>
- <p>Because the workbook saves in one browser at a time, each department head names a recorder to keep the group's draft.</p>
+ <p>Because the workbook saves in one browser at a time, each department head names a recorder to keep the group's draft. For the AI + Communication instructors, who work in the Communication and World Languages and Cultures workbooks, the course coordinator takes the department head's steps.</p>
  <div class="roles">
   <div class="role"><h3>Department head</h3><div class="t">At the kickoff, December 8</div><ol><li>Read Part 3 of the <a data-k="wb" href="#">workbook</a>, which summarizes the Peer Policy Record.</li><li>Read the Program summary tab of the <a data-k="sheet" href="#">CWSP Unit Baseline</a>.</li><li>Name a recorder for the group, and send the name to <a href="mailto:kkcole2@ncsu.edu">kkcole2@ncsu.edu</a>.</li></ol></div>
   <div class="role"><h3>Recorder</h3><div class="t">Before and after each session</div><ol><li>Open the <a data-k="wb" href="#">workbook</a> on one computer and choose Recorder under Who you are.</li><li>Save a draft and keep the emailed link to continue elsewhere.</li><li>When the group finishes, select Submit at the end of the workbook. CWSP receives the workbook, and a copy comes back to you by email.</li></ol></div>

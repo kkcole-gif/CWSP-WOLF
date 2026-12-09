@@ -1,0 +1,466 @@
+{
+ "slug": "communication",
+ "module": "accelerator-communication",
+ "unit": "Communication",
+ "short": "Communication",
+ "group": "AI + Communication instructors",
+ "programs": "The record holds the Communication BA (6 learning outcomes), the Communication MS (6), the Professional Communication and Managerial Skills certificate (9), and the Communication, Rhetoric, and Digital Media PhD (10), which Communication shares with English. COM 110 and COM 112 file no outcomes of their own, so two rows at the end of the map hold their course outcomes, entered by the instructors",
+ "lede": "This workbook is for the AI + Communication instructors who teach COM 110 and COM 112, and for the course coordinator who convenes them, including instructors who have not worked on learning outcomes or AI policy before. Working through it, the group decides what the courses and the department's programs do about AI for each learning outcome, and CWSP has already filled in the department's record and the policy research.",
+ "start_items": [
+  [
+   "Course coordinator",
+   "Read <a href=\"#policy\">Part 3</a> and the program summaries in <a href=\"#baseline\">Part 2</a>, then name a recorder for the group and send the name to <a href=\"mailto:kkcole2@ncsu.edu\">kkcole2@ncsu.edu</a>."
+  ],
+  [
+   "Recorder",
+   "Choose Recorder under <a href=\"#who\">Who you are</a>, type for the group during sessions, save a draft after each one, and select Submit when the group finishes."
+  ],
+  [
+   "Instructor",
+   "Begin <a href=\"#literacy\">Part 1</a> and <a href=\"#baseline\">Part 2</a>, try one of your own assignments as <a href=\"#tryit\">Part 4</a> describes, and bring one document of your own to the Lab sessions: the assignment sheet for a speech or interpersonal assignment you tried, the AI statement in your COM 110 or COM 112 syllabus, or the grading rubric for a major speech."
+  ]
+ ],
+ "recorder_note": "Because the workbook saves in one web browser at a time, the course coordinator names one recorder, who keeps the group's copy and types for the group during and between sessions. Everyone else reads the same pages and keeps their own notes, on paper or in a document of their own, since the workbook in the recorder's browser holds the group's one copy. The submitted workbook is the record CWSP keeps, and the recorder receives a copy by email for the department.",
+ "roles": [
+  "Recorder",
+  "Course coordinator",
+  "Course coordinator and recorder",
+  "Instructor",
+  "Facilitator",
+  "Other"
+ ],
+ "record_source": "read from department and program documents at 31 universities (December 2026)",
+ "schedule": {
+  "lit": "Before the first session.",
+  "base": "Before the first session.",
+  "policy": "Before the first session.",
+  "try": "Before the mapping session in January."
+ },
+ "default_program": "COM 110 and COM 112 (course outcomes)",
+ "planned_programs": [
+  "COM 110 and COM 112 (course outcomes)"
+ ],
+ "minimum_note": "To finish the workbook, the group completes the two course rows and the Communication BA (6 outcomes), since COM 110 and COM 112 introduce the BA's outcomes. The MS, the certificate, and the CRDM PhD are there for faculty who teach in them.",
+ "program_notes": {
+  "COM 110 and COM 112 (course outcomes)": "Enter one outcome from each common syllabus in the box under the first question, or replace the row's wording in your notes. The map then reads each course as the BA rows read the program.",
+  "Communication, Rhetoric, and Digital Media PhD": "The same ten outcomes appear in the English workbook, since CRDM is co-housed. A decision recorded here travels to both."
+ },
+ "outcomes": [
+  {
+   "program": "COM 110 and COM 112 (course outcomes)",
+   "text": "COM 110, Public Speaking: a course outcome entered from the common syllabus, since the university export holds program outcomes only.",
+   "counted": "Not filed",
+   "codes": "",
+   "site": "COM 110 Public Speaking"
+  },
+  {
+   "program": "COM 110 and COM 112 (course outcomes)",
+   "text": "COM 112, Interpersonal Communication: a course outcome entered from the common syllabus, since the university export holds program outcomes only.",
+   "counted": "Not filed",
+   "codes": "",
+   "site": "COM 112 Interpersonal Communication"
+  },
+  {
+   "program": "Communication BA",
+   "text": "1. Describe communication as a phenomenon, field of study, system of processes and practices, and profession.",
+   "counted": "Yes",
+   "codes": "Counted on SLO text and parent objective.",
+   "site": ""
+  },
+  {
+   "program": "Communication BA",
+   "text": "2. Explain a communication theory, and use it in the analysis of specific communication processes and practices.",
+   "counted": "Yes",
+   "codes": "Counted on SLO text.",
+   "site": ""
+  },
+  {
+   "program": "Communication BA",
+   "text": "3. Identify and describe appropriate research methods as they relate to and inform specific communication processes and practices.",
+   "counted": "Yes",
+   "codes": "Counted on SLO text.",
+   "site": ""
+  },
+  {
+   "program": "Communication BA",
+   "text": "4. Recognize multiple cultural contexts and global processes and their implications for communication processes and practices.",
+   "counted": "Yes",
+   "codes": "Counted on SLO text.",
+   "site": ""
+  },
+  {
+   "program": "Communication BA",
+   "text": "5. Engage in critical thinking about and analysis of ethical problems in communication.",
+   "counted": "Yes",
+   "codes": "Counted on SLO text.",
+   "site": ""
+  },
+  {
+   "program": "Communication BA",
+   "text": "6. Demonstrate targeted communication skill areas and competencies.",
+   "counted": "Yes",
+   "codes": "Counted on SLO text and parent objective.",
+   "site": ""
+  },
+  {
+   "program": "Communication MS",
+   "text": "1a. Participate in conferences, workshops, symposia, colloquia, roundtables, webcasts, and other chances to hone their professional skills.",
+   "counted": "Yes",
+   "codes": "Counted on parent objective.",
+   "site": ""
+  },
+  {
+   "program": "Communication MS",
+   "text": "1b. Participate in teaching assistantships, research assistantships, internships, service learning, pro-bono work, and other opportunities to improve professional skills.",
+   "counted": "Yes",
+   "codes": "Counted on parent objective.",
+   "site": ""
+  },
+  {
+   "program": "Communication MS",
+   "text": "1c. Take advantage of opportunities to co-author publications with faculty and to submit their own research or applied communication projects to journals, books, technical reports, digital venues, and the like.",
+   "counted": "Yes",
+   "codes": "Counted on SLO text and parent objective.",
+   "site": ""
+  },
+  {
+   "program": "Communication MS",
+   "text": "3a. Demonstrate an understanding communication theories as tools for conceptualizing and explaining communication.",
+   "counted": "Yes",
+   "codes": "Counted on SLO text and parent objective.",
+   "site": ""
+  },
+  {
+   "program": "Communication MS",
+   "text": "3b. Demonstrate an understanding of communication applications and competency areas as tools for solving communication problems.",
+   "counted": "Yes",
+   "codes": "Counted on SLO text and parent objective.",
+   "site": ""
+  },
+  {
+   "program": "Communication MS",
+   "text": "3c. Demonstrate an understanding quantitative, qualitative, and critical/interpretive research methods as tools for engaging in communication inquiry.",
+   "counted": "Yes",
+   "codes": "Counted on SLO text and parent objective.",
+   "site": ""
+  },
+  {
+   "program": "Professional Communication and Managerial Skills certificate",
+   "text": "2a. Apply effective communication strategies within interpersonal interactions.",
+   "counted": "Yes",
+   "codes": "Counted on SLO text and parent objective.",
+   "site": ""
+  },
+  {
+   "program": "Professional Communication and Managerial Skills certificate",
+   "text": "2b. Define key concepts, theories, and terms, and apply them to business and other organizational contexts.",
+   "counted": "Yes",
+   "codes": "Counted on parent objective.",
+   "site": ""
+  },
+  {
+   "program": "Professional Communication and Managerial Skills certificate",
+   "text": "2c. Demonstrate increased awareness of one's own communication tendencies, and develop strategies for self-improvement.",
+   "counted": "Yes",
+   "codes": "Counted on SLO text and parent objective.",
+   "site": ""
+  },
+  {
+   "program": "Professional Communication and Managerial Skills certificate",
+   "text": "2d.  Describe the role of identity and culture in communication processes.",
+   "counted": "Yes",
+   "codes": "Counted on SLO text and parent objective.",
+   "site": ""
+  },
+  {
+   "program": "Professional Communication and Managerial Skills certificate",
+   "text": "2e. Evaluate various interpersonal communication practices, strategies, and responses to problems.",
+   "counted": "Yes",
+   "codes": "Counted on SLO text and parent objective.",
+   "site": ""
+  },
+  {
+   "program": "Professional Communication and Managerial Skills certificate",
+   "text": "2f. Explain planning processes in business, project management, and communication.",
+   "counted": "Yes",
+   "codes": "Counted on SLO text and parent objective.",
+   "site": ""
+  },
+  {
+   "program": "Professional Communication and Managerial Skills certificate",
+   "text": "2g. Identify emerging issues in global marketplace.",
+   "counted": "Yes",
+   "codes": "Counted on parent objective.",
+   "site": ""
+  },
+  {
+   "program": "Professional Communication and Managerial Skills certificate",
+   "text": "2h. Identify key business components.",
+   "counted": "Yes",
+   "codes": "Counted on parent objective.",
+   "site": ""
+  },
+  {
+   "program": "Professional Communication and Managerial Skills certificate",
+   "text": "2i. Research and write projects and plans.",
+   "counted": "Yes",
+   "codes": "Counted on SLO text and parent objective.",
+   "site": ""
+  },
+  {
+   "program": "Communication, Rhetoric, and Digital Media PhD",
+   "text": "1a. Become familiar with international, national, and regional publication and presentation venues appropriate to their areas of interest, including journals and conferences, and will have opportunities to publish and present their work.",
+   "counted": "Yes",
+   "codes": "Counted on SLO text.",
+   "site": ""
+  },
+  {
+   "program": "Communication, Rhetoric, and Digital Media PhD",
+   "text": "3a. Become independent, self-motivated researchers with the ability to formulate significant research questions in their field of expertise and produce answers with potential for making significant contributions to the research literature.",
+   "counted": "Yes",
+   "codes": "Counted on parent objective.",
+   "site": ""
+  },
+  {
+   "program": "Communication, Rhetoric, and Digital Media PhD",
+   "text": "3b. Develop a conceptual vocabulary that they can use to frame questions, interpret data, and test other vocabularies.",
+   "counted": "Yes",
+   "codes": "Counted on parent objective.",
+   "site": ""
+  },
+  {
+   "program": "Communication, Rhetoric, and Digital Media PhD",
+   "text": "3c. Develop a mastery of research and analytical methods appropriate to inquiry in one or more of the research fronts in this interdisciplinary area.",
+   "counted": "Yes",
+   "codes": "Counted on parent objective.",
+   "site": ""
+  },
+  {
+   "program": "Communication, Rhetoric, and Digital Media PhD",
+   "text": "3d. Establish a productive line of research that can extend their doctoral research beyond graduate school.",
+   "counted": "Yes",
+   "codes": "Counted on parent objective.",
+   "site": ""
+  },
+  {
+   "program": "Communication, Rhetoric, and Digital Media PhD",
+   "text": "3e. Read and review the literature in their area of study in such a way that reveals a comprehensive understanding of and a critical perspective toward current issues.",
+   "counted": "Yes",
+   "codes": "Counted on parent objective.",
+   "site": ""
+  },
+  {
+   "program": "Communication, Rhetoric, and Digital Media PhD",
+   "text": "1b. Become familiar with the primary professional societies related to their areas of interest and be encouraged to contribute appropriately to the work of those societies.",
+   "counted": "No",
+   "codes": "No communication term in the outcome or its objective.",
+   "site": ""
+  },
+  {
+   "program": "Communication, Rhetoric, and Digital Media PhD",
+   "text": "1c. Develop teaching skills through experience assisting in and instructing a variety of courses appropriate to their program focus.",
+   "counted": "No",
+   "codes": "No communication term in the outcome or its objective.",
+   "site": ""
+  },
+  {
+   "program": "Communication, Rhetoric, and Digital Media PhD",
+   "text": "1d. Understand professional expectations and ethical practices (including issues of race, gender, and labor) as they pertain to academic, disciplinary, and interdisciplinary work.",
+   "counted": "No",
+   "codes": "No communication term in the outcome or its objective.",
+   "site": ""
+  },
+  {
+   "program": "Communication, Rhetoric, and Digital Media PhD",
+   "text": "1e. Understand the academic career system including entry-level placement, promotion and tenure processes, mentoring, and the professional roles associated with various career stages.",
+   "counted": "No",
+   "codes": "No communication term in the outcome or its objective.",
+   "site": ""
+  }
+ ],
+ "program_rows": [
+  {
+   "program": "Communication BA",
+   "on_file": 6,
+   "learning": 6,
+   "counted": 6,
+   "reading": "Documented on all six outcomes, each through the word communication, since the discipline names its object in every statement. Outcomes 1 through 5 name communication as a subject the student describes, explains, analyzes, and recognizes in cultural and ethical contexts. Only outcome 6, targeted communication skill areas and competencies, names a student's own performance, and it does not say which skills or where a student shows them. The count runs high because the field's name sits in each statement, so the question for mapping is which outcomes name something a student produces, and in which course (COM 110 and COM 112 among them) the student produces it."
+  },
+  {
+   "program": "Communication MS",
+   "on_file": 12,
+   "learning": 6,
+   "counted": 6,
+   "reading": "Documented on all six learning outcomes, two of them through the parent objective alone. Outcomes 1a and 1b name participation in conferences, assistantships, and internships, outcome 1c names publication in journals, reports, and digital venues, and outcomes 3a through 3c name understanding of theory, applications, and research methods. No outcome names a paper, thesis, or presentation a student completes for the degree, so the work in which an AI tool enters goes unnamed in the record. Six statements are faculty expectations (placement, time to degree, recruitment, faculty development) and sit outside the denominator."
+  },
+  {
+   "program": "Professional Communication and Managerial Skills certificate",
+   "on_file": 15,
+   "learning": 9,
+   "counted": 9,
+   "reading": "Documented on all nine learning outcomes, because the parent objective names business and communication concepts. Six outcomes name communication in the statement itself: interpersonal strategies, awareness of one's own tendencies, identity and culture, evaluation of practices, planning processes, and outcome 2i, research and write projects and plans, the one outcome naming a written product. Outcomes 2b, 2g, and 2h name business knowledge and count through the objective alone. The certificate runs online, which places the AI decision for its written projects with each course. Six statements are graduate satisfaction items."
+  },
+  {
+   "program": "Communication, Rhetoric, and Digital Media PhD",
+   "on_file": 15,
+   "learning": 10,
+   "counted": 6,
+   "reading": "Documented on six of ten learning outcomes, carried by the parent objective on professional success and by publication and presentation venues. Outcome 1d names ethical practices, including labor, as part of professional expectations. Five statements are program commitments (recruiting, placement, mentoring, progress to degree) and are not learning outcomes. CRDM is co-housed by Communication and English, and the same reading appears in the English baseline."
+  },
+  {
+   "program": "COM 110 and COM 112 (course outcomes)",
+   "on_file": 0,
+   "learning": 0,
+   "counted": 0,
+   "reading": "No outcomes in the export, since the university records program outcomes. The common syllabi state what students do in the two courses every NC State student meets, and the instructors enter those outcomes in the map."
+  }
+ ],
+ "example": {
+  "outcome": "6. Demonstrate targeted communication skill areas and competencies.",
+  "counted": "Yes",
+  "site": "COM 110 Public Speaking: the informative and persuasive speeches",
+  "who": "The COM 110 instructor",
+  "act": "Research, outline, and deliver a persuasive speech to the class, adapted to the class as audience, with a speaking outline and a list of sources",
+  "model": "Asked to, an AI tool writes a full persuasive speech, a speaking outline, and a source list within seconds, and it coaches delivery from a recorded rehearsal. It cannot deliver the speech, read the room, or answer a classmate's question, and it invents sources when asked for them, so the outline and the source list are where a generated draft enters the graded work.",
+  "decision": "Limit",
+  "reason": "Because the outcome certifies a student's own performance before an audience, the course permits AI for topic exploration and rehearsal feedback and keeps the speaking outline, the choice of sources, and the delivery with the student, who states what the tool supplied.",
+  "revised": "Students will research, outline, and deliver speeches adapted to a live audience, citing sources they have verified, and will state what any AI tool contributed to their preparation."
+ },
+ "literacy": {
+  "describe": "A large language model predicts likely text, and a speech generator, a slide generator, and a voice tool predict likely speech, slides, and sound from what they were trained on. Describing one in the department's terms means naming the acts the courses ask of students (choosing a topic for a particular audience, outlining an argument, delivering it, listening and responding to another person) and saying which of those acts a tool performs on the page or the screen and which it leaves to a speaker in the room.",
+  "analyze": "The structural question in Communication concerns audience and voice. A generated speech addresses an average audience assembled from its training data, carries the persuasive habits of its sources, and speaks in no one's voice, while a generated voice or likeness speaks in someone else's. Interpersonal work raises the same question about the other person, whose words a student pastes into a tool to ask how to respond. The analysis also covers who gains when practice and feedback move to a platform.",
+  "decide": "Since COM 110 and COM 112 reach students from every college, a decision here sets what most NC State students learn about AI and speaking. The group decides, outcome by outcome, which parts of preparing, delivering, and responding students do with a tool and which they do themselves, and writes the reason in the department's terms (audience, ethics of persuasion, voice, the relationship between speakers)."
+ },
+ "policy_intro": "CWSP read the department-level record for Communication at 31 universities (land-grant institutions first, then NC State's official peers) on December 9, 2026, reading the communication department or school and any doctoral program comparable to CRDM, with every posted handbook, then the field's societies and the nearest departments outside the 31. For each document, the entry gives its scope and CWSP's reading of where its language breaks down, offered for the group to correct.",
+ "policy_finding": "Three communication departments of 31 have a written AI rule, and each sits in a graduate handbook or manual: Arizona prohibits generative AI for writing comprehensive exams, theses, and dissertations, Clemson permits it under conditions with the grading instructor's permission, and Cornell bars generative drafting of doctoral exams and the dissertation while requiring disclosure and a reflexive appendix. At the undergraduate level the only rules located belong to single courses, Ohio State's public speaking course, which names the purposes for which students use AI, and Purdue's interviewing course, which allows none. Clemson's doctoral program in Rhetorics, Communication, and Information Design, the closest peer to CRDM, defers to instructors in one line. NCA has no association-wide policy, and its task force, formed in 2026, addresses conventions, journals, and grants. Outside the 31, Maine's Department of Communication and Journalism prohibits generative AI by default in every class.",
+ "plain_finding": "Across 31 universities, three communication departments have written about AI, all for graduate students, and the only undergraduate rules belong to single courses (public speaking at Ohio State, interviewing at Purdue). No basic course program has published a common statement, and NCA has not issued one, so the COM 110 and COM 112 instructors write on open ground.",
+ "policy_note": "Because no peer department has a basic course statement, the course rows in Part 4 and the common course statement in Part 5 carry the group's most visible decisions.",
+ "policy_minutes": 30,
+ "policies": [
+  {
+   "inst": "University of Arizona",
+   "unit": "Department of Communication",
+   "doc": "Graduate Handbook 2026-2027",
+   "date": "August 2026",
+   "url": "https://comm.arizona.edu/sites/default/files/2026-08/2026-2027-Graduate-Handbook.pdf",
+   "peer": "Land-grant, NC State peer",
+   "governs": "Coursework, comprehensive exams, theses and dissertations",
+   "says": "Coursework follows each syllabus. Generative AI for writing comprehensive exams, theses, dissertations, or proposals is prohibited, while research uses (generating materials, sampling, coding, data analysis) are permitted after consultation with the committee and with citation, and AI-assisted editing is allowed with caution.",
+   "glitch": "The handbook permits AI to generate research materials and to edit prose while prohibiting it from writing, without saying where editing ends and writing begins. It also warns of journal detectors unable to tell edited text from generated text, which names the problem the handbook's own line leaves open."
+  },
+  {
+   "inst": "Clemson University",
+   "unit": "Department of Communication",
+   "doc": "Graduate Student Handbook 2026-2027",
+   "date": "Approved August 17, 2026",
+   "url": "https://www.clemson.edu/cbshs/departments/communication/_documents/communication-26-27-grad-program-handbook-8_17-approved.pdf",
+   "peer": "Land-grant",
+   "governs": "Graduate coursework and research writing",
+   "says": "Writing assistants are permitted. Generative AI is permitted under conditions: the student asks the grading instructor first, reviews the university guidelines, states how the tool was used, attributes it in APA style, and is ready to explain the work aloud. No student completes an entire paper with it.",
+   "glitch": "The statement asks students to keep records of their own work as proof should a detector flag it, while the university contracts the detection service, so a student bears the burden of disproving a score the institution chose to generate. \"An entire paper\" leaves every partial use to the permission step."
+  },
+  {
+   "inst": "Cornell University",
+   "unit": "Department of Communication, PhD program manual",
+   "doc": "GenAI Policy",
+   "date": "Undated",
+   "url": "https://cals.cornell.edu/communication/graduate/phd-program-manual/genai-policy",
+   "peer": "Land-grant",
+   "governs": "A and B exams and the dissertation",
+   "says": "All work for the A and B exams is the student's own, and no generative tool drafts exam papers or the dissertation. Language and grammar suggestions are disclosed with the prompts and the revisions made, and each student appends a reflexive commentary on their use.",
+   "glitch": "Because the policy treats grammar suggestions as disclosable while it bars drafting, every writer using a grammar checker owes a record of prompts and revisions, a burden the policy names without saying how a committee reads it. The page carries no date."
+  },
+  {
+   "inst": "Clemson University",
+   "unit": "Rhetorics, Communication, and Information Design PhD",
+   "doc": "RCID Handbook 2026-2027",
+   "date": "Version 08.15.2026",
+   "url": "https://www.clemson.edu/cah/academics/interdisciplinary-studies/programs/rcid/students/rcid-handbook.pdf",
+   "peer": "Land-grant, closest peer to CRDM",
+   "governs": "Courses",
+   "says": "The handbook lists generative AI among its course guidelines and refers students to individual instructor policies.",
+   "glitch": "A doctoral program in rhetoric and information design, whose faculty study how such tools shape communication, gives the matter one line and no position of its own, so a student meets as many rules as instructors."
+  },
+  {
+   "inst": "The Ohio State University",
+   "unit": "School of Communication, COMM 2110 Public Speaking",
+   "doc": "Syllabus, Autumn 2025",
+   "date": "September 2025",
+   "url": "https://comm.osu.edu/sites/default/files/2025-09/AU25%20Comm%202110%20Syllabus%20Sigler%2016308.pdf",
+   "peer": "Land-grant",
+   "governs": "One section of the public speaking course",
+   "says": "The course presents AI as a tool for speech practice, permits it for named assignments and purposes, requires transparency, and treats any other use as academic misconduct.",
+   "glitch": "The posted syllabus is one instructor's, so a reader cannot tell whether every section shares the rule, and a student moving between sections of the same course meets whatever each instructor wrote."
+  },
+  {
+   "inst": "Purdue University",
+   "unit": "Brian Lamb School of Communication, COM 325 Interviewing",
+   "doc": "AI Policy Examples (Innovative Learning)",
+   "date": "Undated",
+   "url": "https://www.purdue.edu/innovativelearning/ai-policy-examples/",
+   "peer": "Land-grant",
+   "governs": "One course",
+   "says": "The interviewing course allows no AI use, the most restrictive position on the university's list of examples.",
+   "glitch": "\"Any use of AI, in any form\" covers transcription and captioning, the tools interviewers use to record and review an interview, and the row says nothing about accommodations."
+  },
+  {
+   "inst": "University of Maine",
+   "unit": "Department of Communication and Journalism",
+   "doc": "Departmental AI Policy",
+   "date": "Undated",
+   "url": "https://umaine.edu/las/?p=9006",
+   "peer": "Outside the 31",
+   "governs": "Every department class",
+   "says": "Generative AI is prohibited in department classes unless an instructor names instances or guidelines, students with an accommodation document it at the start of term, and unpermitted use is academic dishonesty.",
+   "glitch": "A default prohibition with an accommodation route sends a disabled student through paperwork for a use others gain when an instructor opens it, and \"assistance with course assignments\" reaches tools built into ordinary software."
+  },
+  {
+   "inst": "National Communication Association",
+   "unit": "Disciplinary society",
+   "doc": "Call for members, Generative AI Policy Task Force",
+   "date": "July 2026",
+   "url": "https://www.natcom.org/call-for-members-nca-generative-ai-policy-task-force/",
+   "peer": "Disciplinary society",
+   "governs": "Conventions, journals, peer review, grants, and awards",
+   "says": "NCA has no association-wide AI policy. Its task force, formed in 2026, is charged with one for the association's own activities, and its NCAi Collaboratory gathers teaching resources without setting a rule.",
+   "glitch": "The task force charge covers what members submit to NCA and leaves teaching, where most members meet the question, to departments, which is where this workbook places it."
+  },
+  {
+   "inst": "IEEE Professional Communication Society",
+   "unit": "Disciplinary society",
+   "doc": "Professional Guidance on AI in Professional Communication",
+   "date": "December 2025",
+   "url": "https://procomm.ieee.org/ieee-procomm-professional-guidance-on-artificial-intelligence-in-professional-communication/",
+   "peer": "Disciplinary society",
+   "governs": "Teaching and practice of professional communication",
+   "says": "Educators teach critical AI literacy and model responsible use while affirming human authorship.",
+   "glitch": "The guidance affirms the primacy of human authorship without saying where authorship begins, and its authors note they drafted it with ChatGPT, which places the line it leaves open in its own making."
+  },
+  {
+   "inst": "College Composition and Communication",
+   "unit": "Journal of CCCC, a CRDM venue",
+   "doc": "CCC Generative AI Policy",
+   "date": "October 2025",
+   "url": "https://cccc.ncte.org/cccc/ccc-generative-ai-policy/",
+   "peer": "Disciplinary journal",
+   "governs": "Submissions",
+   "says": "Authors disclose generative AI use in up to 200 words, naming tools and tasks.",
+   "glitch": "The statement asks authors to give the percentage of a submission a tool shaped, a figure no author measures, so the disclosure rests on an estimate the policy treats as a fact."
+  }
+ ],
+ "extra_products": [
+  [
+   "prod-course-com",
+   "Common course statement for COM 110 and COM 112",
+   "In [COM 110, COM 112], students [prepare, deliver, respond] [acts]. AI tools are [permitted, limited, refused] for [functions], because [reasons in the department's terms: audience, voice, ethics of persuasion].\nDisclosure: [what students state, and where].\nRecordings: [which recordings stay out of public tools].\nAccommodation: [path, from the start].\nIn effect for [term]. Reviewed [date].",
+   "One statement every section shares, which each instructor then applies assignment by assignment."
+  ]
+ ],
+ "unit_baseline_doc_url": "https://docs.google.com/document/d/199J_eHy0OLlkcsy2VLoYxNLx4t-5z--JnBqBBqb9yQQ/edit",
+ "doc_url": "https://docs.google.com/document/d/199J_eHy0OLlkcsy2VLoYxNLx4t-5z--JnBqBBqb9yQQ/edit",
+ "unit_folder_url": "https://drive.google.com/drive/folders/1m6re9J9HET0if5f2P1rB6WoltOgr4FdI",
+ "folder_url": "https://drive.google.com/drive/folders/1m6re9J9HET0if5f2P1rB6WoltOgr4FdI",
+ "baseline_url": "https://docs.google.com/spreadsheets/d/1XFDxL1QG5s65l_WnTngKSCePkFtr3PohJ1smltAvOCo/edit",
+ "worksheet_url": "",
+ "corpus_url": "https://docs.google.com/spreadsheets/d/1Rf3TxL69lKtPRSxQZUX_egaa7y8ZIZ0tKPrSwH_ztow/edit"
+}

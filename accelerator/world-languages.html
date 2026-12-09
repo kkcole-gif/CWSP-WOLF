@@ -1,0 +1,652 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="robots" content="noindex, nofollow">
+<title>World Languages and Cultures Accelerator Workbook | CHASS Curriculum Accelerator · NC State CWSP</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Roboto:ital,wght@0,400;0,500;0,700;1,400&display=swap">
+<link rel="stylesheet" href="css/workbook.css?v=10">
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="site-header">
+  <p class="brand"><a href="../index.html"><img src="img/ncstate-brick.png" alt="NC State University, Campus Writing and Speaking Program home"></a></p>
+  <p class="brand-sub">CHASS Curriculum Accelerator · World Languages and Cultures</p>
+  <nav class="site-links" aria-label="Site">
+    <a href="guide.html">Reader's guide</a>
+    <details class="dd"><summary>Workbooks</summary><div class="ddp"><a href="english.html">English</a><a href="psychology.html">Psychology</a><a href="sts.html">Science, Technology and Society</a><a href="communication.html">Communication</a><a href="world-languages.html">World Languages and Cultures</a></div></details>
+    <a href="../ai-policy-lab.html">AI Policy Lab</a>
+    <a href="../ai_literacy_unified.html">AI literacy framework</a>
+  </nav>
+</header>
+
+<div class="wb-layout">
+<aside class="wb-sidebar" aria-label="Progress and sections">
+  <div class="sidebar-save">
+    <p class="sidebar-part">Your progress</p>
+    <div class="progress-bar"><span id="progress-label">0%</span><span class="progress-track"><span class="progress-fill" id="progress-fill"></span></span></div>
+    <p class="sidebar-lead">Progress counts the map and the decisions. This browser saves your work as you type.</p>
+    <button type="button" class="btn-sidebar btn-primary-side" id="save-btn" onclick="saveDraft()">Save and email me a link</button>
+    <button type="button" class="btn-sidebar" onclick="copyToGoogleDoc()">Copy my work to a Google Doc</button>
+    <p class="sidebar-help">Opens a new Google Doc with your work ready to paste, so you can edit it and share it with your group.</p>
+    <p class="sidebar-status" id="save-status" role="status"></p>
+    <details class="save-more">
+      <summary>Other ways to keep a copy</summary>
+      <button type="button" class="btn-sidebar" onclick="window.print()">Download as PDF, or print</button>
+      <button type="button" class="btn-sidebar" onclick="downloadAnswers()">Download my answers (Word)</button>
+      <button type="button" class="btn-sidebar" onclick="downloadRows()">Download the group's rows (spreadsheet)</button>
+      <p class="sidebar-help">The emailed link opens your work on any computer. The spreadsheet file holds one row per outcome.</p>
+      <button type="button" class="btn-clear" onclick="clearWork()">Clear my work from this browser</button>
+    </details>
+  </div>
+  <nav aria-label="Workbook sections">
+    <p class="sidebar-part">Start here</p>
+    
+    <a href="#produces">What your unit produces</a>
+    <a href="#about">How this works</a>
+    <a href="#terms">Terms used here</a>
+    <a href="#who">Who you are</a>
+    <p class="sidebar-part">1 · Literacy</p>
+    <a href="#literacy">Three levels, in World Languages and Cultures</a>
+    <p class="sidebar-part">2 · Baseline</p>
+    <a href="#baseline">Your record</a>
+    <p class="sidebar-part">3 · Policy</p>
+    <a href="#policy">What peers and the field say</a>
+    <a href="#policy-read">Your reading</a>
+    <p class="sidebar-part">4 · Map</p>
+    <a href="#tryit">Try one assignment</a>
+    <a href="#inventory">Course inventory</a>
+    <a href="#example">Worked example</a>
+    <a href="#map-wlen-101-and-wlen-201-course-outcomes" class="sub">WLEN 101 and WLEN 201 (course outcomes)</a><a href="#map-world-languages-and-cultures-ba" class="sub">World Languages and Cultures BA</a><a href="#map-world-languages-and-cultures-ma" class="sub">World Languages and Cultures MA</a>
+    <p class="sidebar-part">5 · Lab</p>
+    <a href="#lab-wlen-101-and-wlen-201-course-outcomes" class="sub">WLEN 101 and WLEN 201 (course outcomes)</a><a href="#lab-world-languages-and-cultures-ba" class="sub">World Languages and Cultures BA</a><a href="#lab-world-languages-and-cultures-ma" class="sub">World Languages and Cultures MA</a>
+    <a href="#products">Products</a>
+    <p class="sidebar-part">Finish</p>
+    <a href="#rows">Your group's rows</a>
+    <a href="#submit">Submit to CWSP</a>
+    <p class="sidebar-part">Your unit's files</p>
+    <a href="#files">Files and links for this unit</a>
+  </nav>
+</aside>
+
+<main class="wb-main" id="main">
+  <p class="eyebrow">Campus Writing and Speaking Program · CHASS Curriculum Accelerator</p>
+  <h1>World Languages and Cultures: AI Literacy and Policy Workbook</h1>
+  <p class="lede">This workbook is for the AI + Communication instructors who teach WLEN 101, WLEN 201, and the department's language courses, and for the course coordinator who convenes them, including instructors who have not worked on learning outcomes or AI policy before. Working through it, the group decides what the courses and the department's programs do about AI and translation tools for each learning outcome, and CWSP has already filled in the department's record and the policy research.</p>
+  <div id="banner-slot"></div>
+  <div class="start-here" id="start">
+    <h2 class="files-h">Start here</h2>
+    <ul class="start-list">
+      <li><strong>Course coordinator.</strong> Read <a href="#policy">Part 3</a> and the program summaries in <a href="#baseline">Part 2</a>, then name a recorder for the group and send the name to <a href="mailto:kkcole2@ncsu.edu">kkcole2@ncsu.edu</a>.</li><li><strong>Recorder.</strong> Choose Recorder under <a href="#who">Who you are</a>, type for the group during sessions, save a draft after each one, and select Submit when the group finishes.</li><li><strong>Instructor.</strong> Begin <a href="#literacy">Part 1</a> and <a href="#baseline">Part 2</a>, try one of your own assignments as <a href="#tryit">Part 4</a> describes, and bring one document of your own to the Lab sessions: the assignment sheet for a writing or speaking assignment you tried, the statement on translators and AI in a syllabus you teach, or the rubric for a major assignment.</li>
+    </ul>
+    <p class="start-note">Each person who opens this page keeps a copy of their own, saved in their own browser. When you want to edit with others, select Copy my work to a Google Doc under Your progress, paste into the new document, and share it with your group. The recorder's copy is the one sent to CWSP.</p>
+  </div>
+  <div class="files-box" id="files">
+    <h2 class="files-h">Files and links for this unit</h2>
+    <p class="small">New to the folder? The <a href="guide.html">reader's guide</a> names which file to open at each stage.</p>
+    <ul class="files-list">
+      <li><a href="https://drive.google.com/drive/folders/1nQY8QADCSJfoja6wSyPlaYCzsbxUY7Mp" target="_blank" rel="noopener">Unit folder<span class="sr-only"> (opens in a new window)</span></a></li>
+      <li><a href="https://docs.google.com/spreadsheets/d/1FMsfUDQvp9o0cFbXcEyVda14beE8AvPXZVbbXlGXzYE/edit" target="_blank" rel="noopener">CWSP Unit Baseline (sheet)<span class="sr-only"> (opens in a new window)</span></a></li>
+      <li><a href="https://docs.google.com/document/d/1has3q8lpxrc0h9tEMo6mESTO6TPKXDIdNiZF8IEyS4I/edit" target="_blank" rel="noopener">Peer Policy Record (document)<span class="sr-only"> (opens in a new window)</span></a></li>
+      <li><a href="https://docs.google.com/spreadsheets/d/1Rf3TxL69lKtPRSxQZUX_egaa7y8ZIZ0tKPrSwH_ztow/edit" target="_blank" rel="noopener">CWSP AI Policy Corpus index, filtered to World Languages and Cultures<span class="sr-only"> (opens in a new window)</span></a></li>
+    </ul>
+  </div>
+
+
+  <h2 id="produces">What your unit produces</h2>
+  <p>By the end of March, the AI + Communication instructors will have decided, for each of the unit's learning outcomes, whether students use AI in the work showing the outcome and why, and each decision becomes a short written product. CWSP prepared the finished example below from World Languages and Cultures as an illustration, which the group's own decisions replace:</p>
+  <table class="example"><caption>One finished outcome, as an illustration</caption><tbody>
+    <tr><th scope="row">The outcome as the program wrote it</th><td>2a. Deliver written messages that reflect the content, context, accuracy, and discourse types expected at the Intermediate High ACTFL Proficiency Level of written communication in the target language.</td></tr>
+    <tr><th scope="row">What the group decided</th><td>Refuse (students do the work without AI)</td></tr>
+    <tr><th scope="row">Why</th><td>Because outcome 2a certifies what a student produces in the language, graded writing for the outcome is done without translation or generation tools, and the course teaches students to use those tools critically in ungraded practice, where comparing their own sentence with a machine&#x27;s is part of learning.</td></tr>
+    <tr><th scope="row">How the outcome reads now</th><td>Students will deliver written messages at the Intermediate High ACTFL level without translation or generation tools, and will explain how such tools differ from their own choices in the language.</td></tr>
+  </tbody></table>
+  <p>Besides revised outcomes, the group writes AI policies for single assignments, rubric criteria for grading how students reason about AI, and a one-page statement of the program's position. Part 5 gives a fill-in frame for each.</p>
+
+  <h2 id="about">How this works</h2>
+  <p>Every program files learning outcomes with the university, short statements of what its students learn. In this workbook the AI + Communication instructors takes those outcomes one at a time and answers four questions about each:</p>
+  <ol class="questions">
+    <li>Where do students show this outcome? (the course and the assignment)</li>
+    <li>What do students produce or perform there? (a paper, a talk, a lab report, a poster)</li>
+    <li>What does an AI tool do with this kind of work?</li>
+    <li>What should the program decide about AI for it, and why?</li>
+  </ol>
+  <p>Many outcomes name a kind of thinking, such as "analyze" or "explain," without saying what students write or present to show it. When an outcome says only "analyze," a grader has nothing specific to check, so a student's analysis and one an AI tool generated look much the same against the outcome. The second question supplies what such an outcome leaves out, which is why the questions come in this order.</p>
+  <h3>The five parts, and when to do them</h3>
+  <ol class="steps">
+    <li><strong>Part 1, Literacy.</strong> Read CWSP's short account of AI in your discipline and answer three questions. <span class="time">Before the first session.</span></li>
+    <li><strong>Part 2, Baseline.</strong> Look over the outcomes your programs filed and CWSP's notes on them. <span class="time">Before the first session.</span></li>
+    <li><strong>Part 3, Policy.</strong> Read a short summary of what other departments and the field's organizations have decided. <span class="time">Before the first session.</span></li>
+    <li><strong>Part 4, Map.</strong> Try one of your own assignments in an AI tool, then answer the first three questions for each outcome in a session. <span class="time">The mapping session in January.</span></li>
+    <li><strong>Part 5, Lab.</strong> Answer the fourth question for each outcome, give the reason, and write up the decision. <span class="time">The Lab sessions, February and March.</span></li>
+  </ol>
+  <p>CWSP and your department head set the session dates. To submit, the group needs answers for at least one outcome in Part 4.</p>
+  <h3>One recorder, one copy</h3>
+  <p>Because the workbook saves in one web browser at a time, the course coordinator names one recorder, who keeps the group's copy and types for the group during and between sessions. Everyone else reads the same pages and keeps their own notes, on paper or in a document of their own, since the workbook in the recorder's browser holds the group's one copy. The submitted workbook is the record CWSP keeps, and the recorder receives a copy by email for the department.</p>
+  <details class="panel"><summary>How saving works</summary><div class="panel-body">
+    <p>Everything typed here stays in this browser until someone clears it. To continue on another computer, or to hand the copy to a new recorder, select Save and email me a link, and whoever opens the link sees the copy as it was left. When the group finishes, Submit sends the workbook to CWSP and emails the recorder a copy.</p>
+  </div></details>
+  <p class="stuck">Stuck on this part? Email Kirsti Cole at <a href="mailto:kkcole2@ncsu.edu">kkcole2@ncsu.edu</a>.</p>
+
+  <h2 id="terms">Terms used here</h2>
+  <dl class="glossary"><div><dt>Learning outcome (as filed)</dt><dd>The statement a program submitted to the university&#x27;s assessment system, quoted word for word.</dd></div><div><dt>Baseline</dt><dd>CWSP&#x27;s reading of the unit&#x27;s filed outcomes, prepared before any session.</dd></div><div><dt>Counted as communication</dt><dd>CWSP&#x27;s code for an outcome naming writing, speaking, an audience, or visual and multimodal work.</dd></div><div><dt>The act</dt><dd>What a student writes, says, builds, or presents where an outcome is assessed, such as a seminar paper, a literature review, or a capstone talk.</dd></div><div><dt>The judgment the degree certifies</dt><dd>The part of an act faculty grade as evidence a student does the discipline&#x27;s work, such as choosing which evidence matters.</dd></div><div><dt>Model</dt><dd>A generative AI system, such as Gemini, Copilot, ChatGPT, or Claude, producing text from patterns in prior writing.</dd></div><div><dt>Map</dt><dd>The record, for each outcome, of where students show it, who assesses it, what students do, and what a model does to the act.</dd></div><div><dt>Lab</dt><dd>The AI Policy Lab sessions, where the group decides.</dd></div><div><dt>Use, Limit, Refuse</dt><dd>The three decisions the Lab records for each outcome, defined in Part 5.</dd></div><div><dt>Product</dt><dd>The written result of a decision: a revised outcome, an assignment policy, a rubric criterion, or a program statement.</dd></div><div><dt>Where the language breaks</dt><dd>A place in a policy where wording hedges, contradicts itself, or falls silent, which shows what its authors left unresolved.</dd></div><div><dt>Department head</dt><dd>The head of the unit, who convenes the group and names its recorder.</dd></div><div><dt>Recorder</dt><dd>The group member who keeps the unit&#x27;s copy of this workbook and types for the group.</dd></div><div><dt>Introduced, reinforced, assessed</dt><dd>Where a course first teaches a skill, where later courses practice it, and where the program grades it as evidence of learning.</dd></div></dl>
+
+  <h2 id="who">Who you are</h2>
+  <div class="activity">
+    <div class="grid2">
+      <div class="field"><label for="p-name">Your name<span class="req" aria-hidden="true">*</span></label><input type="text" id="p-name" autocomplete="name"></div>
+      <div class="field"><label for="p-email">Your NC State email<span class="req" aria-hidden="true">*</span></label><input type="email" id="p-email" autocomplete="email" placeholder="unityid@ncsu.edu"></div>
+      <div class="field"><label for="p-unit">Unit</label><input type="text" id="p-unit" value="World Languages and Cultures" data-default="World Languages and Cultures"></div>
+      <div class="field"><label for="p-role">Your role</label>
+        <select id="p-role"><option value="">Choose one</option><option>Recorder</option><option>Course coordinator</option><option>Course coordinator and recorder</option><option>Instructor</option><option>Facilitator</option><option>Other</option></select></div>
+    </div>
+    <div class="field"><label for="p-others">The unit's recorder and others contributing to this copy</label><input type="text" id="p-others" placeholder="Names, separated by commas"></div>
+    <div class="filter"><label for="prog-filter">Your program</label><select id="prog-filter" onchange="filterPrograms()"><option value="">Every program</option><option>WLEN 101 and WLEN 201 (course outcomes)</option><option>World Languages and Cultures BA</option><option>World Languages and Cultures MA</option></select><p class="hint">Choose the program you work on, and the map and the Lab show only its outcomes. Choose Every program to see the whole department. Downloads and the submission always include every program.</p><p class="hint"><strong>Where to start.</strong> To finish the workbook, the group completes the two course rows and the BA (2 outcomes). The MA rows are there for faculty who teach in it.</p></div>
+  </div>
+
+  <h2 id="literacy"><span class="part">Part 1 · Literacy</span>Three levels, in World Languages and Cultures</h2>
+  <p class="time">Before the first session.</p>
+  <p>CWSP's framework reads AI at three levels, taken in order: describe what the system is and what it does to an act, analyze whose interests and labor it carries and what it leaves out, and decide what the program does about it. Above each prompt is CWSP's reading of the level in your discipline, which the AI + Communication instructors corrects wherever it misdescribes the field. Answers typed here stay in your own copy, and the recorder enters the group's answers in the recorder's copy.</p>
+  <div class="level"><h3>Describe</h3><p class="reading">Translation tools and large language models predict likely text in a target language from parallel and monolingual corpora, which are deepest for widely written languages and thin for others. Describing them in the department&#x27;s terms means naming the acts the courses ask of students (understanding a text, producing a message for a reader, speaking with someone, explaining a cultural difference) and saying which of those acts a tool performs on the page and which it leaves to the student.</p>
+    <div class="field"><label for="lit-acts">Name the acts your outcomes ask of students</label><p class="hint" id="lit-acts-hint">List what students write, say, build, or present in the program, such as a seminar paper, a poster, a lab report, or a capstone talk. These acts return in Part 4, one per outcome.</p><textarea id="lit-acts" rows="3" aria-describedby="lit-acts-hint" data-default=""></textarea></div></div>
+  <div class="level"><h3>Analyze</h3><p class="reading">The structural question in languages concerns whose language a tool reproduces. A model writes the standard variety its data favors, flattens regional and heritage varieties, and carries the cultural assumptions of its sources into a translation. For international students in WLEN courses, the same tools sit between a first language and English, and the analysis covers who is suspected of using them, since detectors misflag the writing of students working in an additional language.</p>
+    <div class="field"><label for="lit-analyze">What does a model carry into those acts, and what does it leave out?</label><p class="hint" id="lit-analyze-hint">A sentence or two is enough. The exercise at the start of Part 4 gives the group evidence for this answer.</p><textarea id="lit-analyze" rows="3" aria-describedby="lit-analyze-hint" data-default=""></textarea></div></div>
+  <div class="level"><h3>Decide</h3><p class="reading">Since the BA&#x27;s outcomes set proficiency targets and WLEN students write and speak in a language still being acquired, a decision here concerns what counts as a student&#x27;s own language. The group decides, outcome by outcome, where tools support practice and where graded work shows unassisted proficiency, and writes the reason in the department&#x27;s terms (acquisition, proficiency, culture, the relationship between languages).</p>
+    <div class="field"><label for="lit-certify">Which acts are the judgment the degree certifies?</label><p class="hint" id="lit-certify-hint">Name two or three, which the Lab returns to. See Terms used here for what the phrase means.</p><textarea id="lit-certify" rows="3" aria-describedby="lit-certify-hint" data-default=""></textarea></div></div>
+  <p class="stuck">Stuck on this part? Email Kirsti Cole at <a href="mailto:kkcole2@ncsu.edu">kkcole2@ncsu.edu</a>.</p>
+
+  <h2 id="baseline"><span class="part">Part 2 · Baseline</span>Your record</h2>
+  <p class="time">Before the first session.</p>
+  <p>CWSP read every learning outcome the unit's programs filed with the university (SLO_Coded_2026, the coded export of the university assessment system, read under the CWSP Codebook 2026). The record holds the World Languages and Cultures BA (2 learning outcomes) and MA (8), and three language certificates (Arabic, French, German) with no outcomes on file. WLEN 101 and WLEN 201 file no outcomes of their own, so two rows at the end of the map hold their course outcomes, entered by the instructors. Because the codebook counts what the filed outcomes document, silence in the record shows what the outcomes leave unwritten and nothing about what the courses teach.</p>
+  <details class="panel"><summary>How the codebook counts</summary><div class="panel-body">
+    <p>CWSP counts an outcome as documenting communication when the outcome, or the objective above it, names explicit communication (write, present, audience, rhetoric) or visual and multimodal work (visual, media, design). Genres (thesis, report), curricular sites (capstone, conference), and cognitive verbs (analyze, explain) are recorded and never counted, since each names a product, a place, or a kind of thinking without the act in which a student communicates it.</p>
+  </div></details>
+  <table class="counts"><caption>Counts by program</caption>
+    <thead><tr><th scope="col">Program</th><th scope="col">Statements on file</th><th scope="col">Learning outcomes</th><th scope="col">Counted as communication</th></tr></thead>
+    <tbody><tr><th scope="row">World Languages and Cultures BA</th><td>2</td><td>2</td><td>2</td></tr><tr><th scope="row">World Languages and Cultures MA</th><td>13</td><td>8</td><td>1</td></tr><tr><th scope="row">Arabic certificate</th><td>0</td><td>0</td><td>0</td></tr><tr><th scope="row">French certificate</th><td>0</td><td>0</td><td>0</td></tr><tr><th scope="row">German certificate</th><td>0</td><td>0</td><td>0</td></tr><tr><th scope="row">WLEN 101 and WLEN 201 (course outcomes)</th><td>0</td><td>0</td><td>0</td></tr></tbody></table>
+  <h3>CWSP's reading</h3>
+  <p class="reading"><strong>World Languages and Cultures BA.</strong> Documented on both outcomes, which set ACTFL proficiency targets in the target language: Intermediate High speaking (outcome 1a) and Intermediate High writing (outcome 2a). The record names proficiency levels, the field&#x27;s standard measure, and a translation or text generation tool produces on the page the written proficiency outcome 2a certifies. Where students show proficiency (an oral interview, a writing sample, a course assignment) goes unnamed, and that site is where the AI decision attaches. The BA&#x27;s language and education concentrations file no separate outcomes.</p><p class="reading"><strong>World Languages and Cultures MA.</strong> Documented on one of eight learning outcomes. Outcome 1a, critically analyze texts and other media, counts through the word media. Outcome 1c, using the target language effectively and accurately in theoretical and analytical discourse, is the outcome a translation or generation tool most affects, and the codebook does not count it because it names language use without a communication term. Outcome 1d names publication without the act, and outcome 3b names technology pertinent to the field without saying what students do with it. Five statements are program measures (satisfaction, grade average, time to degree, licensure, placement).</p><p class="reading"><strong>Arabic certificate.</strong> No outcomes on file. The certificate appears in the export with a program name and no statements, so the record is silent, and the BA&#x27;s proficiency outcomes are the nearest statement of what a certificate student shows.</p><p class="reading"><strong>French certificate.</strong> No outcomes on file. The certificate appears in the export with a program name and no statements, so the record is silent, and the BA&#x27;s proficiency outcomes are the nearest statement of what a certificate student shows.</p><p class="reading"><strong>German certificate.</strong> No outcomes on file. The certificate appears in the export with a program name and no statements, so the record is silent, and the BA&#x27;s proficiency outcomes are the nearest statement of what a certificate student shows.</p><p class="reading"><strong>WLEN 101 and WLEN 201 (course outcomes).</strong> No outcomes in the export, since the university records program outcomes. The common syllabi state what international students do in academic writing and oral communication, and the instructors enter those outcomes in the map.</p>
+  <details class="panel"><summary>Every outcome as filed (12)</summary><div class="panel-body table-wrap" tabindex="0" role="region" aria-label="Every outcome as filed">
+  <table class="baseline"><caption>Outcomes as filed</caption>
+    <thead><tr><th scope="col">Row</th><th scope="col">Program</th><th scope="col">Outcome as filed</th><th scope="col">Counted</th><th scope="col">How the codebook reads it</th></tr></thead>
+    <tbody><tr><td>1</td><td>WLEN 101 and WLEN 201 (course outcomes)</td><td>WLEN 101, Academic Writing and Research: a course outcome entered from the common syllabus, since the university export holds program outcomes only.</td><td>Not filed</td><td></td></tr><tr><td>2</td><td>WLEN 101 and WLEN 201 (course outcomes)</td><td>WLEN 201, Oral Communication in English for International Students: a course outcome entered from the common syllabus, since the university export holds program outcomes only.</td><td>Not filed</td><td></td></tr><tr><td>3</td><td>World Languages and Cultures BA</td><td>1a. Deliver oral (spoken) messages that reflect what learners can handle with regard to content, context, accuracy, &amp; discourse types assoc. with speaking in the target language at the Intermediate High level from the ACTFL Proficiency Guidelines (2012).</td><td>Yes</td><td>Counted on SLO text and parent objective.</td></tr><tr><td>4</td><td>World Languages and Cultures BA</td><td>2a. Deliver written messages that reflect the content, context, accuracy, and discourse types expected at the Intermediate High ACTFL Proficiency Level of written communication in the target language.</td><td>Yes</td><td>Counted on SLO text and parent objective.</td></tr><tr><td>5</td><td>World Languages and Cultures MA</td><td>1a. Critically analyze texts and other media.</td><td>Yes</td><td>Counted on SLO text.</td></tr><tr><td>6</td><td>World Languages and Cultures MA</td><td>1b. Locate appropriate primary and secondary sources.</td><td>No</td><td>No communication term in the outcome or its objective.</td></tr><tr><td>7</td><td>World Languages and Cultures MA</td><td>1c. Use the target language effectively and accurately in theoretical and analytical discourses of culture, literature, and/or linguistics.</td><td>No</td><td>No communication term in the outcome or its objective.</td></tr><tr><td>8</td><td>World Languages and Cultures MA</td><td>1d. Demonstrate familiarity with processes and outlets for publication.</td><td>No</td><td>Names a genre or product without naming the communicative act. Recorded, not counted.</td></tr><tr><td>9</td><td>World Languages and Cultures MA</td><td>3a. Effectively integrate the target language, literatures, and cultures into their teaching and/or research.</td><td>No</td><td>No communication term in the outcome or its objective.</td></tr><tr><td>10</td><td>World Languages and Cultures MA</td><td>3b. Efficiently and effectively use leading edge technology pertinent to their fields.</td><td>No</td><td>No communication term in the outcome or its objective.</td></tr><tr><td>11</td><td>World Languages and Cultures MA</td><td>3c. Develop the breadth and depth of knowledge of the cultures, literatures, and/or linguistics of the target language needed for acceptance into a strong doctoral program.</td><td>No</td><td>No communication term in the outcome or its objective.</td></tr><tr><td>12</td><td>World Languages and Cultures MA</td><td>3d. Provide leadership and demonstrate professional development at the local, state, and regional levels for the improvement of education in foreign languages, cultures, and literatures.</td><td>No</td><td>No communication term in the outcome or its objective.</td></tr></tbody></table></div></details>
+  <p class="small">Full baseline: <a href="https://docs.google.com/spreadsheets/d/1FMsfUDQvp9o0cFbXcEyVda14beE8AvPXZVbbXlGXzYE/edit" target="_blank" rel="noopener">CWSP Unit Baseline, World Languages and Cultures<span class="sr-only"> (opens in a new window)</span></a>.</p>
+  <div class="field"><label for="base-hold">Does the reading hold?</label><p class="hint" id="base-hold-hint">Say where the reading matches the program you teach and where it misses.</p><textarea id="base-hold" rows="3" aria-describedby="base-hold-hint" data-default=""></textarea></div>
+  <p class="stuck">Stuck on this part? Email Kirsti Cole at <a href="mailto:kkcole2@ncsu.edu">kkcole2@ncsu.edu</a>.</p>
+
+  <h2 id="policy"><span class="part">Part 3 · Policy</span>What peers and the field say</h2>
+  <p class="time">Before the first session.</p>
+  <p>These readings let the AI + Communication instructors see what other departments and the field's societies have written, and where their wording created problems for the people following it, so the unit's own statement avoids the same problems. This part summarizes the unit's <a href="https://docs.google.com/document/d/1has3q8lpxrc0h9tEMo6mESTO6TPKXDIdNiZF8IEyS4I/edit" target="_blank" rel="noopener">Peer Policy Record<span class="sr-only"> (opens in a new window)</span></a>, so reading this part is enough for a session, and the Record holds the full entries for anyone who wants them.</p>
+  <p>Because the peer rules fold translation into AI, the group&#x27;s first decision is whether its own statement does the same.</p>
+  <p class="reading"><strong>In brief.</strong> Across 31 universities, four language programs have written about AI, three of them to prohibit it, and the rules treat translators and generative AI as one thing. One ESL office (Cornell) takes a position, and ACTFL has not, so the WLEN and language instructors decide how translation, editing, and generation tools differ for their students.</p>
+  <p class="small">Full peer record: <a href="https://docs.google.com/document/d/1has3q8lpxrc0h9tEMo6mESTO6TPKXDIdNiZF8IEyS4I/edit" target="_blank" rel="noopener">Peer Policy Record, World Languages and Cultures<span class="sr-only"> (opens in a new window)</span></a>, read from department, language program, and ESL documents at 31 universities (December 2026), with the menu of decisions. It sits in the unit's <a href="https://drive.google.com/drive/folders/1nQY8QADCSJfoja6wSyPlaYCzsbxUY7Mp" target="_blank" rel="noopener">folder in the Accelerator program folder<span class="sr-only"> (opens in a new window)</span></a>, beside the unit baseline and the unit's policy corpus.</p>
+  <details class="panel"><summary>The full finding and each document (11)</summary><div class="panel-body">
+    <p>CWSP read the department-level record for world languages and ESL at 31 universities (land-grant institutions first, then NC State&#x27;s official peers) on December 9, 2026, reading the language department or school, the basic language program where it posts its own pages, and the ESL or English for academic purposes unit, with every posted handbook, then the field&#x27;s societies and the nearest departments outside the 31. For each document, the entry gives its scope and CWSP&#x27;s reading of where its language breaks down, offered for the group to correct.</p>
+    <p class="small">The full peer record, with the menu of decisions, is in <a href="https://docs.google.com/document/d/1has3q8lpxrc0h9tEMo6mESTO6TPKXDIdNiZF8IEyS4I/edit" target="_blank" rel="noopener">Peer Policy Record, World Languages and Cultures<span class="sr-only"> (opens in a new window)</span></a>.</p>
+    <p class="reading">Four language departments or programs of 31 have a written AI rule, and three prohibit: Penn State&#x27;s Spanish Basic Language Program bars online translators and AI tools in every course, Auburn&#x27;s Spanish graduate handbook bars AI from all graded work, and Cornell&#x27;s Romance Studies disqualifies applications using generative AI. Purdue&#x27;s upper-level Japanese course disallows AI by default with exceptions, while Purdue&#x27;s Spanish program builds AI feedback into its first two years, a practice described in a news article with no written rule. One ESL unit of ten read, Cornell&#x27;s English Language Support Office, publishes a position, which makes the tools a subject students examine. ACTFL has issued no AI statement, TESOL calls for ethical integration and opposes displacing the teacher, and outside the 31 Memphis offers instructors two tiers with examples by course level.</p>
+    <div class="policies">
+    <article class="policy">
+      <h3 class="policy-h">The Pennsylvania State University</h3>
+      <p class="policy-meta">Spanish Basic Language Program, Department of Spanish, Italian, and Portuguese · Land-grant</p>
+      <dl>
+        <div><dt>Document</dt><dd><a href="https://sblp.la.psu.edu/?p=24" target="_blank" rel="noopener">Course Policies and Procedures FAQ<span class="sr-only"> (opens in a new window)</span></a>, Updated September 6, 2026</dd></div>
+        <div><dt>Governs</dt><dd>Every course in the basic language program</dd></div>
+        <div><dt>What it says</dt><dd>Online translators and AI tools are prohibited in all courses of the program, counted as academic dishonesty, and reported to the college.</dd></div>
+        <div><dt>Where the language breaks</dt><dd>The rule names Spanishdict.com, a dictionary as well as a translator, beside ChatGPT, so looking up a word and generating a paragraph fall under one prohibition, and the rule lives in an FAQ answer.</dd></div>
+      </dl>
+    </article>
+    <article class="policy">
+      <h3 class="policy-h">Auburn University</h3>
+      <p class="policy-meta">Department of World Languages, Literatures, and Cultures, Spanish graduate program · Land-grant</p>
+      <dl>
+        <div><dt>Document</dt><dd><a href="https://cla.auburn.edu/media/w4fjqimr/spanish-graduate-student-handbook.docx" target="_blank" rel="noopener">Spanish Graduate Program Handbook<span class="sr-only"> (opens in a new window)</span></a>, June 2025</dd></div>
+        <div><dt>Governs</dt><dd>All graded graduate work, including the comprehensive exam</dd></div>
+        <div><dt>What it says</dt><dd>Students use no AI of any form in graded work, and AI during the pen-and-paper comprehensive exam fails every section.</dd></div>
+        <div><dt>Where the language breaks</dt><dd>&quot;Artificial Intelligence of any form&quot; reaches the spelling and grammar features of ordinary software, and the handbook governs graduate students who also teach, without saying what they tell their own students.</dd></div>
+      </dl>
+    </article>
+    <article class="policy">
+      <h3 class="policy-h">Cornell University</h3>
+      <p class="policy-meta">Department of Romance Studies, Spanish and Portuguese PhD · Land-grant</p>
+      <dl>
+        <div><dt>Document</dt><dd><a href="https://romancestudies.cornell.edu/spanish-portuguese-graduate" target="_blank" rel="noopener">Graduate admissions page<span class="sr-only"> (opens in a new window)</span></a>, Undated</dd></div>
+        <div><dt>Governs</dt><dd>Application materials</dd></div>
+        <div><dt>What it says</dt><dd>Generative AI in any application material disqualifies the application.</dd></div>
+        <div><dt>Where the language breaks</dt><dd>The department rules on applicants and says nothing about the coursework and teaching of the students it admits, so the strictest line sits at the door.</dd></div>
+      </dl>
+    </article>
+    <article class="policy">
+      <h3 class="policy-h">Purdue University</h3>
+      <p class="policy-meta">School of Languages and Cultures, JPNS 301 Japanese Level V · Land-grant</p>
+      <dl>
+        <div><dt>Document</dt><dd><a href="https://www.purdue.edu/innovativelearning/ai-policy-examples/" target="_blank" rel="noopener">AI Policy Examples (Innovative Learning)<span class="sr-only"> (opens in a new window)</span></a>, Undated</dd></div>
+        <div><dt>Governs</dt><dd>One course</dd></div>
+        <div><dt>What it says</dt><dd>AI is disallowed by default, with general explanations and vocabulary checks permitted and generated, edited, or machine-translated text in graded work restricted.</dd></div>
+        <div><dt>Where the language breaks</dt><dd>A vocabulary check and a machine translation of one word are the same act, so the line between permitted and restricted runs through a single lookup. On the same campus the Spanish program assigns AI feedback.</dd></div>
+      </dl>
+    </article>
+    <article class="policy">
+      <h3 class="policy-h">Cornell University</h3>
+      <p class="policy-meta">English Language Support Office · Land-grant (ESL)</p>
+      <dl>
+        <div><dt>Document</dt><dd><a href="https://elso.as.cornell.edu/gai-statement" target="_blank" rel="noopener">ELSO Position Statement on Generative AI, Language Learning, and Writing<span class="sr-only"> (opens in a new window)</span></a>, 2024</dd></div>
+        <div><dt>Governs</dt><dd>ELSO writing courses and tutoring</dd></div>
+        <div><dt>What it says</dt><dd>A shared syllabus statement names brainstorming, vocabulary, and editing as common uses and commits ELSO courses to exploring the tools&#x27; affordances and limits with students.</dd></div>
+        <div><dt>Where the language breaks</dt><dd>The statement sets no rule, so an international student meets ELSO&#x27;s exploration in one course and a prohibition in the next, and the office&#x27;s separate integrity guidance helps the student explain the difference.</dd></div>
+      </dl>
+    </article>
+    <article class="policy">
+      <h3 class="policy-h">University of Memphis</h3>
+      <p class="policy-meta">Department of World Languages and Literatures · Outside the 31</p>
+      <dl>
+        <div><dt>Document</dt><dd><a href="https://www.memphis.edu/wll/ai-policy-tier-ii-statement.php" target="_blank" rel="noopener">AI Policy, Tier I and Tier II statements<span class="sr-only"> (opens in a new window)</span></a>, Undated</dd></div>
+        <div><dt>Governs</dt><dd>Language courses, by tier the instructor adopts</dd></div>
+        <div><dt>What it says</dt><dd>Instructors adopt one of two tiers, transparent collaboration or reasonable restriction, each with examples for elementary and intermediate courses and a citation requirement for any use.</dd></div>
+        <div><dt>Where the language breaks</dt><dd>The stricter tier allows unrestricted ungraded practice and restricts graded work, which places the rule on the grade and leaves the instructor to say which practice counts.</dd></div>
+      </dl>
+    </article>
+    <article class="policy">
+      <h3 class="policy-h">Seton Hall University</h3>
+      <p class="policy-meta">Department of Languages, Literatures and Cultures · Outside the 31</p>
+      <dl>
+        <div><dt>Document</dt><dd><a href="https://www.shu.edu/languages-literatures-cultures/academic-integrity-policy.html" target="_blank" rel="noopener">Academic Integrity Policy<span class="sr-only"> (opens in a new window)</span></a>, Undated</dd></div>
+        <div><dt>Governs</dt><dd>Papers, quizzes, oral presentations, and exams</dd></div>
+        <div><dt>What it says</dt><dd>Any AI tool, translators included, violates the integrity policy unless an instructor grants a written exception.</dd></div>
+        <div><dt>Where the language breaks</dt><dd>Naming oral presentations brings rehearsal and pronunciation tools under the rule without saying so.</dd></div>
+      </dl>
+    </article>
+    <article class="policy">
+      <h3 class="policy-h">TESOL International Association</h3>
+      <p class="policy-meta">Disciplinary society</p>
+      <dl>
+        <div><dt>Document</dt><dd><a href="https://www.tesol.org/media/myuncuir/ai-position-statement-oct-2025-approved.pdf" target="_blank" rel="noopener">Position Statement on AI for the ELT Profession<span class="sr-only"> (opens in a new window)</span></a>, October 2025</dd></div>
+        <div><dt>Governs</dt><dd>English language teaching</dd></div>
+        <div><dt>What it says</dt><dd>TESOL calls for responsible and ethical integration of generative AI and opposes efforts to displace the English language teaching professional.</dd></div>
+        <div><dt>Where the language breaks</dt><dd>The statement defends the teacher&#x27;s role and leaves students&#x27; use of the tools to its separate guidelines, which ask programs to revise course policies without saying in which direction.</dd></div>
+      </dl>
+    </article>
+    <article class="policy">
+      <h3 class="policy-h">ACTFL</h3>
+      <p class="policy-meta">Disciplinary society</p>
+      <dl>
+        <div><dt>Document</dt><dd><a href="https://www.actfl.org/news/the-role-of-technology-in-language-learning" target="_blank" rel="noopener">The Role of Technology in Language Learning, and AI Resources<span class="sr-only"> (opens in a new window)</span></a>, May 2017, checked December 9, 2026</dd></div>
+        <div><dt>Governs</dt><dd>Language teaching</dd></div>
+        <div><dt>What it says</dt><dd>ACTFL has no position statement on generative AI. Its 2017 statement makes the language educator responsible for planning, instruction, and assessment, and its AI Resources page collects classroom materials.</dd></div>
+        <div><dt>Where the language breaks</dt><dd>The society whose proficiency levels the BA outcomes name has not said what a proficiency rating means once a tool writes the sample.</dd></div>
+      </dl>
+    </article>
+    <article class="policy">
+      <h3 class="policy-h">Modern Language Association</h3>
+      <p class="policy-meta">Disciplinary society</p>
+      <dl>
+        <div><dt>Document</dt><dd><a href="https://news.mla.hcommons.org/2026/01/30/educational-technologies-and-ai-agents/" target="_blank" rel="noopener">Statement on educational technologies and AI agents<span class="sr-only"> (opens in a new window)</span></a>, October 2025</dd></div>
+        <div><dt>Governs</dt><dd>Institutional adoption of AI in courseware</dd></div>
+        <div><dt>What it says</dt><dd>The Executive Council asks for faculty involvement in institutional decisions about AI and for the option to block agentic AI in course systems.</dd></div>
+        <div><dt>Where the language breaks</dt><dd>The statement addresses institutions and vendors, and leaves the classroom rule to departments.</dd></div>
+      </dl>
+    </article>
+    <article class="policy">
+      <h3 class="policy-h">American Translators Association</h3>
+      <p class="policy-meta">Professional association</p>
+      <dl>
+        <div><dt>Document</dt><dd><a href="https://atanet.org/advocacy-outreach/ata-statement-on-artificial-intelligence/" target="_blank" rel="noopener">ATA Statement on Artificial Intelligence<span class="sr-only"> (opens in a new window)</span></a>, Approved May 3, 2025</dd></div>
+        <div><dt>Governs</dt><dd>Translation and interpreting practice</dd></div>
+        <div><dt>What it says</dt><dd>Growing reliance on AI raises the need for expert human linguists.</dd></div>
+        <div><dt>Where the language breaks</dt><dd>The profession treats machine translation as a tool experts supervise, while a language course treats translation as a skill students are still building, and the statement speaks only to the first.</dd></div>
+      </dl>
+    </article></div>
+  </div></details>
+  <details class="panel"><summary>How to read a policy for where its language breaks</summary><div class="panel-body">
+    <p>When authors write governance documents under institutional pressure, the language records more than they intended. Look for hedging (strongly discouraged), contradictions between sections or between two documents on one campus, silences where governance should be explicit, frameworks borrowed beyond their scope, and dates (language accurate when written and no longer true). The full method and the AI Governance Census are in the <a href="https://cwspwolf.com/ai-policy-workbook.html" target="_blank" rel="noopener">AI Policy Workbook<span class="sr-only"> (opens in a new window)</span></a>.</p>
+  </div></details>
+  <h3 id="policy-read">Your reading</h3>
+  <div class="field"><label for="pol-nearest">Which document comes nearest to what your program would write, and why?</label><p class="hint" id="pol-nearest-hint">Open the full finding above to see each document.</p><textarea id="pol-nearest" rows="3" aria-describedby="pol-nearest-hint" data-default=""></textarea></div>
+  <div class="field"><label for="pol-break">Where does one of these documents break, in your reading?</label><p class="hint" id="pol-break-hint">Choose one and name the sentence. The panel above lists what to look for.</p><textarea id="pol-break" rows="3" aria-describedby="pol-break-hint" data-default=""></textarea></div>
+  <div class="field"><label for="pol-genre">What form should your unit's statement take?</label><p class="hint" id="pol-genre-hint">A set of rules, a clause added to an existing policy, a statement of principle, a policy for each assignment, or something else.</p><textarea id="pol-genre" rows="3" aria-describedby="pol-genre-hint" data-default=""></textarea></div>
+  <p class="stuck">Stuck on this part? Email Kirsti Cole at <a href="mailto:kkcole2@ncsu.edu">kkcole2@ncsu.edu</a>.</p>
+
+  <h2 id="tryit"><span class="part">Part 4 · Map</span>Try one assignment</h2>
+  <p class="time">Before the mapping session in January.</p>
+  <p>Before mapping, each member tries one of their own assignments in the AI tool NC State provides (Gemini, signed in with your NC State account, or another tool on OIT's approved list, so the prompt stays within university data protections). Paste the assignment prompt as students receive it, read what comes back, and note what the response does well and what it gets wrong or leaves out for your discipline. Since the recorder's copy holds one set of answers, each member keeps their own notes, on paper or in their own browser, and brings them to the mapping session. There the recorder enters below what the group found across its members, which becomes evidence for the column on what an AI tool does with the work.</p>
+  <div class="field"><label for="try-prompt">The assignment you tried</label><p class="hint" id="try-prompt-hint">Name the course and paste or summarize the prompt.</p><textarea id="try-prompt" rows="3" aria-describedby="try-prompt-hint" data-default=""></textarea></div>
+  <div class="field"><label for="try-output">What came back</label><p class="hint" id="try-output-hint">Describe the response in a few sentences, or paste a short excerpt.</p><textarea id="try-output" rows="4" aria-describedby="try-output-hint" data-default=""></textarea></div>
+  <div class="field"><label for="try-missing">What the response got wrong or left out</label><p class="hint" id="try-missing-hint">For example, the reasoning your discipline grades, sources it invented, or the audience it ignored.</p><textarea id="try-missing" rows="3" aria-describedby="try-missing-hint" data-default=""></textarea></div>
+
+  <h2 id="inventory">Course inventory</h2>
+  <p>Before the outcome-by-outcome map, list the courses in the program and mark where critical thinking about AI is introduced, reinforced, or assessed, and whether AI appears as a subject students study, a tool they use, or both. The inventory shows where AI is taught without being assessed and which courses leave it out, and it gives the group a view of the whole curriculum before the outcome rows below.</p>
+  <div class="table-wrap" tabindex="0" role="region" aria-label="Course inventory"><table class="inventory"><caption>Course inventory</caption><thead><tr><th scope="col">Course</th><th scope="col">Critical AI thinking is</th><th scope="col">Role of AI</th><th scope="col">Where, or what is missing</th></tr></thead><tbody><tr><td><label class="sr-only" for="ci1-course">Course 1</label><input type="text" id="ci1-course" placeholder="Course number and title"></td><td><label class="sr-only" for="ci1-level">Course 1 level</label><select id="ci1-level"><option value="">Choose</option><option>Introduced</option><option>Reinforced</option><option>Assessed</option><option>Not addressed</option></select></td><td><label class="sr-only" for="ci1-ai">Course 1 role of AI</label><select id="ci1-ai"><option value="">Choose</option><option>AI as a subject studied</option><option>AI as a tool students use</option><option>Both</option><option>Not yet</option></select></td><td><label class="sr-only" for="ci1-notes">Course 1 notes</label><input type="text" id="ci1-notes" placeholder="Assignment, module, or gap"></td></tr><tr><td><label class="sr-only" for="ci2-course">Course 2</label><input type="text" id="ci2-course" placeholder="Course number and title"></td><td><label class="sr-only" for="ci2-level">Course 2 level</label><select id="ci2-level"><option value="">Choose</option><option>Introduced</option><option>Reinforced</option><option>Assessed</option><option>Not addressed</option></select></td><td><label class="sr-only" for="ci2-ai">Course 2 role of AI</label><select id="ci2-ai"><option value="">Choose</option><option>AI as a subject studied</option><option>AI as a tool students use</option><option>Both</option><option>Not yet</option></select></td><td><label class="sr-only" for="ci2-notes">Course 2 notes</label><input type="text" id="ci2-notes" placeholder="Assignment, module, or gap"></td></tr><tr><td><label class="sr-only" for="ci3-course">Course 3</label><input type="text" id="ci3-course" placeholder="Course number and title"></td><td><label class="sr-only" for="ci3-level">Course 3 level</label><select id="ci3-level"><option value="">Choose</option><option>Introduced</option><option>Reinforced</option><option>Assessed</option><option>Not addressed</option></select></td><td><label class="sr-only" for="ci3-ai">Course 3 role of AI</label><select id="ci3-ai"><option value="">Choose</option><option>AI as a subject studied</option><option>AI as a tool students use</option><option>Both</option><option>Not yet</option></select></td><td><label class="sr-only" for="ci3-notes">Course 3 notes</label><input type="text" id="ci3-notes" placeholder="Assignment, module, or gap"></td></tr><tr><td><label class="sr-only" for="ci4-course">Course 4</label><input type="text" id="ci4-course" placeholder="Course number and title"></td><td><label class="sr-only" for="ci4-level">Course 4 level</label><select id="ci4-level"><option value="">Choose</option><option>Introduced</option><option>Reinforced</option><option>Assessed</option><option>Not addressed</option></select></td><td><label class="sr-only" for="ci4-ai">Course 4 role of AI</label><select id="ci4-ai"><option value="">Choose</option><option>AI as a subject studied</option><option>AI as a tool students use</option><option>Both</option><option>Not yet</option></select></td><td><label class="sr-only" for="ci4-notes">Course 4 notes</label><input type="text" id="ci4-notes" placeholder="Assignment, module, or gap"></td></tr><tr><td><label class="sr-only" for="ci5-course">Course 5</label><input type="text" id="ci5-course" placeholder="Course number and title"></td><td><label class="sr-only" for="ci5-level">Course 5 level</label><select id="ci5-level"><option value="">Choose</option><option>Introduced</option><option>Reinforced</option><option>Assessed</option><option>Not addressed</option></select></td><td><label class="sr-only" for="ci5-ai">Course 5 role of AI</label><select id="ci5-ai"><option value="">Choose</option><option>AI as a subject studied</option><option>AI as a tool students use</option><option>Both</option><option>Not yet</option></select></td><td><label class="sr-only" for="ci5-notes">Course 5 notes</label><input type="text" id="ci5-notes" placeholder="Assignment, module, or gap"></td></tr><tr><td><label class="sr-only" for="ci6-course">Course 6</label><input type="text" id="ci6-course" placeholder="Course number and title"></td><td><label class="sr-only" for="ci6-level">Course 6 level</label><select id="ci6-level"><option value="">Choose</option><option>Introduced</option><option>Reinforced</option><option>Assessed</option><option>Not addressed</option></select></td><td><label class="sr-only" for="ci6-ai">Course 6 role of AI</label><select id="ci6-ai"><option value="">Choose</option><option>AI as a subject studied</option><option>AI as a tool students use</option><option>Both</option><option>Not yet</option></select></td><td><label class="sr-only" for="ci6-notes">Course 6 notes</label><input type="text" id="ci6-notes" placeholder="Assignment, module, or gap"></td></tr></tbody></table></div><details class="panel"><summary>More rows (9)</summary><div class="panel-body table-wrap"><table class="inventory"><caption class="sr-only">Course inventory, more rows</caption><thead><tr><th scope="col">Course</th><th scope="col">Critical AI thinking is</th><th scope="col">Role of AI</th><th scope="col">Where, or what is missing</th></tr></thead><tbody><tr><td><label class="sr-only" for="ci7-course">Course 7</label><input type="text" id="ci7-course" placeholder="Course number and title"></td><td><label class="sr-only" for="ci7-level">Course 7 level</label><select id="ci7-level"><option value="">Choose</option><option>Introduced</option><option>Reinforced</option><option>Assessed</option><option>Not addressed</option></select></td><td><label class="sr-only" for="ci7-ai">Course 7 role of AI</label><select id="ci7-ai"><option value="">Choose</option><option>AI as a subject studied</option><option>AI as a tool students use</option><option>Both</option><option>Not yet</option></select></td><td><label class="sr-only" for="ci7-notes">Course 7 notes</label><input type="text" id="ci7-notes" placeholder="Assignment, module, or gap"></td></tr><tr><td><label class="sr-only" for="ci8-course">Course 8</label><input type="text" id="ci8-course" placeholder="Course number and title"></td><td><label class="sr-only" for="ci8-level">Course 8 level</label><select id="ci8-level"><option value="">Choose</option><option>Introduced</option><option>Reinforced</option><option>Assessed</option><option>Not addressed</option></select></td><td><label class="sr-only" for="ci8-ai">Course 8 role of AI</label><select id="ci8-ai"><option value="">Choose</option><option>AI as a subject studied</option><option>AI as a tool students use</option><option>Both</option><option>Not yet</option></select></td><td><label class="sr-only" for="ci8-notes">Course 8 notes</label><input type="text" id="ci8-notes" placeholder="Assignment, module, or gap"></td></tr><tr><td><label class="sr-only" for="ci9-course">Course 9</label><input type="text" id="ci9-course" placeholder="Course number and title"></td><td><label class="sr-only" for="ci9-level">Course 9 level</label><select id="ci9-level"><option value="">Choose</option><option>Introduced</option><option>Reinforced</option><option>Assessed</option><option>Not addressed</option></select></td><td><label class="sr-only" for="ci9-ai">Course 9 role of AI</label><select id="ci9-ai"><option value="">Choose</option><option>AI as a subject studied</option><option>AI as a tool students use</option><option>Both</option><option>Not yet</option></select></td><td><label class="sr-only" for="ci9-notes">Course 9 notes</label><input type="text" id="ci9-notes" placeholder="Assignment, module, or gap"></td></tr><tr><td><label class="sr-only" for="ci10-course">Course 10</label><input type="text" id="ci10-course" placeholder="Course number and title"></td><td><label class="sr-only" for="ci10-level">Course 10 level</label><select id="ci10-level"><option value="">Choose</option><option>Introduced</option><option>Reinforced</option><option>Assessed</option><option>Not addressed</option></select></td><td><label class="sr-only" for="ci10-ai">Course 10 role of AI</label><select id="ci10-ai"><option value="">Choose</option><option>AI as a subject studied</option><option>AI as a tool students use</option><option>Both</option><option>Not yet</option></select></td><td><label class="sr-only" for="ci10-notes">Course 10 notes</label><input type="text" id="ci10-notes" placeholder="Assignment, module, or gap"></td></tr><tr><td><label class="sr-only" for="ci11-course">Course 11</label><input type="text" id="ci11-course" placeholder="Course number and title"></td><td><label class="sr-only" for="ci11-level">Course 11 level</label><select id="ci11-level"><option value="">Choose</option><option>Introduced</option><option>Reinforced</option><option>Assessed</option><option>Not addressed</option></select></td><td><label class="sr-only" for="ci11-ai">Course 11 role of AI</label><select id="ci11-ai"><option value="">Choose</option><option>AI as a subject studied</option><option>AI as a tool students use</option><option>Both</option><option>Not yet</option></select></td><td><label class="sr-only" for="ci11-notes">Course 11 notes</label><input type="text" id="ci11-notes" placeholder="Assignment, module, or gap"></td></tr><tr><td><label class="sr-only" for="ci12-course">Course 12</label><input type="text" id="ci12-course" placeholder="Course number and title"></td><td><label class="sr-only" for="ci12-level">Course 12 level</label><select id="ci12-level"><option value="">Choose</option><option>Introduced</option><option>Reinforced</option><option>Assessed</option><option>Not addressed</option></select></td><td><label class="sr-only" for="ci12-ai">Course 12 role of AI</label><select id="ci12-ai"><option value="">Choose</option><option>AI as a subject studied</option><option>AI as a tool students use</option><option>Both</option><option>Not yet</option></select></td><td><label class="sr-only" for="ci12-notes">Course 12 notes</label><input type="text" id="ci12-notes" placeholder="Assignment, module, or gap"></td></tr><tr><td><label class="sr-only" for="ci13-course">Course 13</label><input type="text" id="ci13-course" placeholder="Course number and title"></td><td><label class="sr-only" for="ci13-level">Course 13 level</label><select id="ci13-level"><option value="">Choose</option><option>Introduced</option><option>Reinforced</option><option>Assessed</option><option>Not addressed</option></select></td><td><label class="sr-only" for="ci13-ai">Course 13 role of AI</label><select id="ci13-ai"><option value="">Choose</option><option>AI as a subject studied</option><option>AI as a tool students use</option><option>Both</option><option>Not yet</option></select></td><td><label class="sr-only" for="ci13-notes">Course 13 notes</label><input type="text" id="ci13-notes" placeholder="Assignment, module, or gap"></td></tr><tr><td><label class="sr-only" for="ci14-course">Course 14</label><input type="text" id="ci14-course" placeholder="Course number and title"></td><td><label class="sr-only" for="ci14-level">Course 14 level</label><select id="ci14-level"><option value="">Choose</option><option>Introduced</option><option>Reinforced</option><option>Assessed</option><option>Not addressed</option></select></td><td><label class="sr-only" for="ci14-ai">Course 14 role of AI</label><select id="ci14-ai"><option value="">Choose</option><option>AI as a subject studied</option><option>AI as a tool students use</option><option>Both</option><option>Not yet</option></select></td><td><label class="sr-only" for="ci14-notes">Course 14 notes</label><input type="text" id="ci14-notes" placeholder="Assignment, module, or gap"></td></tr><tr><td><label class="sr-only" for="ci15-course">Course 15</label><input type="text" id="ci15-course" placeholder="Course number and title"></td><td><label class="sr-only" for="ci15-level">Course 15 level</label><select id="ci15-level"><option value="">Choose</option><option>Introduced</option><option>Reinforced</option><option>Assessed</option><option>Not addressed</option></select></td><td><label class="sr-only" for="ci15-ai">Course 15 role of AI</label><select id="ci15-ai"><option value="">Choose</option><option>AI as a subject studied</option><option>AI as a tool students use</option><option>Both</option><option>Not yet</option></select></td><td><label class="sr-only" for="ci15-notes">Course 15 notes</label><input type="text" id="ci15-notes" placeholder="Assignment, module, or gap"></td></tr></tbody></table></div></details><button type="button" class="btn-small" onclick="downloadInventory()">Download the inventory as a spreadsheet</button>
+  
+
+  <h2 id="example">Worked example</h2>
+  <p>The row below answers the four questions for one World Languages and Cultures outcome, the way the AI + Communication instructors will answer them for its own. Read it before mapping, and use the button above each outcome to copy its first three answers in as a starting point.</p>
+  <table class="example"><caption>Worked example: the four questions for one outcome</caption><tbody>
+    <tr><th scope="row">The outcome as filed</th><td>2a. Deliver written messages that reflect the content, context, accuracy, and discourse types expected at the Intermediate High ACTFL Proficiency Level of written communication in the target language.</td></tr>
+    <tr><th scope="row">Counted as communication in the record?</th><td>Yes</td></tr>
+    <tr><th scope="row">1. Where students show it</th><td>Upper-level language courses: the writing assignments and the written portion of the proficiency assessment</td></tr>
+    <tr><th scope="row">Who grades it</th><td>The course instructor, against the ACTFL descriptors</td></tr>
+    <tr><th scope="row">2. What students produce there</th><td>Write a sustained message in the target language (a letter, a narrative, an opinion piece) for a named reader</td></tr>
+    <tr><th scope="row">3. What an AI tool does with this work</th><td>A translation tool or a model turns an English draft into fluent target-language prose at or above the Intermediate High level in seconds, and an editing tool corrects agreement and tense in a draft the student wrote. Either way the page shows a proficiency the student has not reached, and the descriptor the outcome names no longer describes the writer.</td></tr>
+    <tr><th scope="row">4. The decision (made in the Lab)</th><td>Refuse</td></tr>
+    <tr><th scope="row">Why</th><td>Because outcome 2a certifies what a student produces in the language, graded writing for the outcome is done without translation or generation tools, and the course teaches students to use those tools critically in ungraded practice, where comparing their own sentence with a machine&#x27;s is part of learning.</td></tr>
+    <tr><th scope="row">How the outcome reads now</th><td>Students will deliver written messages at the Intermediate High ACTFL level without translation or generation tools, and will explain how such tools differ from their own choices in the language.</td></tr>
+  </tbody></table>
+  <p class="small">The map shows the program chosen under <a href="#who">Who you are</a>.</p>
+  <p>In the January session, answer the first three questions for each outcome below. Do the first outcome together, with the facilitator, before dividing the rest. The Start from the worked example button copies the example's answers into any empty boxes, where the group rewrites them for the outcome at hand.</p>
+  <h3 class="prog-h" id="map-wlen-101-and-wlen-201-course-outcomes" data-program="WLEN 101 and WLEN 201 (course outcomes)">WLEN 101 and WLEN 201 (course outcomes) <span class="prog-count">2 rows</span></h3><p class="prog-note" data-program="WLEN 101 and WLEN 201 (course outcomes)">Enter one outcome from each common syllabus in the box under the first question. WLEN students write and speak in a language they are still acquiring, which is where translation and editing tools enter first.</p><details class="outcome" id="o1" data-program="WLEN 101 and WLEN 201 (course outcomes)"><summary><span class="o-text">WLEN 101, Academic Writing and Research: a course outcome entered from the common syllabus, since the university…</span><span class="o-state" id="o1-state"></span></summary><div class="o-body">
+    <dl class="asfiled">
+      <div><dt>As filed</dt><dd class="filed">WLEN 101, Academic Writing and Research: a course outcome entered from the common syllabus, since the university export holds program outcomes only.</dd></div>
+      <div><dt>Program</dt><dd>WLEN 101 and WLEN 201 (course outcomes)</dd></div>
+      <div><dt>Counted as communication</dt><dd>Not filed. </dd></div>
+    </dl>
+    <button type="button" class="btn-small" onclick="copyExample(1)">Start from the worked example</button>
+    <div class="field"><label for="m1-site">1. Where do students show this outcome?</label><p class="hint" id="m1-site-hint">Name the course and the assignment, for example a capstone paper in a 400-level course.</p><textarea id="m1-site" rows="2" aria-describedby="m1-site-hint" data-default="WLEN 101 Academic Writing and Research">WLEN 101 Academic Writing and Research</textarea></div>
+    <div class="field"><label for="m1-who">Who grades it?</label><p class="hint" id="m1-who-hint">The instructor, a committee, a program review, or someone else.</p><textarea id="m1-who" rows="2" aria-describedby="m1-who-hint" data-default=""></textarea></div>
+    <div class="field"><label for="m1-act">2. What do students produce or perform there?</label><p class="hint" id="m1-act-hint">Describe the work in a sentence, for example a ten-page paper presented to the class. Where the outcome names only thinking (analyze, explain), this sentence supplies what it leaves out.</p><textarea id="m1-act" rows="3" aria-describedby="m1-act-hint" data-default=""></textarea></div>
+    <div class="field"><label for="m1-model">3. What does an AI tool do with this kind of work?</label><p class="hint" id="m1-model-hint">Use your notes from the exercise at the start of Part 4. Say what the tool did well and what it got wrong or left out, and, where EAB's findings on AI skills in your graduates' occupations apply, what they show.</p><textarea id="m1-model" rows="4" aria-describedby="m1-model-hint" data-default=""></textarea></div></div></details><details class="outcome" id="o2" data-program="WLEN 101 and WLEN 201 (course outcomes)"><summary><span class="o-text">WLEN 201, Oral Communication in English for International Students: a course outcome entered from the common…</span><span class="o-state" id="o2-state"></span></summary><div class="o-body">
+    <dl class="asfiled">
+      <div><dt>As filed</dt><dd class="filed">WLEN 201, Oral Communication in English for International Students: a course outcome entered from the common syllabus, since the university export holds program outcomes only.</dd></div>
+      <div><dt>Program</dt><dd>WLEN 101 and WLEN 201 (course outcomes)</dd></div>
+      <div><dt>Counted as communication</dt><dd>Not filed. </dd></div>
+    </dl>
+    <button type="button" class="btn-small" onclick="copyExample(2)">Start from the worked example</button>
+    <div class="field"><label for="m2-site">1. Where do students show this outcome?</label><p class="hint" id="m2-site-hint">Name the course and the assignment, for example a capstone paper in a 400-level course.</p><textarea id="m2-site" rows="2" aria-describedby="m2-site-hint" data-default="WLEN 201 Oral Communication in English for International Students">WLEN 201 Oral Communication in English for International Students</textarea></div>
+    <div class="field"><label for="m2-who">Who grades it?</label><p class="hint" id="m2-who-hint">The instructor, a committee, a program review, or someone else.</p><textarea id="m2-who" rows="2" aria-describedby="m2-who-hint" data-default=""></textarea></div>
+    <div class="field"><label for="m2-act">2. What do students produce or perform there?</label><p class="hint" id="m2-act-hint">Describe the work in a sentence, for example a ten-page paper presented to the class. Where the outcome names only thinking (analyze, explain), this sentence supplies what it leaves out.</p><textarea id="m2-act" rows="3" aria-describedby="m2-act-hint" data-default=""></textarea></div>
+    <div class="field"><label for="m2-model">3. What does an AI tool do with this kind of work?</label><p class="hint" id="m2-model-hint">Use your notes from the exercise at the start of Part 4. Say what the tool did well and what it got wrong or left out, and, where EAB's findings on AI skills in your graduates' occupations apply, what they show.</p><textarea id="m2-model" rows="4" aria-describedby="m2-model-hint" data-default=""></textarea></div></div></details><h3 class="prog-h" id="map-world-languages-and-cultures-ba" data-program="World Languages and Cultures BA">World Languages and Cultures BA <span class="prog-count">2 outcomes</span></h3><details class="outcome" id="o3" data-program="World Languages and Cultures BA"><summary><span class="o-text">1a. Deliver oral (spoken) messages that reflect what learners can handle with regard to content, context, accuracy,…</span><span class="o-state" id="o3-state"></span></summary><div class="o-body">
+    <dl class="asfiled">
+      <div><dt>As filed</dt><dd class="filed">1a. Deliver oral (spoken) messages that reflect what learners can handle with regard to content, context, accuracy, &amp; discourse types assoc. with speaking in the target language at the Intermediate High level from the ACTFL Proficiency Guidelines (2012).</dd></div>
+      <div><dt>Program</dt><dd>World Languages and Cultures BA</dd></div>
+      <div><dt>Counted as communication</dt><dd>Yes. Counted on SLO text and parent objective.</dd></div>
+    </dl>
+    <button type="button" class="btn-small" onclick="copyExample(3)">Start from the worked example</button>
+    <div class="field"><label for="m3-site">1. Where do students show this outcome?</label><p class="hint" id="m3-site-hint">Name the course and the assignment, for example a capstone paper in a 400-level course.</p><textarea id="m3-site" rows="2" aria-describedby="m3-site-hint" data-default=""></textarea></div>
+    <div class="field"><label for="m3-who">Who grades it?</label><p class="hint" id="m3-who-hint">The instructor, a committee, a program review, or someone else.</p><textarea id="m3-who" rows="2" aria-describedby="m3-who-hint" data-default=""></textarea></div>
+    <div class="field"><label for="m3-act">2. What do students produce or perform there?</label><p class="hint" id="m3-act-hint">Describe the work in a sentence, for example a ten-page paper presented to the class. Where the outcome names only thinking (analyze, explain), this sentence supplies what it leaves out.</p><textarea id="m3-act" rows="3" aria-describedby="m3-act-hint" data-default=""></textarea></div>
+    <div class="field"><label for="m3-model">3. What does an AI tool do with this kind of work?</label><p class="hint" id="m3-model-hint">Use your notes from the exercise at the start of Part 4. Say what the tool did well and what it got wrong or left out, and, where EAB's findings on AI skills in your graduates' occupations apply, what they show.</p><textarea id="m3-model" rows="4" aria-describedby="m3-model-hint" data-default=""></textarea></div></div></details><details class="outcome" id="o4" data-program="World Languages and Cultures BA"><summary><span class="o-text">2a. Deliver written messages that reflect the content, context, accuracy, and discourse types expected at the…</span><span class="o-state" id="o4-state"></span></summary><div class="o-body">
+    <dl class="asfiled">
+      <div><dt>As filed</dt><dd class="filed">2a. Deliver written messages that reflect the content, context, accuracy, and discourse types expected at the Intermediate High ACTFL Proficiency Level of written communication in the target language.</dd></div>
+      <div><dt>Program</dt><dd>World Languages and Cultures BA</dd></div>
+      <div><dt>Counted as communication</dt><dd>Yes. Counted on SLO text and parent objective.</dd></div>
+    </dl>
+    <button type="button" class="btn-small" onclick="copyExample(4)">Start from the worked example</button>
+    <div class="field"><label for="m4-site">1. Where do students show this outcome?</label><p class="hint" id="m4-site-hint">Name the course and the assignment, for example a capstone paper in a 400-level course.</p><textarea id="m4-site" rows="2" aria-describedby="m4-site-hint" data-default=""></textarea></div>
+    <div class="field"><label for="m4-who">Who grades it?</label><p class="hint" id="m4-who-hint">The instructor, a committee, a program review, or someone else.</p><textarea id="m4-who" rows="2" aria-describedby="m4-who-hint" data-default=""></textarea></div>
+    <div class="field"><label for="m4-act">2. What do students produce or perform there?</label><p class="hint" id="m4-act-hint">Describe the work in a sentence, for example a ten-page paper presented to the class. Where the outcome names only thinking (analyze, explain), this sentence supplies what it leaves out.</p><textarea id="m4-act" rows="3" aria-describedby="m4-act-hint" data-default=""></textarea></div>
+    <div class="field"><label for="m4-model">3. What does an AI tool do with this kind of work?</label><p class="hint" id="m4-model-hint">Use your notes from the exercise at the start of Part 4. Say what the tool did well and what it got wrong or left out, and, where EAB's findings on AI skills in your graduates' occupations apply, what they show.</p><textarea id="m4-model" rows="4" aria-describedby="m4-model-hint" data-default=""></textarea></div></div></details><h3 class="prog-h" id="map-world-languages-and-cultures-ma" data-program="World Languages and Cultures MA">World Languages and Cultures MA <span class="prog-count">8 outcomes</span></h3><details class="outcome" id="o5" data-program="World Languages and Cultures MA"><summary><span class="o-text">1a. Critically analyze texts and other media.</span><span class="o-state" id="o5-state"></span></summary><div class="o-body">
+    <dl class="asfiled">
+      <div><dt>As filed</dt><dd class="filed">1a. Critically analyze texts and other media.</dd></div>
+      <div><dt>Program</dt><dd>World Languages and Cultures MA</dd></div>
+      <div><dt>Counted as communication</dt><dd>Yes. Counted on SLO text.</dd></div>
+    </dl>
+    <button type="button" class="btn-small" onclick="copyExample(5)">Start from the worked example</button>
+    <div class="field"><label for="m5-site">1. Where do students show this outcome?</label><p class="hint" id="m5-site-hint">Name the course and the assignment, for example a capstone paper in a 400-level course.</p><textarea id="m5-site" rows="2" aria-describedby="m5-site-hint" data-default=""></textarea></div>
+    <div class="field"><label for="m5-who">Who grades it?</label><p class="hint" id="m5-who-hint">The instructor, a committee, a program review, or someone else.</p><textarea id="m5-who" rows="2" aria-describedby="m5-who-hint" data-default=""></textarea></div>
+    <div class="field"><label for="m5-act">2. What do students produce or perform there?</label><p class="hint" id="m5-act-hint">Describe the work in a sentence, for example a ten-page paper presented to the class. Where the outcome names only thinking (analyze, explain), this sentence supplies what it leaves out.</p><textarea id="m5-act" rows="3" aria-describedby="m5-act-hint" data-default=""></textarea></div>
+    <div class="field"><label for="m5-model">3. What does an AI tool do with this kind of work?</label><p class="hint" id="m5-model-hint">Use your notes from the exercise at the start of Part 4. Say what the tool did well and what it got wrong or left out, and, where EAB's findings on AI skills in your graduates' occupations apply, what they show.</p><textarea id="m5-model" rows="4" aria-describedby="m5-model-hint" data-default=""></textarea></div></div></details><details class="outcome" id="o6" data-program="World Languages and Cultures MA"><summary><span class="o-text">1b. Locate appropriate primary and secondary sources.</span><span class="o-state" id="o6-state"></span></summary><div class="o-body">
+    <dl class="asfiled">
+      <div><dt>As filed</dt><dd class="filed">1b. Locate appropriate primary and secondary sources.</dd></div>
+      <div><dt>Program</dt><dd>World Languages and Cultures MA</dd></div>
+      <div><dt>Counted as communication</dt><dd>No. No communication term in the outcome or its objective.</dd></div>
+    </dl>
+    <button type="button" class="btn-small" onclick="copyExample(6)">Start from the worked example</button>
+    <div class="field"><label for="m6-site">1. Where do students show this outcome?</label><p class="hint" id="m6-site-hint">Name the course and the assignment, for example a capstone paper in a 400-level course.</p><textarea id="m6-site" rows="2" aria-describedby="m6-site-hint" data-default=""></textarea></div>
+    <div class="field"><label for="m6-who">Who grades it?</label><p class="hint" id="m6-who-hint">The instructor, a committee, a program review, or someone else.</p><textarea id="m6-who" rows="2" aria-describedby="m6-who-hint" data-default=""></textarea></div>
+    <div class="field"><label for="m6-act">2. What do students produce or perform there?</label><p class="hint" id="m6-act-hint">Describe the work in a sentence, for example a ten-page paper presented to the class. Where the outcome names only thinking (analyze, explain), this sentence supplies what it leaves out.</p><textarea id="m6-act" rows="3" aria-describedby="m6-act-hint" data-default=""></textarea></div>
+    <div class="field"><label for="m6-model">3. What does an AI tool do with this kind of work?</label><p class="hint" id="m6-model-hint">Use your notes from the exercise at the start of Part 4. Say what the tool did well and what it got wrong or left out, and, where EAB's findings on AI skills in your graduates' occupations apply, what they show.</p><textarea id="m6-model" rows="4" aria-describedby="m6-model-hint" data-default=""></textarea></div></div></details><details class="outcome" id="o7" data-program="World Languages and Cultures MA"><summary><span class="o-text">1c. Use the target language effectively and accurately in theoretical and analytical discourses of culture,…</span><span class="o-state" id="o7-state"></span></summary><div class="o-body">
+    <dl class="asfiled">
+      <div><dt>As filed</dt><dd class="filed">1c. Use the target language effectively and accurately in theoretical and analytical discourses of culture, literature, and/or linguistics.</dd></div>
+      <div><dt>Program</dt><dd>World Languages and Cultures MA</dd></div>
+      <div><dt>Counted as communication</dt><dd>No. No communication term in the outcome or its objective.</dd></div>
+    </dl>
+    <button type="button" class="btn-small" onclick="copyExample(7)">Start from the worked example</button>
+    <div class="field"><label for="m7-site">1. Where do students show this outcome?</label><p class="hint" id="m7-site-hint">Name the course and the assignment, for example a capstone paper in a 400-level course.</p><textarea id="m7-site" rows="2" aria-describedby="m7-site-hint" data-default=""></textarea></div>
+    <div class="field"><label for="m7-who">Who grades it?</label><p class="hint" id="m7-who-hint">The instructor, a committee, a program review, or someone else.</p><textarea id="m7-who" rows="2" aria-describedby="m7-who-hint" data-default=""></textarea></div>
+    <div class="field"><label for="m7-act">2. What do students produce or perform there?</label><p class="hint" id="m7-act-hint">Describe the work in a sentence, for example a ten-page paper presented to the class. Where the outcome names only thinking (analyze, explain), this sentence supplies what it leaves out.</p><textarea id="m7-act" rows="3" aria-describedby="m7-act-hint" data-default=""></textarea></div>
+    <div class="field"><label for="m7-model">3. What does an AI tool do with this kind of work?</label><p class="hint" id="m7-model-hint">Use your notes from the exercise at the start of Part 4. Say what the tool did well and what it got wrong or left out, and, where EAB's findings on AI skills in your graduates' occupations apply, what they show.</p><textarea id="m7-model" rows="4" aria-describedby="m7-model-hint" data-default=""></textarea></div></div></details><details class="outcome" id="o8" data-program="World Languages and Cultures MA"><summary><span class="o-text">1d. Demonstrate familiarity with processes and outlets for publication.</span><span class="o-state" id="o8-state"></span></summary><div class="o-body">
+    <dl class="asfiled">
+      <div><dt>As filed</dt><dd class="filed">1d. Demonstrate familiarity with processes and outlets for publication.</dd></div>
+      <div><dt>Program</dt><dd>World Languages and Cultures MA</dd></div>
+      <div><dt>Counted as communication</dt><dd>No. Names a genre or product without naming the communicative act. Recorded, not counted.</dd></div>
+    </dl>
+    <button type="button" class="btn-small" onclick="copyExample(8)">Start from the worked example</button>
+    <div class="field"><label for="m8-site">1. Where do students show this outcome?</label><p class="hint" id="m8-site-hint">Name the course and the assignment, for example a capstone paper in a 400-level course.</p><textarea id="m8-site" rows="2" aria-describedby="m8-site-hint" data-default=""></textarea></div>
+    <div class="field"><label for="m8-who">Who grades it?</label><p class="hint" id="m8-who-hint">The instructor, a committee, a program review, or someone else.</p><textarea id="m8-who" rows="2" aria-describedby="m8-who-hint" data-default=""></textarea></div>
+    <div class="field"><label for="m8-act">2. What do students produce or perform there?</label><p class="hint" id="m8-act-hint">Describe the work in a sentence, for example a ten-page paper presented to the class. Where the outcome names only thinking (analyze, explain), this sentence supplies what it leaves out.</p><textarea id="m8-act" rows="3" aria-describedby="m8-act-hint" data-default=""></textarea></div>
+    <div class="field"><label for="m8-model">3. What does an AI tool do with this kind of work?</label><p class="hint" id="m8-model-hint">Use your notes from the exercise at the start of Part 4. Say what the tool did well and what it got wrong or left out, and, where EAB's findings on AI skills in your graduates' occupations apply, what they show.</p><textarea id="m8-model" rows="4" aria-describedby="m8-model-hint" data-default=""></textarea></div></div></details><details class="outcome" id="o9" data-program="World Languages and Cultures MA"><summary><span class="o-text">3a. Effectively integrate the target language, literatures, and cultures into their teaching and/or research.</span><span class="o-state" id="o9-state"></span></summary><div class="o-body">
+    <dl class="asfiled">
+      <div><dt>As filed</dt><dd class="filed">3a. Effectively integrate the target language, literatures, and cultures into their teaching and/or research.</dd></div>
+      <div><dt>Program</dt><dd>World Languages and Cultures MA</dd></div>
+      <div><dt>Counted as communication</dt><dd>No. No communication term in the outcome or its objective.</dd></div>
+    </dl>
+    <button type="button" class="btn-small" onclick="copyExample(9)">Start from the worked example</button>
+    <div class="field"><label for="m9-site">1. Where do students show this outcome?</label><p class="hint" id="m9-site-hint">Name the course and the assignment, for example a capstone paper in a 400-level course.</p><textarea id="m9-site" rows="2" aria-describedby="m9-site-hint" data-default=""></textarea></div>
+    <div class="field"><label for="m9-who">Who grades it?</label><p class="hint" id="m9-who-hint">The instructor, a committee, a program review, or someone else.</p><textarea id="m9-who" rows="2" aria-describedby="m9-who-hint" data-default=""></textarea></div>
+    <div class="field"><label for="m9-act">2. What do students produce or perform there?</label><p class="hint" id="m9-act-hint">Describe the work in a sentence, for example a ten-page paper presented to the class. Where the outcome names only thinking (analyze, explain), this sentence supplies what it leaves out.</p><textarea id="m9-act" rows="3" aria-describedby="m9-act-hint" data-default=""></textarea></div>
+    <div class="field"><label for="m9-model">3. What does an AI tool do with this kind of work?</label><p class="hint" id="m9-model-hint">Use your notes from the exercise at the start of Part 4. Say what the tool did well and what it got wrong or left out, and, where EAB's findings on AI skills in your graduates' occupations apply, what they show.</p><textarea id="m9-model" rows="4" aria-describedby="m9-model-hint" data-default=""></textarea></div></div></details><details class="outcome" id="o10" data-program="World Languages and Cultures MA"><summary><span class="o-text">3b. Efficiently and effectively use leading edge technology pertinent to their fields.</span><span class="o-state" id="o10-state"></span></summary><div class="o-body">
+    <dl class="asfiled">
+      <div><dt>As filed</dt><dd class="filed">3b. Efficiently and effectively use leading edge technology pertinent to their fields.</dd></div>
+      <div><dt>Program</dt><dd>World Languages and Cultures MA</dd></div>
+      <div><dt>Counted as communication</dt><dd>No. No communication term in the outcome or its objective.</dd></div>
+    </dl>
+    <button type="button" class="btn-small" onclick="copyExample(10)">Start from the worked example</button>
+    <div class="field"><label for="m10-site">1. Where do students show this outcome?</label><p class="hint" id="m10-site-hint">Name the course and the assignment, for example a capstone paper in a 400-level course.</p><textarea id="m10-site" rows="2" aria-describedby="m10-site-hint" data-default=""></textarea></div>
+    <div class="field"><label for="m10-who">Who grades it?</label><p class="hint" id="m10-who-hint">The instructor, a committee, a program review, or someone else.</p><textarea id="m10-who" rows="2" aria-describedby="m10-who-hint" data-default=""></textarea></div>
+    <div class="field"><label for="m10-act">2. What do students produce or perform there?</label><p class="hint" id="m10-act-hint">Describe the work in a sentence, for example a ten-page paper presented to the class. Where the outcome names only thinking (analyze, explain), this sentence supplies what it leaves out.</p><textarea id="m10-act" rows="3" aria-describedby="m10-act-hint" data-default=""></textarea></div>
+    <div class="field"><label for="m10-model">3. What does an AI tool do with this kind of work?</label><p class="hint" id="m10-model-hint">Use your notes from the exercise at the start of Part 4. Say what the tool did well and what it got wrong or left out, and, where EAB's findings on AI skills in your graduates' occupations apply, what they show.</p><textarea id="m10-model" rows="4" aria-describedby="m10-model-hint" data-default=""></textarea></div></div></details><details class="outcome" id="o11" data-program="World Languages and Cultures MA"><summary><span class="o-text">3c. Develop the breadth and depth of knowledge of the cultures, literatures, and/or linguistics of the target…</span><span class="o-state" id="o11-state"></span></summary><div class="o-body">
+    <dl class="asfiled">
+      <div><dt>As filed</dt><dd class="filed">3c. Develop the breadth and depth of knowledge of the cultures, literatures, and/or linguistics of the target language needed for acceptance into a strong doctoral program.</dd></div>
+      <div><dt>Program</dt><dd>World Languages and Cultures MA</dd></div>
+      <div><dt>Counted as communication</dt><dd>No. No communication term in the outcome or its objective.</dd></div>
+    </dl>
+    <button type="button" class="btn-small" onclick="copyExample(11)">Start from the worked example</button>
+    <div class="field"><label for="m11-site">1. Where do students show this outcome?</label><p class="hint" id="m11-site-hint">Name the course and the assignment, for example a capstone paper in a 400-level course.</p><textarea id="m11-site" rows="2" aria-describedby="m11-site-hint" data-default=""></textarea></div>
+    <div class="field"><label for="m11-who">Who grades it?</label><p class="hint" id="m11-who-hint">The instructor, a committee, a program review, or someone else.</p><textarea id="m11-who" rows="2" aria-describedby="m11-who-hint" data-default=""></textarea></div>
+    <div class="field"><label for="m11-act">2. What do students produce or perform there?</label><p class="hint" id="m11-act-hint">Describe the work in a sentence, for example a ten-page paper presented to the class. Where the outcome names only thinking (analyze, explain), this sentence supplies what it leaves out.</p><textarea id="m11-act" rows="3" aria-describedby="m11-act-hint" data-default=""></textarea></div>
+    <div class="field"><label for="m11-model">3. What does an AI tool do with this kind of work?</label><p class="hint" id="m11-model-hint">Use your notes from the exercise at the start of Part 4. Say what the tool did well and what it got wrong or left out, and, where EAB's findings on AI skills in your graduates' occupations apply, what they show.</p><textarea id="m11-model" rows="4" aria-describedby="m11-model-hint" data-default=""></textarea></div></div></details><details class="outcome" id="o12" data-program="World Languages and Cultures MA"><summary><span class="o-text">3d. Provide leadership and demonstrate professional development at the local, state, and regional levels for the…</span><span class="o-state" id="o12-state"></span></summary><div class="o-body">
+    <dl class="asfiled">
+      <div><dt>As filed</dt><dd class="filed">3d. Provide leadership and demonstrate professional development at the local, state, and regional levels for the improvement of education in foreign languages, cultures, and literatures.</dd></div>
+      <div><dt>Program</dt><dd>World Languages and Cultures MA</dd></div>
+      <div><dt>Counted as communication</dt><dd>No. No communication term in the outcome or its objective.</dd></div>
+    </dl>
+    <button type="button" class="btn-small" onclick="copyExample(12)">Start from the worked example</button>
+    <div class="field"><label for="m12-site">1. Where do students show this outcome?</label><p class="hint" id="m12-site-hint">Name the course and the assignment, for example a capstone paper in a 400-level course.</p><textarea id="m12-site" rows="2" aria-describedby="m12-site-hint" data-default=""></textarea></div>
+    <div class="field"><label for="m12-who">Who grades it?</label><p class="hint" id="m12-who-hint">The instructor, a committee, a program review, or someone else.</p><textarea id="m12-who" rows="2" aria-describedby="m12-who-hint" data-default=""></textarea></div>
+    <div class="field"><label for="m12-act">2. What do students produce or perform there?</label><p class="hint" id="m12-act-hint">Describe the work in a sentence, for example a ten-page paper presented to the class. Where the outcome names only thinking (analyze, explain), this sentence supplies what it leaves out.</p><textarea id="m12-act" rows="3" aria-describedby="m12-act-hint" data-default=""></textarea></div>
+    <div class="field"><label for="m12-model">3. What does an AI tool do with this kind of work?</label><p class="hint" id="m12-model-hint">Use your notes from the exercise at the start of Part 4. Say what the tool did well and what it got wrong or left out, and, where EAB's findings on AI skills in your graduates' occupations apply, what they show.</p><textarea id="m12-model" rows="4" aria-describedby="m12-model-hint" data-default=""></textarea></div></div></details>
+  <p class="stuck">Stuck on this part? Email Kirsti Cole at <a href="mailto:kkcole2@ncsu.edu">kkcole2@ncsu.edu</a>.</p>
+
+  <h2 id="lab"><span class="part">Part 5 · Lab</span>Decisions</h2>
+  <p class="time">The Lab sessions, February and March.</p>
+  <p class="small">The program chosen under Who you are applies here as well.</p>
+  <p>In the Lab, the group answers the fourth question for each outcome: a decision, the reason in the discipline's terms, and what the decision becomes in writing. The Lab counts refusal with a reason as a decision. The answer to question 2 from Part 4 appears above each decision for reference.</p>
+  <dl class="decisions"><div><dt>Use</dt><dd>Students are permitted to use AI for the act, and they disclose what the tool did.</dd></div><div><dt>Limit</dt><dd>Students are permitted to use AI for named parts of the act, do the rest themselves, and state what the tool supplied.</dd></div><div><dt>Refuse</dt><dd>Students do the act without AI, and the program states its reason.</dd></div></dl>
+  <h3 class="prog-h" id="lab-wlen-101-and-wlen-201-course-outcomes" data-program="WLEN 101 and WLEN 201 (course outcomes)">WLEN 101 and WLEN 201 (course outcomes) <span class="prog-count">2 rows</span></h3><p class="prog-note" data-program="WLEN 101 and WLEN 201 (course outcomes)">Enter one outcome from each common syllabus in the box under the first question. WLEN students write and speak in a language they are still acquiring, which is where translation and editing tools enter first.</p><details class="outcome" id="d1" data-program="WLEN 101 and WLEN 201 (course outcomes)"><summary><span class="o-text">WLEN 101, Academic Writing and Research: a course outcome entered from the common syllabus, since the university…</span><span class="o-state" id="d1-state"></span></summary><div class="o-body">
+    <p class="filed-small">WLEN 101 and WLEN 201 (course outcomes): WLEN 101, Academic Writing and Research: a course outcome entered from the common syllabus, since the university export holds program outcomes only.</p>
+    <p class="mirror" id="d1-act-mirror" aria-live="polite"></p>
+    <div class="field"><label for="d1-decision">4. The decision</label>
+      <select id="d1-decision"><option value="">Not yet decided</option><option>Use</option><option>Limit</option><option>Refuse</option></select><p class="hint">Use, Limit, and Refuse are defined above the first decision in Part 5.</p></div>
+    <div class="field"><label for="d1-reason">Why, in your discipline's terms</label><p class="hint" id="d1-reason-hint">The Lab treats a decision as finished once it has a reason.</p><textarea id="d1-reason" rows="4" aria-describedby="d1-reason-hint" data-default=""></textarea></div>
+    <div class="field"><label for="d1-product">What the decision becomes</label><p class="hint" id="d1-product-hint">A revised outcome, a policy for one assignment, a rubric criterion, or a line in the program's statement.</p><textarea id="d1-product" rows="2" aria-describedby="d1-product-hint" data-default=""></textarea></div>
+    <div class="field"><label for="d1-owner">Who writes it, and by when</label><textarea id="d1-owner" rows="1" data-default=""></textarea></div></div></details><details class="outcome" id="d2" data-program="WLEN 101 and WLEN 201 (course outcomes)"><summary><span class="o-text">WLEN 201, Oral Communication in English for International Students: a course outcome entered from the common…</span><span class="o-state" id="d2-state"></span></summary><div class="o-body">
+    <p class="filed-small">WLEN 101 and WLEN 201 (course outcomes): WLEN 201, Oral Communication in English for International Students: a course outcome entered from the common syllabus, since the university export holds…</p>
+    <p class="mirror" id="d2-act-mirror" aria-live="polite"></p>
+    <div class="field"><label for="d2-decision">4. The decision</label>
+      <select id="d2-decision"><option value="">Not yet decided</option><option>Use</option><option>Limit</option><option>Refuse</option></select><p class="hint">Use, Limit, and Refuse are defined above the first decision in Part 5.</p></div>
+    <div class="field"><label for="d2-reason">Why, in your discipline's terms</label><p class="hint" id="d2-reason-hint">The Lab treats a decision as finished once it has a reason.</p><textarea id="d2-reason" rows="4" aria-describedby="d2-reason-hint" data-default=""></textarea></div>
+    <div class="field"><label for="d2-product">What the decision becomes</label><p class="hint" id="d2-product-hint">A revised outcome, a policy for one assignment, a rubric criterion, or a line in the program's statement.</p><textarea id="d2-product" rows="2" aria-describedby="d2-product-hint" data-default=""></textarea></div>
+    <div class="field"><label for="d2-owner">Who writes it, and by when</label><textarea id="d2-owner" rows="1" data-default=""></textarea></div></div></details><h3 class="prog-h" id="lab-world-languages-and-cultures-ba" data-program="World Languages and Cultures BA">World Languages and Cultures BA <span class="prog-count">2 outcomes</span></h3><details class="outcome" id="d3" data-program="World Languages and Cultures BA"><summary><span class="o-text">1a. Deliver oral (spoken) messages that reflect what learners can handle with regard to content, context, accuracy,…</span><span class="o-state" id="d3-state"></span></summary><div class="o-body">
+    <p class="filed-small">World Languages and Cultures BA: 1a. Deliver oral (spoken) messages that reflect what learners can handle with regard to content, context, accuracy, &amp; discourse types assoc. with speaking…</p>
+    <p class="mirror" id="d3-act-mirror" aria-live="polite"></p>
+    <div class="field"><label for="d3-decision">4. The decision</label>
+      <select id="d3-decision"><option value="">Not yet decided</option><option>Use</option><option>Limit</option><option>Refuse</option></select><p class="hint">Use, Limit, and Refuse are defined above the first decision in Part 5.</p></div>
+    <div class="field"><label for="d3-reason">Why, in your discipline's terms</label><p class="hint" id="d3-reason-hint">The Lab treats a decision as finished once it has a reason.</p><textarea id="d3-reason" rows="4" aria-describedby="d3-reason-hint" data-default=""></textarea></div>
+    <div class="field"><label for="d3-product">What the decision becomes</label><p class="hint" id="d3-product-hint">A revised outcome, a policy for one assignment, a rubric criterion, or a line in the program's statement.</p><textarea id="d3-product" rows="2" aria-describedby="d3-product-hint" data-default=""></textarea></div>
+    <div class="field"><label for="d3-owner">Who writes it, and by when</label><textarea id="d3-owner" rows="1" data-default=""></textarea></div></div></details><details class="outcome" id="d4" data-program="World Languages and Cultures BA"><summary><span class="o-text">2a. Deliver written messages that reflect the content, context, accuracy, and discourse types expected at the…</span><span class="o-state" id="d4-state"></span></summary><div class="o-body">
+    <p class="filed-small">World Languages and Cultures BA: 2a. Deliver written messages that reflect the content, context, accuracy, and discourse types expected at the Intermediate High ACTFL Proficiency Level of…</p>
+    <p class="mirror" id="d4-act-mirror" aria-live="polite"></p>
+    <div class="field"><label for="d4-decision">4. The decision</label>
+      <select id="d4-decision"><option value="">Not yet decided</option><option>Use</option><option>Limit</option><option>Refuse</option></select><p class="hint">Use, Limit, and Refuse are defined above the first decision in Part 5.</p></div>
+    <div class="field"><label for="d4-reason">Why, in your discipline's terms</label><p class="hint" id="d4-reason-hint">The Lab treats a decision as finished once it has a reason.</p><textarea id="d4-reason" rows="4" aria-describedby="d4-reason-hint" data-default=""></textarea></div>
+    <div class="field"><label for="d4-product">What the decision becomes</label><p class="hint" id="d4-product-hint">A revised outcome, a policy for one assignment, a rubric criterion, or a line in the program's statement.</p><textarea id="d4-product" rows="2" aria-describedby="d4-product-hint" data-default=""></textarea></div>
+    <div class="field"><label for="d4-owner">Who writes it, and by when</label><textarea id="d4-owner" rows="1" data-default=""></textarea></div></div></details><h3 class="prog-h" id="lab-world-languages-and-cultures-ma" data-program="World Languages and Cultures MA">World Languages and Cultures MA <span class="prog-count">8 outcomes</span></h3><details class="outcome" id="d5" data-program="World Languages and Cultures MA"><summary><span class="o-text">1a. Critically analyze texts and other media.</span><span class="o-state" id="d5-state"></span></summary><div class="o-body">
+    <p class="filed-small">World Languages and Cultures MA: 1a. Critically analyze texts and other media.</p>
+    <p class="mirror" id="d5-act-mirror" aria-live="polite"></p>
+    <div class="field"><label for="d5-decision">4. The decision</label>
+      <select id="d5-decision"><option value="">Not yet decided</option><option>Use</option><option>Limit</option><option>Refuse</option></select><p class="hint">Use, Limit, and Refuse are defined above the first decision in Part 5.</p></div>
+    <div class="field"><label for="d5-reason">Why, in your discipline's terms</label><p class="hint" id="d5-reason-hint">The Lab treats a decision as finished once it has a reason.</p><textarea id="d5-reason" rows="4" aria-describedby="d5-reason-hint" data-default=""></textarea></div>
+    <div class="field"><label for="d5-product">What the decision becomes</label><p class="hint" id="d5-product-hint">A revised outcome, a policy for one assignment, a rubric criterion, or a line in the program's statement.</p><textarea id="d5-product" rows="2" aria-describedby="d5-product-hint" data-default=""></textarea></div>
+    <div class="field"><label for="d5-owner">Who writes it, and by when</label><textarea id="d5-owner" rows="1" data-default=""></textarea></div></div></details><details class="outcome" id="d6" data-program="World Languages and Cultures MA"><summary><span class="o-text">1b. Locate appropriate primary and secondary sources.</span><span class="o-state" id="d6-state"></span></summary><div class="o-body">
+    <p class="filed-small">World Languages and Cultures MA: 1b. Locate appropriate primary and secondary sources.</p>
+    <p class="mirror" id="d6-act-mirror" aria-live="polite"></p>
+    <div class="field"><label for="d6-decision">4. The decision</label>
+      <select id="d6-decision"><option value="">Not yet decided</option><option>Use</option><option>Limit</option><option>Refuse</option></select><p class="hint">Use, Limit, and Refuse are defined above the first decision in Part 5.</p></div>
+    <div class="field"><label for="d6-reason">Why, in your discipline's terms</label><p class="hint" id="d6-reason-hint">The Lab treats a decision as finished once it has a reason.</p><textarea id="d6-reason" rows="4" aria-describedby="d6-reason-hint" data-default=""></textarea></div>
+    <div class="field"><label for="d6-product">What the decision becomes</label><p class="hint" id="d6-product-hint">A revised outcome, a policy for one assignment, a rubric criterion, or a line in the program's statement.</p><textarea id="d6-product" rows="2" aria-describedby="d6-product-hint" data-default=""></textarea></div>
+    <div class="field"><label for="d6-owner">Who writes it, and by when</label><textarea id="d6-owner" rows="1" data-default=""></textarea></div></div></details><details class="outcome" id="d7" data-program="World Languages and Cultures MA"><summary><span class="o-text">1c. Use the target language effectively and accurately in theoretical and analytical discourses of culture,…</span><span class="o-state" id="d7-state"></span></summary><div class="o-body">
+    <p class="filed-small">World Languages and Cultures MA: 1c. Use the target language effectively and accurately in theoretical and analytical discourses of culture, literature, and/or linguistics.</p>
+    <p class="mirror" id="d7-act-mirror" aria-live="polite"></p>
+    <div class="field"><label for="d7-decision">4. The decision</label>
+      <select id="d7-decision"><option value="">Not yet decided</option><option>Use</option><option>Limit</option><option>Refuse</option></select><p class="hint">Use, Limit, and Refuse are defined above the first decision in Part 5.</p></div>
+    <div class="field"><label for="d7-reason">Why, in your discipline's terms</label><p class="hint" id="d7-reason-hint">The Lab treats a decision as finished once it has a reason.</p><textarea id="d7-reason" rows="4" aria-describedby="d7-reason-hint" data-default=""></textarea></div>
+    <div class="field"><label for="d7-product">What the decision becomes</label><p class="hint" id="d7-product-hint">A revised outcome, a policy for one assignment, a rubric criterion, or a line in the program's statement.</p><textarea id="d7-product" rows="2" aria-describedby="d7-product-hint" data-default=""></textarea></div>
+    <div class="field"><label for="d7-owner">Who writes it, and by when</label><textarea id="d7-owner" rows="1" data-default=""></textarea></div></div></details><details class="outcome" id="d8" data-program="World Languages and Cultures MA"><summary><span class="o-text">1d. Demonstrate familiarity with processes and outlets for publication.</span><span class="o-state" id="d8-state"></span></summary><div class="o-body">
+    <p class="filed-small">World Languages and Cultures MA: 1d. Demonstrate familiarity with processes and outlets for publication.</p>
+    <p class="mirror" id="d8-act-mirror" aria-live="polite"></p>
+    <div class="field"><label for="d8-decision">4. The decision</label>
+      <select id="d8-decision"><option value="">Not yet decided</option><option>Use</option><option>Limit</option><option>Refuse</option></select><p class="hint">Use, Limit, and Refuse are defined above the first decision in Part 5.</p></div>
+    <div class="field"><label for="d8-reason">Why, in your discipline's terms</label><p class="hint" id="d8-reason-hint">The Lab treats a decision as finished once it has a reason.</p><textarea id="d8-reason" rows="4" aria-describedby="d8-reason-hint" data-default=""></textarea></div>
+    <div class="field"><label for="d8-product">What the decision becomes</label><p class="hint" id="d8-product-hint">A revised outcome, a policy for one assignment, a rubric criterion, or a line in the program's statement.</p><textarea id="d8-product" rows="2" aria-describedby="d8-product-hint" data-default=""></textarea></div>
+    <div class="field"><label for="d8-owner">Who writes it, and by when</label><textarea id="d8-owner" rows="1" data-default=""></textarea></div></div></details><details class="outcome" id="d9" data-program="World Languages and Cultures MA"><summary><span class="o-text">3a. Effectively integrate the target language, literatures, and cultures into their teaching and/or research.</span><span class="o-state" id="d9-state"></span></summary><div class="o-body">
+    <p class="filed-small">World Languages and Cultures MA: 3a. Effectively integrate the target language, literatures, and cultures into their teaching and/or research.</p>
+    <p class="mirror" id="d9-act-mirror" aria-live="polite"></p>
+    <div class="field"><label for="d9-decision">4. The decision</label>
+      <select id="d9-decision"><option value="">Not yet decided</option><option>Use</option><option>Limit</option><option>Refuse</option></select><p class="hint">Use, Limit, and Refuse are defined above the first decision in Part 5.</p></div>
+    <div class="field"><label for="d9-reason">Why, in your discipline's terms</label><p class="hint" id="d9-reason-hint">The Lab treats a decision as finished once it has a reason.</p><textarea id="d9-reason" rows="4" aria-describedby="d9-reason-hint" data-default=""></textarea></div>
+    <div class="field"><label for="d9-product">What the decision becomes</label><p class="hint" id="d9-product-hint">A revised outcome, a policy for one assignment, a rubric criterion, or a line in the program's statement.</p><textarea id="d9-product" rows="2" aria-describedby="d9-product-hint" data-default=""></textarea></div>
+    <div class="field"><label for="d9-owner">Who writes it, and by when</label><textarea id="d9-owner" rows="1" data-default=""></textarea></div></div></details><details class="outcome" id="d10" data-program="World Languages and Cultures MA"><summary><span class="o-text">3b. Efficiently and effectively use leading edge technology pertinent to their fields.</span><span class="o-state" id="d10-state"></span></summary><div class="o-body">
+    <p class="filed-small">World Languages and Cultures MA: 3b. Efficiently and effectively use leading edge technology pertinent to their fields.</p>
+    <p class="mirror" id="d10-act-mirror" aria-live="polite"></p>
+    <div class="field"><label for="d10-decision">4. The decision</label>
+      <select id="d10-decision"><option value="">Not yet decided</option><option>Use</option><option>Limit</option><option>Refuse</option></select><p class="hint">Use, Limit, and Refuse are defined above the first decision in Part 5.</p></div>
+    <div class="field"><label for="d10-reason">Why, in your discipline's terms</label><p class="hint" id="d10-reason-hint">The Lab treats a decision as finished once it has a reason.</p><textarea id="d10-reason" rows="4" aria-describedby="d10-reason-hint" data-default=""></textarea></div>
+    <div class="field"><label for="d10-product">What the decision becomes</label><p class="hint" id="d10-product-hint">A revised outcome, a policy for one assignment, a rubric criterion, or a line in the program's statement.</p><textarea id="d10-product" rows="2" aria-describedby="d10-product-hint" data-default=""></textarea></div>
+    <div class="field"><label for="d10-owner">Who writes it, and by when</label><textarea id="d10-owner" rows="1" data-default=""></textarea></div></div></details><details class="outcome" id="d11" data-program="World Languages and Cultures MA"><summary><span class="o-text">3c. Develop the breadth and depth of knowledge of the cultures, literatures, and/or linguistics of the target…</span><span class="o-state" id="d11-state"></span></summary><div class="o-body">
+    <p class="filed-small">World Languages and Cultures MA: 3c. Develop the breadth and depth of knowledge of the cultures, literatures, and/or linguistics of the target language needed for acceptance into a strong…</p>
+    <p class="mirror" id="d11-act-mirror" aria-live="polite"></p>
+    <div class="field"><label for="d11-decision">4. The decision</label>
+      <select id="d11-decision"><option value="">Not yet decided</option><option>Use</option><option>Limit</option><option>Refuse</option></select><p class="hint">Use, Limit, and Refuse are defined above the first decision in Part 5.</p></div>
+    <div class="field"><label for="d11-reason">Why, in your discipline's terms</label><p class="hint" id="d11-reason-hint">The Lab treats a decision as finished once it has a reason.</p><textarea id="d11-reason" rows="4" aria-describedby="d11-reason-hint" data-default=""></textarea></div>
+    <div class="field"><label for="d11-product">What the decision becomes</label><p class="hint" id="d11-product-hint">A revised outcome, a policy for one assignment, a rubric criterion, or a line in the program's statement.</p><textarea id="d11-product" rows="2" aria-describedby="d11-product-hint" data-default=""></textarea></div>
+    <div class="field"><label for="d11-owner">Who writes it, and by when</label><textarea id="d11-owner" rows="1" data-default=""></textarea></div></div></details><details class="outcome" id="d12" data-program="World Languages and Cultures MA"><summary><span class="o-text">3d. Provide leadership and demonstrate professional development at the local, state, and regional levels for the…</span><span class="o-state" id="d12-state"></span></summary><div class="o-body">
+    <p class="filed-small">World Languages and Cultures MA: 3d. Provide leadership and demonstrate professional development at the local, state, and regional levels for the improvement of education in foreign…</p>
+    <p class="mirror" id="d12-act-mirror" aria-live="polite"></p>
+    <div class="field"><label for="d12-decision">4. The decision</label>
+      <select id="d12-decision"><option value="">Not yet decided</option><option>Use</option><option>Limit</option><option>Refuse</option></select><p class="hint">Use, Limit, and Refuse are defined above the first decision in Part 5.</p></div>
+    <div class="field"><label for="d12-reason">Why, in your discipline's terms</label><p class="hint" id="d12-reason-hint">The Lab treats a decision as finished once it has a reason.</p><textarea id="d12-reason" rows="4" aria-describedby="d12-reason-hint" data-default=""></textarea></div>
+    <div class="field"><label for="d12-product">What the decision becomes</label><p class="hint" id="d12-product-hint">A revised outcome, a policy for one assignment, a rubric criterion, or a line in the program's statement.</p><textarea id="d12-product" rows="2" aria-describedby="d12-product-hint" data-default=""></textarea></div>
+    <div class="field"><label for="d12-owner">Who writes it, and by when</label><textarea id="d12-owner" rows="1" data-default=""></textarea></div></div></details>
+
+  <h2 id="products">Products</h2>
+  <p>Each decision becomes one of four products. Insert a frame, then rewrite it in your program's words.</p>
+  <details class="panel"><summary>Five principles for durable policy language</summary><div class="panel-body"><ol><li><strong>Scope terms by function.</strong> Define AI by what it does (generates text, produces images, automates tasks), since product names date within a term.</li><li><strong>Date the policy.</strong> State the term the policy covers and commit to revision.</li><li><strong>Name the revision trigger.</strong> Say what would prompt an update: new tools, new institutional guidance, or evidence of the policy producing the wrong outcomes.</li><li><strong>Separate principle from prohibition.</strong> State the commitment (what the program develops and assesses) apart from the rule (which functions are barred this term), because the commitment outlasts any one term&#x27;s rule.</li><li><strong>Give the reason.</strong> A policy with its reason is easier to follow, and a later reviewer knows what to keep when the tools change.</li></ol></div></details>
+  
+    <div class="product">
+      <h3>Revised outcome</h3>
+      <p class="hint">For an outcome naming only the thinking. Name the act, the object, the audience, and the student&#x27;s accountability for AI decisions.</p>
+      <div class="field"><label for="prod-outcome">Your text</label>
+      <textarea id="prod-outcome" rows="5" data-frame="Students will [act] [object] for [audience], and will state the reasons for their decisions about AI use in doing so."></textarea></div>
+      <button type="button" class="btn-small" onclick="insertFrame('prod-outcome')">Insert the frame to fill in</button>
+    </div>
+    <div class="product">
+      <h3>Assignment-level AI policy</h3>
+      <p class="hint">Write one policy for each assignment, with its reason, since a general syllabus clause gives students no reason tied to the task.</p>
+      <div class="field"><label for="prod-policy">Your text</label>
+      <textarea id="prod-policy" rows="5" data-frame="Assignment: [ ].
+Permitted: [function].
+Limited: [function], because [ ].
+Refused: [function], because [ ].
+Disclosure: students note what was used and how, as a source is cited.
+Accommodation: [path, from the start].
+In effect for [term]. Reviewed [date]. Revised when [trigger]."></textarea></div>
+      <button type="button" class="btn-small" onclick="insertFrame('prod-policy')">Insert the frame to fill in</button>
+    </div>
+    <div class="product">
+      <h3>Rubric criterion for reasoning about use</h3>
+      <p class="hint">The criterion grades the student&#x27;s reasoning about use, so a student who refuses AI and gives reasons meets it.</p>
+      <div class="field"><label for="prod-rubric">Your text</label>
+      <textarea id="prod-rubric" rows="5" data-frame="Criteria: names the function used, gives reasons tied to the task, identifies what the output left out, states what the student did and why.
+Levels: [ ]."></textarea></div>
+      <button type="button" class="btn-small" onclick="insertFrame('prod-rubric')">Insert the frame to fill in</button>
+    </div>
+    <div class="product">
+      <h3>Program philosophy of use</h3>
+      <p class="hint">One page recording the program&#x27;s decisions and their reasons, kept as the Lab&#x27;s written record.</p>
+      <div class="field"><label for="prod-philosophy">Your text</label>
+      <textarea id="prod-philosophy" rows="5" data-frame="In [program], [acts] are the judgment the degree certifies. We [use, limit, refuse] AI for [acts] because [reasons grounded in the discipline]. Students are accountable for [ ]. Reviewed [when]."></textarea></div>
+      <button type="button" class="btn-small" onclick="insertFrame('prod-philosophy')">Insert the frame to fill in</button>
+    </div>
+    <div class="product">
+      <h3>Assessment plan update</h3>
+      <p class="hint">Once the unit adopts a revised outcome, the same wording goes into the program&#x27;s assessment plan, so the outcome on file with the university matches the one the faculty decided.</p>
+      <div class="field"><label for="prod-assess">Your text</label>
+      <textarea id="prod-assess" rows="5" data-frame="Outcome as revised: [ ].
+Where it is assessed: [course and assignment].
+Measure: [rubric criterion or other evidence].
+Target: [ ].
+Who reports, and when: [ ]."></textarea></div>
+      <button type="button" class="btn-small" onclick="insertFrame('prod-assess')">Insert the frame to fill in</button>
+    </div>
+    <div class="product">
+      <h3>Statement on translation and AI tools for WLEN and language courses</h3>
+      <p class="hint">One statement every section shares, separating dictionaries, translation, and generation, which the peer rules fold together.</p>
+      <div class="field"><label for="prod-course-wlen">Your text</label>
+      <textarea id="prod-course-wlen" rows="6" data-frame="In [course], students [write, speak, read] in [language]. Dictionaries are [permitted]. Translation tools are [permitted, limited, refused] for [functions]. Generative and editing tools are [permitted, limited, refused] for [functions], because [reasons in the department&#x27;s terms: acquisition, proficiency, culture].
+Practice and graded work: [what differs].
+Disclosure: [what students state].
+In effect for [term]. Reviewed [date]."></textarea></div>
+      <button type="button" class="btn-small" onclick="insertFrame('prod-course-wlen')">Insert the frame to fill in</button>
+    </div>
+  <p class="stuck">Stuck on this part? Email Kirsti Cole at <a href="mailto:kkcole2@ncsu.edu">kkcole2@ncsu.edu</a>.</p>
+
+  <h2 id="rows">Your group's rows</h2>
+  <p>The table gathers the group's map and decisions, one row per outcome, as the recorder enters them. Nothing needs copying anywhere, since the rows go to CWSP with the workbook when the recorder submits, and the recorder receives a copy by email.</p>
+  <button type="button" class="btn-small" onclick="renderRows()">Refresh the table</button>
+  <button type="button" class="btn-small" onclick="downloadRows()">Download as a spreadsheet</button>
+  <div id="rows-table" class="table-wrap" tabindex="0" role="region" aria-label="Your group's rows"></div>
+
+  <h2 id="submit">Submit to CWSP</h2>
+  <p>After the group submits, CWSP writes to the recorder to confirm the workbook arrived and to offer the group a follow-up meeting. CWSP also files the workbook in the record of the AI Writing and Speaking Studio, where it supports the unit's later work with CWSP. The department keeps the copy emailed to the recorder. With the permission below, CWSP draws on the workbook, without names, in its reports to CHASS and as an example for other units.</p>
+  <div class="activity">
+    <div class="field"><label for="sub-notes">Anything CWSP should know before the next session</label><textarea id="sub-notes" rows="3" data-default=""></textarea></div>
+    <div class="consent">
+      <input type="checkbox" id="p-permission">
+      <label for="p-permission">CWSP has my permission to use what I submit, without my name, in its reports to CHASS and the AI Hub working group, in presentations and publications about the Accelerator, and as examples for other units. I withdraw this permission at any time by emailing kkcole2@ncsu.edu.</label>
+    </div>
+    <p class="hint">If the box stays empty, the submission still reaches CWSP, which then uses it only to support your unit.</p>
+    <button type="button" class="btn-submit" id="submit-btn" onclick="submitWork()">Submit to CWSP</button>
+    <p class="req-note" id="req-note" role="alert"></p>
+    <p class="submit-status" id="submit-status" role="status"></p>
+  </div>
+</main>
+</div>
+
+<footer class="site-footer">
+  <p>The CHASS Curriculum Accelerator is supported by the <a href="https://go.ncsu.edu/cwsp" target="_blank" rel="noopener">NC State Campus Writing and Speaking Program<span class="sr-only"> (opens in a new window)</span></a> · <a href="mailto:kkcole2@ncsu.edu">kkcole2@ncsu.edu</a></p>
+</footer>
+
+<script>
+const SCRIPT_URL = 'https://script.google.com/macros/s/AKfycbxNTj5zUq93DTE6M8zV73jibkZ4-rnYqhK5uHd8lNby9M62XzuXvttBMZTSAYTQWqTE/exec';
+const KEY = 'acc-world-languages:';
+const MODULE = 'accelerator-world languages and cultures';
+const UNIT = "World Languages and Cultures";
+const OUTCOMES = ["WLEN 101, Academic Writing and Research: a course outcome entered from the common syllabus, since the university export holds program outcomes only.", "WLEN 201, Oral Communication in English for International Students: a course outcome entered from the common syllabus, since the university export holds program outcomes only.", "1a. Deliver oral (spoken) messages that reflect what learners can handle with regard to content, context, accuracy, & discourse types assoc. with speaking in the target language at the Intermediate High level from the ACTFL Proficiency Guidelines (2012).", "2a. Deliver written messages that reflect the content, context, accuracy, and discourse types expected at the Intermediate High ACTFL Proficiency Level of written communication in the target language.", "1a. Critically analyze texts and other media.", "1b. Locate appropriate primary and secondary sources.", "1c. Use the target language effectively and accurately in theoretical and analytical discourses of culture, literature, and/or linguistics.", "1d. Demonstrate familiarity with processes and outlets for publication.", "3a. Effectively integrate the target language, literatures, and cultures into their teaching and/or research.", "3b. Efficiently and effectively use leading edge technology pertinent to their fields.", "3c. Develop the breadth and depth of knowledge of the cultures, literatures, and/or linguistics of the target language needed for acceptance into a strong doctoral program.", "3d. Provide leadership and demonstrate professional development at the local, state, and regional levels for the improvement of education in foreign languages, cultures, and literatures."];
+const OUTCOME_META = [["WLEN 101 and WLEN 201 (course outcomes)", "Not filed"], ["WLEN 101 and WLEN 201 (course outcomes)", "Not filed"], ["World Languages and Cultures BA", "Yes"], ["World Languages and Cultures BA", "Yes"], ["World Languages and Cultures MA", "Yes"], ["World Languages and Cultures MA", "No"], ["World Languages and Cultures MA", "No"], ["World Languages and Cultures MA", "No"], ["World Languages and Cultures MA", "No"], ["World Languages and Cultures MA", "No"], ["World Languages and Cultures MA", "No"], ["World Languages and Cultures MA", "No"]];
+const EXAMPLE = {"site": "Upper-level language courses: the writing assignments and the written portion of the proficiency assessment", "who": "The course instructor, against the ACTFL descriptors", "act": "Write a sustained message in the target language (a letter, a narrative, an opinion piece) for a named reader", "model": "A translation tool or a model turns an English draft into fluent target-language prose at or above the Intermediate High level in seconds, and an editing tool corrects agreement and tense in a draft the student wrote. Either way the page shows a proficiency the student has not reached, and the descriptor the outcome names no longer describes the writer."};
+const DEFAULT_PROGRAM = "WLEN 101 and WLEN 201 (course outcomes)";
+</script>
+<script src="js/workbook.js?v=14"></script>
+</body>
+</html>

@@ -237,6 +237,10 @@ def build(u):
   {''.join(f'<p>{e(x)}</p>' for x in pr.get('notes', []))}
 '''
 
+    RECORDER_DEFAULT = f'''Because the workbook saves in one web browser at a time, the department head names one recorder (often the head), who keeps the unit's copy and types for the group during and between sessions. Everyone else reads the same pages. Other members keep their own notes, on paper or in a document of their own, and bring them to the session, since the workbook in the recorder's browser holds the group's one copy. The submitted workbook is the record CWSP keeps, and the recorder receives a copy by email for the department.'''
+    START_DEFAULT = f'''<li><strong>Department head.</strong> At the kickoff on December 8, read <a href="#policy">Part 3</a> and the program summaries in <a href="#baseline">Part 2</a>, then name a recorder and send the name to <a href="mailto:kkcole2@ncsu.edu">kkcole2@ncsu.edu</a>.</li>
+      <li><strong>Recorder.</strong> Choose Recorder under <a href="#who">Who you are</a>, type for the group during sessions, save a draft after each one, and select Submit when the group finishes.</li>
+      <li><strong>Working group member.</strong> At the kickoff on December 8, begin <a href="#literacy">Part 1</a> and <a href="#baseline">Part 2</a>, try one of your own assignments as <a href="#tryit">Part 4</a> describes, and bring one document of your own to the Lab sessions, where the group drafts AI policies from real course materials: the assignment sheet for the assignment you tried, the AI statement in a syllabus you teach, the grading rubric for a major assignment, or a program document such as thesis or capstone guidelines or a page of the graduate handbook{(", or the syllabus for STS 214 or the STS 403 capstone" if u["slug"]=="sts" else "")}.</li>'''
     return f'''<!DOCTYPE html>
 <html lang="en">
 <head>
@@ -256,7 +260,7 @@ def build(u):
   <p class="brand-sub">CHASS Curriculum Accelerator · {e(u["unit"])}</p>
   <nav class="site-links" aria-label="Site">
     <a href="guide.html">Reader's guide</a>
-    <details class="dd"><summary>Workbooks</summary><div class="ddp"><a href="english.html">English</a><a href="psychology.html">Psychology</a><a href="sts.html">Science, Technology and Society</a></div></details>
+    <details class="dd"><summary>Workbooks</summary><div class="ddp"><a href="english.html">English</a><a href="psychology.html">Psychology</a><a href="sts.html">Science, Technology and Society</a><a href="communication.html">Communication</a><a href="world-languages.html">World Languages and Cultures</a></div></details>
     <a href="../ai-policy-lab.html">AI Policy Lab</a>
     <a href="../ai_literacy_unified.html">AI literacy framework</a>
   </nav>
@@ -314,14 +318,12 @@ def build(u):
 <main class="wb-main" id="main">
   <p class="eyebrow">Campus Writing and Speaking Program · CHASS Curriculum Accelerator</p>
   <h1>{e(u["unit"])}: AI Literacy and Policy Workbook</h1>
-  <p class="lede">This workbook is for the {e(u["short"])} {e(G)} and its department head, including members who have not worked on learning outcomes or AI policy before. Working through it, the group decides what the program does about AI for each of its learning outcomes, and CWSP has already filled in the unit's record and the policy research.</p>
+  <p class="lede">{u.get("lede") or ('This workbook is for the ' + e(u["short"]) + ' ' + e(G) + ' and its department head, including members who have not worked on learning outcomes or AI policy before. Working through it, the group decides what the program does about AI for each of its learning outcomes, and CWSP has already filled in the unit' + "'" + 's record and the policy research.')}</p>
   <div id="banner-slot"></div>
   <div class="start-here" id="start">
     <h2 class="files-h">Start here</h2>
     <ul class="start-list">
-      <li><strong>Department head.</strong> At the kickoff on December 8, read <a href="#policy">Part 3</a> and the program summaries in <a href="#baseline">Part 2</a>, then name a recorder and send the name to <a href="mailto:kkcole2@ncsu.edu">kkcole2@ncsu.edu</a>.</li>
-      <li><strong>Recorder.</strong> Choose Recorder under <a href="#who">Who you are</a>, type for the group during sessions, save a draft after each one, and select Submit when the group finishes.</li>
-      <li><strong>Working group member.</strong> At the kickoff on December 8, begin <a href="#literacy">Part 1</a> and <a href="#baseline">Part 2</a>, try one of your own assignments as <a href="#tryit">Part 4</a> describes, and bring one document of your own to the Lab sessions, where the group drafts AI policies from real course materials: the assignment sheet for the assignment you tried, the AI statement in a syllabus you teach, the grading rubric for a major assignment, or a program document such as thesis or capstone guidelines or a page of the graduate handbook{(", or the syllabus for STS 214 or the STS 403 capstone" if u["slug"]=="sts" else "")}.</li>
+      {''.join(f'<li><strong>{e(r)}.</strong> {t}</li>' for r, t in u["start_items"]) if u.get("start_items") else START_DEFAULT}
     </ul>
     <p class="start-note">Each person who opens this page keeps a copy of their own, saved in their own browser. When you want to edit with others, select Copy my work to a Google Doc under Your progress, paste into the new document, and share it with your group. The recorder's copy is the one sent to CWSP.</p>
   </div>
@@ -366,7 +368,7 @@ def build(u):
   </ol>
   <p>CWSP and your department head set the session dates. To submit, the group needs answers for at least one outcome in Part 4.</p>
   <h3>One recorder, one copy</h3>
-  <p>Because the workbook saves in one web browser at a time, the department head names one recorder (often the head), who keeps the unit's copy and types for the group during and between sessions. Everyone else reads the same pages. Other members keep their own notes, on paper or in a document of their own, and bring them to the session, since the workbook in the recorder's browser holds the group's one copy. The submitted workbook is the record CWSP keeps, and the recorder receives a copy by email for the department.</p>
+  <p>{u.get("recorder_note") or RECORDER_DEFAULT}</p>
   <details class="panel"><summary>How saving works</summary><div class="panel-body">
     <p>Everything typed here stays in this browser until someone clears it. To continue on another computer, or to hand the copy to a new recorder, select Save and email me a link, and whoever opens the link sees the copy as it was left. When the group finishes, Submit sends the workbook to CWSP and emails the recorder a copy.</p>
   </div></details>
@@ -382,7 +384,7 @@ def build(u):
       <div class="field"><label for="p-email">Your NC State email<span class="req" aria-hidden="true">*</span></label><input type="email" id="p-email" autocomplete="email" placeholder="unityid@ncsu.edu"></div>
       <div class="field"><label for="p-unit">Unit</label><input type="text" id="p-unit" value="{e(u["unit"])}" data-default="{e(u["unit"])}"></div>
       <div class="field"><label for="p-role">Your role</label>
-        <select id="p-role"><option value="">Choose one</option><option>Recorder</option><option>Department head</option><option>Department head and recorder</option><option>Working group member</option><option>Facilitator</option><option>Other</option></select></div>
+        <select id="p-role"><option value="">Choose one</option>{''.join(f'<option>{e(r)}</option>' for r in u.get("roles", ["Recorder", "Department head", "Department head and recorder", "Working group member", "Facilitator", "Other"]))}</select></div>
     </div>
     <div class="field"><label for="p-others">The unit's recorder and others contributing to this copy</label><input type="text" id="p-others" placeholder="Names, separated by commas"></div>
     {filt}
@@ -423,7 +425,7 @@ def build(u):
   <p>These readings let the {e(G)} see what other departments and the field's societies have written, and where their wording created problems for the people following it, so the unit's own statement avoids the same problems. This part summarizes the unit's <a href="{e(u["doc_url"])}" target="_blank" rel="noopener">Peer Policy Record<span class="sr-only"> (opens in a new window)</span></a>, so reading this part is enough for a session, and the Record holds the full entries for anyone who wants them.</p>
   {f'<p>{e(u["policy_note"])}</p>' if u.get("policy_note") else ''}
   <p class="reading"><strong>In brief.</strong> {e(u["plain_finding"])}</p>
-  <p class="small">Full peer record: <a href="{e(u["unit_baseline_doc_url"])}" target="_blank" rel="noopener">Peer Policy Record, {e(u["unit"])}<span class="sr-only"> (opens in a new window)</span></a>, read from the AI Governance Census department layer (31 institutions, November 2026), with the menu of decisions. It sits in the unit's <a href="{e(u["unit_folder_url"])}" target="_blank" rel="noopener">folder in the Accelerator program folder<span class="sr-only"> (opens in a new window)</span></a>, beside the unit baseline and the unit's policy corpus.</p>
+  <p class="small">Full peer record: <a href="{e(u["unit_baseline_doc_url"])}" target="_blank" rel="noopener">Peer Policy Record, {e(u["unit"])}<span class="sr-only"> (opens in a new window)</span></a>, {e(u.get("record_source", "read from the AI Governance Census department layer (31 institutions, November 2026)"))}, with the menu of decisions. It sits in the unit's <a href="{e(u["unit_folder_url"])}" target="_blank" rel="noopener">folder in the Accelerator program folder<span class="sr-only"> (opens in a new window)</span></a>, beside the unit baseline and the unit's policy corpus.</p>
   <details class="panel"><summary>The full finding and each document ({len(u["policies"])})</summary><div class="panel-body">
     <p>{e(u["policy_intro"])}</p>
     <p class="small">The full peer record, with the menu of decisions, is in <a href="{e(u["doc_url"])}" target="_blank" rel="noopener">Peer Policy Record, {e(u["unit"])}<span class="sr-only"> (opens in a new window)</span></a>.</p>

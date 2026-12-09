@@ -1,0 +1,336 @@
+{
+ "slug": "world-languages",
+ "module": "accelerator-world languages and cultures",
+ "unit": "World Languages and Cultures",
+ "short": "World Languages and Cultures",
+ "group": "AI + Communication instructors",
+ "programs": "The record holds the World Languages and Cultures BA (2 learning outcomes) and MA (8), and three language certificates (Arabic, French, German) with no outcomes on file. WLEN 101 and WLEN 201 file no outcomes of their own, so two rows at the end of the map hold their course outcomes, entered by the instructors",
+ "lede": "This workbook is for the AI + Communication instructors who teach WLEN 101, WLEN 201, and the department's language courses, and for the course coordinator who convenes them, including instructors who have not worked on learning outcomes or AI policy before. Working through it, the group decides what the courses and the department's programs do about AI and translation tools for each learning outcome, and CWSP has already filled in the department's record and the policy research.",
+ "start_items": [
+  [
+   "Course coordinator",
+   "Read <a href=\"#policy\">Part 3</a> and the program summaries in <a href=\"#baseline\">Part 2</a>, then name a recorder for the group and send the name to <a href=\"mailto:kkcole2@ncsu.edu\">kkcole2@ncsu.edu</a>."
+  ],
+  [
+   "Recorder",
+   "Choose Recorder under <a href=\"#who\">Who you are</a>, type for the group during sessions, save a draft after each one, and select Submit when the group finishes."
+  ],
+  [
+   "Instructor",
+   "Begin <a href=\"#literacy\">Part 1</a> and <a href=\"#baseline\">Part 2</a>, try one of your own assignments as <a href=\"#tryit\">Part 4</a> describes, and bring one document of your own to the Lab sessions: the assignment sheet for a writing or speaking assignment you tried, the statement on translators and AI in a syllabus you teach, or the rubric for a major assignment."
+  ]
+ ],
+ "recorder_note": "Because the workbook saves in one web browser at a time, the course coordinator names one recorder, who keeps the group's copy and types for the group during and between sessions. Everyone else reads the same pages and keeps their own notes, on paper or in a document of their own, since the workbook in the recorder's browser holds the group's one copy. The submitted workbook is the record CWSP keeps, and the recorder receives a copy by email for the department.",
+ "roles": [
+  "Recorder",
+  "Course coordinator",
+  "Course coordinator and recorder",
+  "Instructor",
+  "Facilitator",
+  "Other"
+ ],
+ "record_source": "read from department, language program, and ESL documents at 31 universities (December 2026)",
+ "schedule": {
+  "lit": "Before the first session.",
+  "base": "Before the first session.",
+  "policy": "Before the first session.",
+  "try": "Before the mapping session in January."
+ },
+ "default_program": "WLEN 101 and WLEN 201 (course outcomes)",
+ "planned_programs": [
+  "WLEN 101 and WLEN 201 (course outcomes)"
+ ],
+ "minimum_note": "To finish the workbook, the group completes the two course rows and the BA (2 outcomes). The MA rows are there for faculty who teach in it.",
+ "program_notes": {
+  "WLEN 101 and WLEN 201 (course outcomes)": "Enter one outcome from each common syllabus in the box under the first question. WLEN students write and speak in a language they are still acquiring, which is where translation and editing tools enter first."
+ },
+ "outcomes": [
+  {
+   "program": "WLEN 101 and WLEN 201 (course outcomes)",
+   "text": "WLEN 101, Academic Writing and Research: a course outcome entered from the common syllabus, since the university export holds program outcomes only.",
+   "counted": "Not filed",
+   "codes": "",
+   "site": "WLEN 101 Academic Writing and Research"
+  },
+  {
+   "program": "WLEN 101 and WLEN 201 (course outcomes)",
+   "text": "WLEN 201, Oral Communication in English for International Students: a course outcome entered from the common syllabus, since the university export holds program outcomes only.",
+   "counted": "Not filed",
+   "codes": "",
+   "site": "WLEN 201 Oral Communication in English for International Students"
+  },
+  {
+   "program": "World Languages and Cultures BA",
+   "text": "1a. Deliver oral (spoken) messages that reflect what learners can handle with regard to content, context, accuracy, & discourse types assoc. with speaking in the target language at the Intermediate High level from the ACTFL Proficiency Guidelines (2012).",
+   "counted": "Yes",
+   "codes": "Counted on SLO text and parent objective.",
+   "site": ""
+  },
+  {
+   "program": "World Languages and Cultures BA",
+   "text": "2a. Deliver written messages that reflect the content, context, accuracy, and discourse types expected at the Intermediate High ACTFL Proficiency Level of written communication in the target language.",
+   "counted": "Yes",
+   "codes": "Counted on SLO text and parent objective.",
+   "site": ""
+  },
+  {
+   "program": "World Languages and Cultures MA",
+   "text": "1a. Critically analyze texts and other media.",
+   "counted": "Yes",
+   "codes": "Counted on SLO text.",
+   "site": ""
+  },
+  {
+   "program": "World Languages and Cultures MA",
+   "text": "1b. Locate appropriate primary and secondary sources.",
+   "counted": "No",
+   "codes": "No communication term in the outcome or its objective.",
+   "site": ""
+  },
+  {
+   "program": "World Languages and Cultures MA",
+   "text": "1c. Use the target language effectively and accurately in theoretical and analytical discourses of culture, literature, and/or linguistics.",
+   "counted": "No",
+   "codes": "No communication term in the outcome or its objective.",
+   "site": ""
+  },
+  {
+   "program": "World Languages and Cultures MA",
+   "text": "1d. Demonstrate familiarity with processes and outlets for publication.",
+   "counted": "No",
+   "codes": "Names a genre or product without naming the communicative act. Recorded, not counted.",
+   "site": ""
+  },
+  {
+   "program": "World Languages and Cultures MA",
+   "text": "3a. Effectively integrate the target language, literatures, and cultures into their teaching and/or research.",
+   "counted": "No",
+   "codes": "No communication term in the outcome or its objective.",
+   "site": ""
+  },
+  {
+   "program": "World Languages and Cultures MA",
+   "text": "3b. Efficiently and effectively use leading edge technology pertinent to their fields.",
+   "counted": "No",
+   "codes": "No communication term in the outcome or its objective.",
+   "site": ""
+  },
+  {
+   "program": "World Languages and Cultures MA",
+   "text": "3c. Develop the breadth and depth of knowledge of the cultures, literatures, and/or linguistics of the target language needed for acceptance into a strong doctoral program.",
+   "counted": "No",
+   "codes": "No communication term in the outcome or its objective.",
+   "site": ""
+  },
+  {
+   "program": "World Languages and Cultures MA",
+   "text": "3d. Provide leadership and demonstrate professional development at the local, state, and regional levels for the improvement of education in foreign languages, cultures, and literatures.",
+   "counted": "No",
+   "codes": "No communication term in the outcome or its objective.",
+   "site": ""
+  }
+ ],
+ "program_rows": [
+  {
+   "program": "World Languages and Cultures BA",
+   "on_file": 2,
+   "learning": 2,
+   "counted": 2,
+   "reading": "Documented on both outcomes, which set ACTFL proficiency targets in the target language: Intermediate High speaking (outcome 1a) and Intermediate High writing (outcome 2a). The record names proficiency levels, the field's standard measure, and a translation or text generation tool produces on the page the written proficiency outcome 2a certifies. Where students show proficiency (an oral interview, a writing sample, a course assignment) goes unnamed, and that site is where the AI decision attaches. The BA's language and education concentrations file no separate outcomes."
+  },
+  {
+   "program": "World Languages and Cultures MA",
+   "on_file": 13,
+   "learning": 8,
+   "counted": 1,
+   "reading": "Documented on one of eight learning outcomes. Outcome 1a, critically analyze texts and other media, counts through the word media. Outcome 1c, using the target language effectively and accurately in theoretical and analytical discourse, is the outcome a translation or generation tool most affects, and the codebook does not count it because it names language use without a communication term. Outcome 1d names publication without the act, and outcome 3b names technology pertinent to the field without saying what students do with it. Five statements are program measures (satisfaction, grade average, time to degree, licensure, placement)."
+  },
+  {
+   "program": "Arabic certificate",
+   "on_file": 0,
+   "learning": 0,
+   "counted": 0,
+   "reading": "No outcomes on file. The certificate appears in the export with a program name and no statements, so the record is silent, and the BA's proficiency outcomes are the nearest statement of what a certificate student shows."
+  },
+  {
+   "program": "French certificate",
+   "on_file": 0,
+   "learning": 0,
+   "counted": 0,
+   "reading": "No outcomes on file. The certificate appears in the export with a program name and no statements, so the record is silent, and the BA's proficiency outcomes are the nearest statement of what a certificate student shows."
+  },
+  {
+   "program": "German certificate",
+   "on_file": 0,
+   "learning": 0,
+   "counted": 0,
+   "reading": "No outcomes on file. The certificate appears in the export with a program name and no statements, so the record is silent, and the BA's proficiency outcomes are the nearest statement of what a certificate student shows."
+  },
+  {
+   "program": "WLEN 101 and WLEN 201 (course outcomes)",
+   "on_file": 0,
+   "learning": 0,
+   "counted": 0,
+   "reading": "No outcomes in the export, since the university records program outcomes. The common syllabi state what international students do in academic writing and oral communication, and the instructors enter those outcomes in the map."
+  }
+ ],
+ "example": {
+  "outcome": "2a. Deliver written messages that reflect the content, context, accuracy, and discourse types expected at the Intermediate High ACTFL Proficiency Level of written communication in the target language.",
+  "counted": "Yes",
+  "site": "Upper-level language courses: the writing assignments and the written portion of the proficiency assessment",
+  "who": "The course instructor, against the ACTFL descriptors",
+  "act": "Write a sustained message in the target language (a letter, a narrative, an opinion piece) for a named reader",
+  "model": "A translation tool or a model turns an English draft into fluent target-language prose at or above the Intermediate High level in seconds, and an editing tool corrects agreement and tense in a draft the student wrote. Either way the page shows a proficiency the student has not reached, and the descriptor the outcome names no longer describes the writer.",
+  "decision": "Refuse",
+  "reason": "Because outcome 2a certifies what a student produces in the language, graded writing for the outcome is done without translation or generation tools, and the course teaches students to use those tools critically in ungraded practice, where comparing their own sentence with a machine's is part of learning.",
+  "revised": "Students will deliver written messages at the Intermediate High ACTFL level without translation or generation tools, and will explain how such tools differ from their own choices in the language."
+ },
+ "literacy": {
+  "describe": "Translation tools and large language models predict likely text in a target language from parallel and monolingual corpora, which are deepest for widely written languages and thin for others. Describing them in the department's terms means naming the acts the courses ask of students (understanding a text, producing a message for a reader, speaking with someone, explaining a cultural difference) and saying which of those acts a tool performs on the page and which it leaves to the student.",
+  "analyze": "The structural question in languages concerns whose language a tool reproduces. A model writes the standard variety its data favors, flattens regional and heritage varieties, and carries the cultural assumptions of its sources into a translation. For international students in WLEN courses, the same tools sit between a first language and English, and the analysis covers who is suspected of using them, since detectors misflag the writing of students working in an additional language.",
+  "decide": "Since the BA's outcomes set proficiency targets and WLEN students write and speak in a language still being acquired, a decision here concerns what counts as a student's own language. The group decides, outcome by outcome, where tools support practice and where graded work shows unassisted proficiency, and writes the reason in the department's terms (acquisition, proficiency, culture, the relationship between languages)."
+ },
+ "policy_intro": "CWSP read the department-level record for world languages and ESL at 31 universities (land-grant institutions first, then NC State's official peers) on December 9, 2026, reading the language department or school, the basic language program where it posts its own pages, and the ESL or English for academic purposes unit, with every posted handbook, then the field's societies and the nearest departments outside the 31. For each document, the entry gives its scope and CWSP's reading of where its language breaks down, offered for the group to correct.",
+ "policy_finding": "Four language departments or programs of 31 have a written AI rule, and three prohibit: Penn State's Spanish Basic Language Program bars online translators and AI tools in every course, Auburn's Spanish graduate handbook bars AI from all graded work, and Cornell's Romance Studies disqualifies applications using generative AI. Purdue's upper-level Japanese course disallows AI by default with exceptions, while Purdue's Spanish program builds AI feedback into its first two years, a practice described in a news article with no written rule. One ESL unit of ten read, Cornell's English Language Support Office, publishes a position, which makes the tools a subject students examine. ACTFL has issued no AI statement, TESOL calls for ethical integration and opposes displacing the teacher, and outside the 31 Memphis offers instructors two tiers with examples by course level.",
+ "plain_finding": "Across 31 universities, four language programs have written about AI, three of them to prohibit it, and the rules treat translators and generative AI as one thing. One ESL office (Cornell) takes a position, and ACTFL has not, so the WLEN and language instructors decide how translation, editing, and generation tools differ for their students.",
+ "policy_note": "Because the peer rules fold translation into AI, the group's first decision is whether its own statement does the same.",
+ "policy_minutes": 30,
+ "policies": [
+  {
+   "inst": "The Pennsylvania State University",
+   "unit": "Spanish Basic Language Program, Department of Spanish, Italian, and Portuguese",
+   "doc": "Course Policies and Procedures FAQ",
+   "date": "Updated September 6, 2026",
+   "url": "https://sblp.la.psu.edu/?p=24",
+   "peer": "Land-grant",
+   "governs": "Every course in the basic language program",
+   "says": "Online translators and AI tools are prohibited in all courses of the program, counted as academic dishonesty, and reported to the college.",
+   "glitch": "The rule names Spanishdict.com, a dictionary as well as a translator, beside ChatGPT, so looking up a word and generating a paragraph fall under one prohibition, and the rule lives in an FAQ answer."
+  },
+  {
+   "inst": "Auburn University",
+   "unit": "Department of World Languages, Literatures, and Cultures, Spanish graduate program",
+   "doc": "Spanish Graduate Program Handbook",
+   "date": "June 2025",
+   "url": "https://cla.auburn.edu/media/w4fjqimr/spanish-graduate-student-handbook.docx",
+   "peer": "Land-grant",
+   "governs": "All graded graduate work, including the comprehensive exam",
+   "says": "Students use no AI of any form in graded work, and AI during the pen-and-paper comprehensive exam fails every section.",
+   "glitch": "\"Artificial Intelligence of any form\" reaches the spelling and grammar features of ordinary software, and the handbook governs graduate students who also teach, without saying what they tell their own students."
+  },
+  {
+   "inst": "Cornell University",
+   "unit": "Department of Romance Studies, Spanish and Portuguese PhD",
+   "doc": "Graduate admissions page",
+   "date": "Undated",
+   "url": "https://romancestudies.cornell.edu/spanish-portuguese-graduate",
+   "peer": "Land-grant",
+   "governs": "Application materials",
+   "says": "Generative AI in any application material disqualifies the application.",
+   "glitch": "The department rules on applicants and says nothing about the coursework and teaching of the students it admits, so the strictest line sits at the door."
+  },
+  {
+   "inst": "Purdue University",
+   "unit": "School of Languages and Cultures, JPNS 301 Japanese Level V",
+   "doc": "AI Policy Examples (Innovative Learning)",
+   "date": "Undated",
+   "url": "https://www.purdue.edu/innovativelearning/ai-policy-examples/",
+   "peer": "Land-grant",
+   "governs": "One course",
+   "says": "AI is disallowed by default, with general explanations and vocabulary checks permitted and generated, edited, or machine-translated text in graded work restricted.",
+   "glitch": "A vocabulary check and a machine translation of one word are the same act, so the line between permitted and restricted runs through a single lookup. On the same campus the Spanish program assigns AI feedback."
+  },
+  {
+   "inst": "Cornell University",
+   "unit": "English Language Support Office",
+   "doc": "ELSO Position Statement on Generative AI, Language Learning, and Writing",
+   "date": "2024",
+   "url": "https://elso.as.cornell.edu/gai-statement",
+   "peer": "Land-grant (ESL)",
+   "governs": "ELSO writing courses and tutoring",
+   "says": "A shared syllabus statement names brainstorming, vocabulary, and editing as common uses and commits ELSO courses to exploring the tools' affordances and limits with students.",
+   "glitch": "The statement sets no rule, so an international student meets ELSO's exploration in one course and a prohibition in the next, and the office's separate integrity guidance helps the student explain the difference."
+  },
+  {
+   "inst": "University of Memphis",
+   "unit": "Department of World Languages and Literatures",
+   "doc": "AI Policy, Tier I and Tier II statements",
+   "date": "Undated",
+   "url": "https://www.memphis.edu/wll/ai-policy-tier-ii-statement.php",
+   "peer": "Outside the 31",
+   "governs": "Language courses, by tier the instructor adopts",
+   "says": "Instructors adopt one of two tiers, transparent collaboration or reasonable restriction, each with examples for elementary and intermediate courses and a citation requirement for any use.",
+   "glitch": "The stricter tier allows unrestricted ungraded practice and restricts graded work, which places the rule on the grade and leaves the instructor to say which practice counts."
+  },
+  {
+   "inst": "Seton Hall University",
+   "unit": "Department of Languages, Literatures and Cultures",
+   "doc": "Academic Integrity Policy",
+   "date": "Undated",
+   "url": "https://www.shu.edu/languages-literatures-cultures/academic-integrity-policy.html",
+   "peer": "Outside the 31",
+   "governs": "Papers, quizzes, oral presentations, and exams",
+   "says": "Any AI tool, translators included, violates the integrity policy unless an instructor grants a written exception.",
+   "glitch": "Naming oral presentations brings rehearsal and pronunciation tools under the rule without saying so."
+  },
+  {
+   "inst": "TESOL International Association",
+   "unit": "Disciplinary society",
+   "doc": "Position Statement on AI for the ELT Profession",
+   "date": "October 2025",
+   "url": "https://www.tesol.org/media/myuncuir/ai-position-statement-oct-2025-approved.pdf",
+   "peer": "Disciplinary society",
+   "governs": "English language teaching",
+   "says": "TESOL calls for responsible and ethical integration of generative AI and opposes efforts to displace the English language teaching professional.",
+   "glitch": "The statement defends the teacher's role and leaves students' use of the tools to its separate guidelines, which ask programs to revise course policies without saying in which direction."
+  },
+  {
+   "inst": "ACTFL",
+   "unit": "Disciplinary society",
+   "doc": "The Role of Technology in Language Learning, and AI Resources",
+   "date": "May 2017, checked December 9, 2026",
+   "url": "https://www.actfl.org/news/the-role-of-technology-in-language-learning",
+   "peer": "Disciplinary society",
+   "governs": "Language teaching",
+   "says": "ACTFL has no position statement on generative AI. Its 2017 statement makes the language educator responsible for planning, instruction, and assessment, and its AI Resources page collects classroom materials.",
+   "glitch": "The society whose proficiency levels the BA outcomes name has not said what a proficiency rating means once a tool writes the sample."
+  },
+  {
+   "inst": "Modern Language Association",
+   "unit": "Disciplinary society",
+   "doc": "Statement on educational technologies and AI agents",
+   "date": "October 2025",
+   "url": "https://news.mla.hcommons.org/2026/01/30/educational-technologies-and-ai-agents/",
+   "peer": "Disciplinary society",
+   "governs": "Institutional adoption of AI in courseware",
+   "says": "The Executive Council asks for faculty involvement in institutional decisions about AI and for the option to block agentic AI in course systems.",
+   "glitch": "The statement addresses institutions and vendors, and leaves the classroom rule to departments."
+  },
+  {
+   "inst": "American Translators Association",
+   "unit": "Professional association",
+   "doc": "ATA Statement on Artificial Intelligence",
+   "date": "Approved May 3, 2025",
+   "url": "https://atanet.org/advocacy-outreach/ata-statement-on-artificial-intelligence/",
+   "peer": "Professional association",
+   "governs": "Translation and interpreting practice",
+   "says": "Growing reliance on AI raises the need for expert human linguists.",
+   "glitch": "The profession treats machine translation as a tool experts supervise, while a language course treats translation as a skill students are still building, and the statement speaks only to the first."
+  }
+ ],
+ "extra_products": [
+  [
+   "prod-course-wlen",
+   "Statement on translation and AI tools for WLEN and language courses",
+   "In [course], students [write, speak, read] in [language]. Dictionaries are [permitted]. Translation tools are [permitted, limited, refused] for [functions]. Generative and editing tools are [permitted, limited, refused] for [functions], because [reasons in the department's terms: acquisition, proficiency, culture].\nPractice and graded work: [what differs].\nDisclosure: [what students state].\nIn effect for [term]. Reviewed [date].",
+   "One statement every section shares, separating dictionaries, translation, and generation, which the peer rules fold together."
+  ]
+ ],
+ "unit_baseline_doc_url": "https://docs.google.com/document/d/1has3q8lpxrc0h9tEMo6mESTO6TPKXDIdNiZF8IEyS4I/edit",
+ "doc_url": "https://docs.google.com/document/d/1has3q8lpxrc0h9tEMo6mESTO6TPKXDIdNiZF8IEyS4I/edit",
+ "unit_folder_url": "https://drive.google.com/drive/folders/1nQY8QADCSJfoja6wSyPlaYCzsbxUY7Mp",
+ "folder_url": "https://drive.google.com/drive/folders/1nQY8QADCSJfoja6wSyPlaYCzsbxUY7Mp",
+ "baseline_url": "https://docs.google.com/spreadsheets/d/1FMsfUDQvp9o0cFbXcEyVda14beE8AvPXZVbbXlGXzYE/edit",
+ "worksheet_url": "",
+ "corpus_url": "https://docs.google.com/spreadsheets/d/1Rf3TxL69lKtPRSxQZUX_egaa7y8ZIZ0tKPrSwH_ztow/edit"
+}
