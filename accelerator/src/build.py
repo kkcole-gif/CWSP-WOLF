@@ -241,6 +241,26 @@ def build(u):
     START_DEFAULT = f'''<li><strong>Department head.</strong> At the kickoff on December 8, read <a href="#policy">Part 3</a> and the program summaries in <a href="#baseline">Part 2</a>, then name a recorder and send the name to <a href="mailto:kkcole2@ncsu.edu">kkcole2@ncsu.edu</a>.</li>
       <li><strong>Recorder.</strong> Choose Recorder under <a href="#who">Who you are</a>, type for the group during sessions, save a draft after each one, and select Submit when the group finishes.</li>
       <li><strong>Working group member.</strong> At the kickoff on December 8, begin <a href="#literacy">Part 1</a> and <a href="#baseline">Part 2</a>, try one of your own assignments as <a href="#tryit">Part 4</a> describes, and bring one document of your own to the Lab sessions, where the group drafts AI policies from real course materials: the assignment sheet for the assignment you tried, the AI statement in a syllabus you teach, the grading rubric for a major assignment, or a program document such as thesis or capstone guidelines or a page of the graduate handbook{(", or the syllabus for STS 214 or the STS 403 capstone" if u["slug"]=="sts" else "")}.</li>'''
+    START_NOTE_DEFAULT = "Each person who opens this page keeps a copy of their own, saved in their own browser. When you want to edit with others, select Copy my work to a Google Doc under Your progress, paste into the new document, and share it with your group. The recorder's copy is the one sent to CWSP."
+    PRODUCES_DEFAULT = f'''  <h2 id="produces">What your unit produces</h2>
+  <p>{sch['by']}, the {e(G)} will have decided, for each of the unit's learning outcomes, whether students use AI in the work showing the outcome and why, and each decision becomes a short written product. CWSP prepared the finished example below from {e(u["short"])} as an illustration, which the group's own decisions replace:</p>
+  <table class="example"><caption>One finished outcome, as an illustration</caption><tbody>
+    <tr><th scope="row">The outcome as the program wrote it</th><td>{e(ex["outcome"])}</td></tr>
+    <tr><th scope="row">What the group decided</th><td>{e(ex["decision"])} ({gloss.get(ex["decision"], "")})</td></tr>
+    <tr><th scope="row">Why</th><td>{e(ex["reason"])}</td></tr>
+    <tr><th scope="row">How the outcome reads now</th><td>{e(ex["revised"])}</td></tr>
+  </tbody></table>
+  <p>Besides revised outcomes, the group writes AI policies for single assignments, rubric criteria for grading how students reason about AI, and a one-page statement of the program's position. Part 5 gives a fill-in frame for each.</p>
+
+'''
+    SAVING_DEFAULT = f'''  <p>CWSP and your department head set the session dates. To submit, the group needs answers for at least one outcome in Part 4.</p>
+  <h3>One recorder, one copy</h3>
+  <p>{u.get("recorder_note") or RECORDER_DEFAULT}</p>
+  <details class="panel"><summary>How saving works</summary><div class="panel-body">
+    <p>Everything typed here stays in this browser until someone clears it. To continue on another computer, or to hand the copy to a new recorder, select Save and email me a link, and whoever opens the link sees the copy as it was left. When the group finishes, Submit sends the workbook to CWSP and emails the recorder a copy.</p>
+  </div></details>'''
+    PRODUCES = u.get("produces_html") or PRODUCES_DEFAULT
+    SAVING = u.get("saving_html") or SAVING_DEFAULT
     return f'''<!DOCTYPE html>
 <html lang="en">
 <head>
@@ -325,7 +345,7 @@ def build(u):
     <ul class="start-list">
       {''.join(f'<li><strong>{e(r)}.</strong> {t}</li>' for r, t in u["start_items"]) if u.get("start_items") else START_DEFAULT}
     </ul>
-    <p class="start-note">Each person who opens this page keeps a copy of their own, saved in their own browser. When you want to edit with others, select Copy my work to a Google Doc under Your progress, paste into the new document, and share it with your group. The recorder's copy is the one sent to CWSP.</p>
+    <p class="start-note">{u.get("start_note") or START_NOTE_DEFAULT}</p>
   </div>
   <div class="files-box" id="files">
     <h2 class="files-h">Files and links for this unit</h2>
@@ -339,17 +359,7 @@ def build(u):
   </div>
 
 {project}
-  <h2 id="produces">What your unit produces</h2>
-  <p>{sch['by']}, the {e(G)} will have decided, for each of the unit's learning outcomes, whether students use AI in the work showing the outcome and why, and each decision becomes a short written product. CWSP prepared the finished example below from {e(u["short"])} as an illustration, which the group's own decisions replace:</p>
-  <table class="example"><caption>One finished outcome, as an illustration</caption><tbody>
-    <tr><th scope="row">The outcome as the program wrote it</th><td>{e(ex["outcome"])}</td></tr>
-    <tr><th scope="row">What the group decided</th><td>{e(ex["decision"])} ({gloss.get(ex["decision"], "")})</td></tr>
-    <tr><th scope="row">Why</th><td>{e(ex["reason"])}</td></tr>
-    <tr><th scope="row">How the outcome reads now</th><td>{e(ex["revised"])}</td></tr>
-  </tbody></table>
-  <p>Besides revised outcomes, the group writes AI policies for single assignments, rubric criteria for grading how students reason about AI, and a one-page statement of the program's position. Part 5 gives a fill-in frame for each.</p>
-
-  <h2 id="about">How this works</h2>
+{PRODUCES}  <h2 id="about">How this works</h2>
   <p>Every program files learning outcomes with the university, short statements of what its students learn. In this workbook the {e(G)} takes those outcomes one at a time and answers four questions about each:</p>
   <ol class="questions">
     <li>Where do students show this outcome? (the course and the assignment)</li>
@@ -366,12 +376,7 @@ def build(u):
     <li><strong>Part 4, Map.</strong> Try one of your own assignments in an AI tool, then answer the first three questions for each outcome in a session. <span class="time">{sch["map"]}</span></li>
     <li><strong>Part 5, Lab.</strong> Answer the fourth question for each outcome, give the reason, and write up the decision. <span class="time">{sch["lab"]}</span></li>
   </ol>
-  <p>CWSP and your department head set the session dates. To submit, the group needs answers for at least one outcome in Part 4.</p>
-  <h3>One recorder, one copy</h3>
-  <p>{u.get("recorder_note") or RECORDER_DEFAULT}</p>
-  <details class="panel"><summary>How saving works</summary><div class="panel-body">
-    <p>Everything typed here stays in this browser until someone clears it. To continue on another computer, or to hand the copy to a new recorder, select Save and email me a link, and whoever opens the link sees the copy as it was left. When the group finishes, Submit sends the workbook to CWSP and emails the recorder a copy.</p>
-  </div></details>
+{SAVING}
   {stuck}
 
   <h2 id="terms">Terms used here</h2>
@@ -530,5 +535,9 @@ if __name__ == '__main__':
     want = sys.argv[1:] or [p.stem for p in (ROOT / 'units').glob('*.json')]
     for name in want:
         u = json.loads((ROOT / "units" / f"{name}.json").read_text())
-        (OUT / f"{name}.html").write_text(build(u))
+        page = build(u)
+        for old, new in u.get("replace", []):
+            assert old in page, (name, old[:60])
+            page = page.replace(old, new)
+        (OUT / f"{name}.html").write_text(page)
         print("wrote", name + ".html")

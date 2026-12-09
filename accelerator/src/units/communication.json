@@ -5,42 +5,44 @@
  "short": "Communication",
  "group": "AI + Communication instructors",
  "programs": "The record holds the Communication BA (6 learning outcomes), the Communication MS (6), the Professional Communication and Managerial Skills certificate (9), and the Communication, Rhetoric, and Digital Media PhD (10), which Communication shares with English. COM 110 and COM 112 file no outcomes of their own, so two rows at the end of the map hold their course outcomes, entered by the instructors",
- "lede": "This workbook is for the AI + Communication instructors who teach COM 110 and COM 112, and for the course coordinator who convenes them, including instructors who have not worked on learning outcomes or AI policy before. Working through it, the group decides what the courses and the department's programs do about AI for each learning outcome, and CWSP has already filled in the department's record and the policy research.",
+ "lede": "This page is a resource for the AI + Communication instructors who teach COM 110 and COM 112. Each instructor builds or revises one artifact used in a course (an activity, an assignment, a unit, a syllabus statement, or anything else the course uses), and the parts below hold the department's outcome record and the policy research CWSP prepared for the work. Use them in any order, and only as far as your artifact needs them.",
  "start_items": [
   [
-   "Course coordinator",
-   "Read <a href=\"#policy\">Part 3</a> and the program summaries in <a href=\"#baseline\">Part 2</a>, then name a recorder for the group and send the name to <a href=\"mailto:kkcole2@ncsu.edu\">kkcole2@ncsu.edu</a>."
+   "Choose your artifact",
+   "Pick one thing you use in a course you teach, whether an activity, an assignment, a unit, or a syllabus statement, and find the outcome it serves in the course rows at the top of <a href=\"#tryit\">Part 4</a>."
   ],
   [
-   "Recorder",
-   "Choose Recorder under <a href=\"#who\">Who you are</a>, type for the group during sessions, save a draft after each one, and select Submit when the group finishes."
+   "Read for it",
+   "<a href=\"#literacy\">Part 1</a> gives an account of AI in the discipline, and <a href=\"#policy\">Part 3</a> summarizes what peer departments and the field's organizations have decided, with the full Peer Policy Record in the folder."
   ],
   [
-   "Instructor",
-   "Begin <a href=\"#literacy\">Part 1</a> and <a href=\"#baseline\">Part 2</a>, try one of your own assignments as <a href=\"#tryit\">Part 4</a> describes, and bring one document of your own to the Lab sessions: the assignment sheet for a speech or interpersonal assignment you tried, the AI statement in your COM 110 or COM 112 syllabus, or the grading rubric for a major speech."
+   "Test it",
+   "Run the artifact, or the work it asks of students, through the university's AI tool as <a href=\"#tryit\">Part 4</a> describes, then answer the four questions under <a href=\"#about\">How this works</a> for the outcome it serves."
+  ],
+  [
+   "Other workbooks",
+   "The <a href=\"https://cwspwolf.com/CWSP_AI_Literacies_Workbook.html\">AI Literacies Workbook</a> and the <a href=\"https://cwspwolf.com/ai-policy-workbook.html\">AI Policy Lab Workbook</a> take up the same questions for any course, without the department's record."
   ]
  ],
- "recorder_note": "Because the workbook saves in one web browser at a time, the course coordinator names one recorder, who keeps the group's copy and types for the group during and between sessions. Everyone else reads the same pages and keeps their own notes, on paper or in a document of their own, since the workbook in the recorder's browser holds the group's one copy. The submitted workbook is the record CWSP keeps, and the recorder receives a copy by email for the department.",
  "roles": [
-  "Recorder",
-  "Course coordinator",
-  "Course coordinator and recorder",
   "Instructor",
-  "Facilitator",
+  "Course coordinator",
   "Other"
  ],
  "record_source": "read from department and program documents at 31 universities (December 2026)",
  "schedule": {
-  "lit": "Before the first session.",
-  "base": "Before the first session.",
-  "policy": "Before the first session.",
-  "try": "Before the mapping session in January."
+  "lit": "As your artifact needs it.",
+  "base": "As your artifact needs it.",
+  "policy": "As your artifact needs it.",
+  "map": "As your artifact needs it.",
+  "lab": "As your artifact needs it.",
+  "try": "As your artifact needs it."
  },
  "default_program": "COM 110 and COM 112 (course outcomes)",
  "planned_programs": [
   "COM 110 and COM 112 (course outcomes)"
  ],
- "minimum_note": "To finish the workbook, the group completes the two course rows and the Communication BA (6 outcomes), since COM 110 and COM 112 introduce the BA's outcomes. The MS, the certificate, and the CRDM PhD are there for faculty who teach in them.",
+ "minimum_note": "Start from the row for the outcome your artifact serves, usually one of the two course rows at the top. The program rows are there for reference.",
  "program_notes": {
   "COM 110 and COM 112 (course outcomes)": "Enter one outcome from each common syllabus in the box under the first question, or replace the row's wording in your notes. The map then reads each course as the BA rows read the program.",
   "Communication, Rhetoric, and Digital Media PhD": "The same ten outcomes appear in the English workbook, since CRDM is co-housed. A decision recorded here travels to both."
@@ -329,12 +331,12 @@
  "literacy": {
   "describe": "A large language model predicts likely text, and a speech generator, a slide generator, and a voice tool predict likely speech, slides, and sound from what they were trained on. Describing one in the department's terms means naming the acts the courses ask of students (choosing a topic for a particular audience, outlining an argument, delivering it, listening and responding to another person) and saying which of those acts a tool performs on the page or the screen and which it leaves to a speaker in the room.",
   "analyze": "The structural question in Communication concerns audience and voice. A generated speech addresses an average audience assembled from its training data, carries the persuasive habits of its sources, and speaks in no one's voice, while a generated voice or likeness speaks in someone else's. Interpersonal work raises the same question about the other person, whose words a student pastes into a tool to ask how to respond. The analysis also covers who gains when practice and feedback move to a platform.",
-  "decide": "Since COM 110 and COM 112 reach students from every college, a decision here sets what most NC State students learn about AI and speaking. The group decides, outcome by outcome, which parts of preparing, delivering, and responding students do with a tool and which they do themselves, and writes the reason in the department's terms (audience, ethics of persuasion, voice, the relationship between speakers)."
+  "decide": "Since COM 110 and COM 112 reach students from every college, a decision here sets what most NC State students learn about AI and speaking. For the artifact you build or revise, decide which parts of preparing, delivering, and responding students do with a tool and which they do themselves, and write the reason in the department's terms (audience, ethics of persuasion, voice, the relationship between speakers)."
  },
- "policy_intro": "CWSP read the department-level record for Communication at 31 universities (land-grant institutions first, then NC State's official peers) on December 9, 2026, reading the communication department or school and any doctoral program comparable to CRDM, with every posted handbook, then the field's societies and the nearest departments outside the 31. For each document, the entry gives its scope and CWSP's reading of where its language breaks down, offered for the group to correct.",
+ "policy_intro": "CWSP read the department-level record for Communication at 31 universities (land-grant institutions first, then NC State's official peers) on December 9, 2026, reading the communication department or school and any doctoral program comparable to CRDM, with every posted handbook, then the field's societies and the nearest departments outside the 31. For each document, the entry gives its scope and CWSP's reading of where its language breaks down, offered for you to correct.",
  "policy_finding": "Three communication departments of 31 have a written AI rule, and each sits in a graduate handbook or manual: Arizona prohibits generative AI for writing comprehensive exams, theses, and dissertations, Clemson permits it under conditions with the grading instructor's permission, and Cornell bars generative drafting of doctoral exams and the dissertation while requiring disclosure and a reflexive appendix. At the undergraduate level the only rules located belong to single courses, Ohio State's public speaking course, which names the purposes for which students use AI, and Purdue's interviewing course, which allows none. Clemson's doctoral program in Rhetorics, Communication, and Information Design, the closest peer to CRDM, defers to instructors in one line. NCA has no association-wide policy, and its task force, formed in 2026, addresses conventions, journals, and grants. Outside the 31, Maine's Department of Communication and Journalism prohibits generative AI by default in every class.",
  "plain_finding": "Across 31 universities, three communication departments have written about AI, all for graduate students, and the only undergraduate rules belong to single courses (public speaking at Ohio State, interviewing at Purdue). No basic course program has published a common statement, and NCA has not issued one, so the COM 110 and COM 112 instructors write on open ground.",
- "policy_note": "Because no peer department has a basic course statement, the course rows in Part 4 and the common course statement in Part 5 carry the group's most visible decisions.",
+ "policy_note": "Because no peer department has published a basic course statement, an artifact made for COM 110 or COM 112 has no peer model to follow, and the course statement frame in Part 5 comes nearest.",
  "policy_minutes": 30,
  "policies": [
   {
@@ -462,5 +464,90 @@
  "folder_url": "https://drive.google.com/drive/folders/1m6re9J9HET0if5f2P1rB6WoltOgr4FdI",
  "baseline_url": "https://docs.google.com/spreadsheets/d/1XFDxL1QG5s65l_WnTngKSCePkFtr3PohJ1smltAvOCo/edit",
  "worksheet_url": "",
- "corpus_url": "https://docs.google.com/spreadsheets/d/1Rf3TxL69lKtPRSxQZUX_egaa7y8ZIZ0tKPrSwH_ztow/edit"
+ "corpus_url": "https://docs.google.com/spreadsheets/d/1Rf3TxL69lKtPRSxQZUX_egaa7y8ZIZ0tKPrSwH_ztow/edit",
+ "start_note": "Anything typed here stays in your own browser, and nothing here needs submitting. To keep your notes with the artifact, select Copy my work to a Google Doc under Your progress and paste into a document of your own.",
+ "produces_html": "  <h2 id=\"produces\">What you produce</h2>\n  <p>Each instructor finishes one course artifact, built or revised with a decision about AI (use, limit, or refuse) and the reason for it, stated where students read it. CWSP prepared the example below from Communication to show one such decision, made for an outcome the courses serve:</p>\n  <table class=\"example\"><caption>One decision, as an illustration</caption><tbody>\n    <tr><th scope=\"row\">The outcome as the program wrote it</th><td>6. Demonstrate targeted communication skill areas and competencies.</td></tr>\n    <tr><th scope=\"row\">What was decided</th><td>Limit (students use AI only for named parts of the work)</td></tr>\n    <tr><th scope=\"row\">Why</th><td>Because the outcome certifies a student&#x27;s own performance before an audience, the course permits AI for topic exploration and rehearsal feedback and keeps the speaking outline, the choice of sources, and the delivery with the student, who states what the tool supplied.</td></tr>\n    <tr><th scope=\"row\">How the outcome reads now</th><td>Students will research, outline, and deliver speeches adapted to a live audience, citing sources they have verified, and will state what any AI tool contributed to their preparation.</td></tr>\n  </tbody></table>\n  <p>The fill-in frames in <a href=\"#products\">Part 5</a> (an assignment policy, a rubric criterion, a course statement) are there to borrow from as you write the artifact.</p>\n",
+ "saving_html": "  <p>Since each instructor works on one artifact, the parts serve as reference, and the four questions apply to the outcome your artifact serves.</p>\n  <details class=\"panel\"><summary>How saving works</summary><div class=\"panel-body\">\n    <p>Everything typed here stays in this browser until someone clears it. To continue on another computer, select Save and email me a link, and the link opens your notes as you left them.</p>\n  </div></details>",
+ "replace": [
+  [
+   "then answer the first three questions for each outcome in a session.",
+   "then answer the first three questions for the outcome your artifact serves."
+  ],
+  [
+   "<div><dt>Department head</dt><dd>The head of the unit, who convenes the group and names its recorder.</dd></div><div><dt>Recorder</dt><dd>The group member who keeps the unit&#x27;s copy of this workbook and types for the group.</dd></div>",
+   ""
+  ],
+  [
+   "The unit's recorder and others contributing to this copy",
+   "Others contributing to this copy"
+  ],
+  [
+   "which the AI + Communication instructors corrects wherever it misdescribes the field. Answers typed here stay in your own copy, and the recorder enters the group's answers in the recorder's copy.",
+   "which you correct wherever it misdescribes the field. Answers typed here stay in your own copy."
+  ],
+  [
+   "The exercise at the start of Part 4 gives the group evidence for this answer.",
+   "The exercise at the start of Part 4 gives evidence for this answer."
+  ],
+  [
+   "so the unit's own statement avoids the same problems.",
+   "so your artifact avoids the same problems."
+  ],
+  [
+   "so reading this part is enough for a session,",
+   "so reading this part is enough for most artifacts,"
+  ],
+  [
+   "Before mapping, each member tries one of their own assignments",
+   "Before mapping, try your artifact, or the assignment it belongs to,"
+  ],
+  [
+   "Since the recorder's copy holds one set of answers, each member keeps their own notes, on paper or in their own browser, and brings them to the mapping session. There the recorder enters below what the group found across its members, which becomes evidence for the column on what an AI tool does with the work.",
+   "Enter below what you found, which becomes evidence for the column on what an AI tool does with the work."
+  ],
+  [
+   "and it gives the group a view of the whole curriculum",
+   "and it gives a view of the whole curriculum"
+  ],
+  [
+   "In the January session, answer the first three questions for each outcome below. Do the first outcome together, with the facilitator, before dividing the rest. The Start from the worked example button copies the example's answers into any empty boxes, where the group rewrites them for the outcome at hand.",
+   "Answer the first three questions for the outcome your artifact serves. The Start from the worked example button copies the example's answers into any empty boxes, where you rewrite them for it."
+  ],
+  [
+   "In the Lab, the group answers the fourth question for each outcome:",
+   "In this part, answer the fourth question for the outcome your artifact serves:"
+  ],
+  [
+   "Your group's rows",
+   "Your rows"
+  ],
+  [
+   "The table gathers the group's map and decisions, one row per outcome, as the recorder enters them. Nothing needs copying anywhere, since the rows go to CWSP with the workbook when the recorder submits, and the recorder receives a copy by email.",
+   "The table gathers your map and decisions, one row per outcome, as you enter them."
+  ],
+  [
+   "Submit to CWSP</h2>",
+   "Send to CWSP, if you choose</h2>"
+  ],
+  [
+   "After the group submits, CWSP writes to the recorder to confirm the workbook arrived and to offer the group a follow-up meeting. CWSP also files the workbook in the record of the AI Writing and Speaking Studio, where it supports the unit's later work with CWSP. The department keeps the copy emailed to the recorder. With the permission below, CWSP draws on the workbook, without names, in its reports to CHASS and as an example for other units.",
+   "Sending your notes is optional. If you send them, CWSP writes back to confirm they arrived and files them in the record of the AI Writing and Speaking Studio. With the permission below, CWSP draws on them, without names, in its reports to CHASS and as examples for other instructors."
+  ],
+  [
+   "<dt>Lab</dt><dd>The AI Policy Lab sessions, where the group decides.",
+   "<dt>Lab</dt><dd>The AI Policy Lab sessions, where Accelerator groups decide, and Part 5 of this page."
+  ],
+  [
+   "Anything CWSP should know before the next session",
+   "Anything CWSP should know about your artifact"
+  ],
+  [
+   "In this workbook the AI + Communication instructors takes those outcomes one at a time and answers four questions about each:",
+   "For the outcome your artifact serves, answer four questions:"
+  ],
+  [
+   "the way the AI + Communication instructors will answer them for its own.",
+   "the way you answer them for your artifact."
+  ]
+ ]
 }

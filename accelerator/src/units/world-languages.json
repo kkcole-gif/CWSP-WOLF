@@ -5,42 +5,44 @@
  "short": "World Languages and Cultures",
  "group": "AI + Communication instructors",
  "programs": "The record holds the World Languages and Cultures BA (2 learning outcomes) and MA (8), and three language certificates (Arabic, French, German) with no outcomes on file. WLEN 101 and WLEN 201 file no outcomes of their own, so two rows at the end of the map hold their course outcomes, entered by the instructors",
- "lede": "This workbook is for the AI + Communication instructors who teach WLEN 101, WLEN 201, and the department's language courses, and for the course coordinator who convenes them, including instructors who have not worked on learning outcomes or AI policy before. Working through it, the group decides what the courses and the department's programs do about AI and translation tools for each learning outcome, and CWSP has already filled in the department's record and the policy research.",
+ "lede": "This page is a resource for the AI + Communication instructors who teach WLEN 101, WLEN 201, and the department's language courses. Each instructor builds or revises one artifact used in a course (an activity, an assignment, a unit, a syllabus statement, or anything else the course uses), and the parts below hold the department's outcome record and the policy research CWSP prepared for the work. Use them in any order, and only as far as your artifact needs them.",
  "start_items": [
   [
-   "Course coordinator",
-   "Read <a href=\"#policy\">Part 3</a> and the program summaries in <a href=\"#baseline\">Part 2</a>, then name a recorder for the group and send the name to <a href=\"mailto:kkcole2@ncsu.edu\">kkcole2@ncsu.edu</a>."
+   "Choose your artifact",
+   "Pick one thing you use in a course you teach, whether an activity, an assignment, a unit, or a syllabus statement, and find the outcome it serves in the course rows at the top of <a href=\"#tryit\">Part 4</a>."
   ],
   [
-   "Recorder",
-   "Choose Recorder under <a href=\"#who\">Who you are</a>, type for the group during sessions, save a draft after each one, and select Submit when the group finishes."
+   "Read for it",
+   "<a href=\"#literacy\">Part 1</a> gives an account of AI in the discipline, and <a href=\"#policy\">Part 3</a> summarizes what peer departments and the field's organizations have decided, with the full Peer Policy Record in the folder."
   ],
   [
-   "Instructor",
-   "Begin <a href=\"#literacy\">Part 1</a> and <a href=\"#baseline\">Part 2</a>, try one of your own assignments as <a href=\"#tryit\">Part 4</a> describes, and bring one document of your own to the Lab sessions: the assignment sheet for a writing or speaking assignment you tried, the statement on translators and AI in a syllabus you teach, or the rubric for a major assignment."
+   "Test it",
+   "Run the artifact, or the work it asks of students, through the university's AI tool as <a href=\"#tryit\">Part 4</a> describes, then answer the four questions under <a href=\"#about\">How this works</a> for the outcome it serves."
+  ],
+  [
+   "Other workbooks",
+   "The <a href=\"https://cwspwolf.com/CWSP_AI_Literacies_Workbook.html\">AI Literacies Workbook</a> and the <a href=\"https://cwspwolf.com/ai-policy-workbook.html\">AI Policy Lab Workbook</a> take up the same questions for any course, without the department's record."
   ]
  ],
- "recorder_note": "Because the workbook saves in one web browser at a time, the course coordinator names one recorder, who keeps the group's copy and types for the group during and between sessions. Everyone else reads the same pages and keeps their own notes, on paper or in a document of their own, since the workbook in the recorder's browser holds the group's one copy. The submitted workbook is the record CWSP keeps, and the recorder receives a copy by email for the department.",
  "roles": [
-  "Recorder",
-  "Course coordinator",
-  "Course coordinator and recorder",
   "Instructor",
-  "Facilitator",
+  "Course coordinator",
   "Other"
  ],
  "record_source": "read from department, language program, and ESL documents at 31 universities (December 2026)",
  "schedule": {
-  "lit": "Before the first session.",
-  "base": "Before the first session.",
-  "policy": "Before the first session.",
-  "try": "Before the mapping session in January."
+  "lit": "As your artifact needs it.",
+  "base": "As your artifact needs it.",
+  "policy": "As your artifact needs it.",
+  "map": "As your artifact needs it.",
+  "lab": "As your artifact needs it.",
+  "try": "As your artifact needs it."
  },
  "default_program": "WLEN 101 and WLEN 201 (course outcomes)",
  "planned_programs": [
   "WLEN 101 and WLEN 201 (course outcomes)"
  ],
- "minimum_note": "To finish the workbook, the group completes the two course rows and the BA (2 outcomes). The MA rows are there for faculty who teach in it.",
+ "minimum_note": "Start from the row for the outcome your artifact serves, usually one of the two course rows at the top. The program rows are there for reference.",
  "program_notes": {
   "WLEN 101 and WLEN 201 (course outcomes)": "Enter one outcome from each common syllabus in the box under the first question. WLEN students write and speak in a language they are still acquiring, which is where translation and editing tools enter first."
  },
@@ -188,12 +190,12 @@
  "literacy": {
   "describe": "Translation tools and large language models predict likely text in a target language from parallel and monolingual corpora, which are deepest for widely written languages and thin for others. Describing them in the department's terms means naming the acts the courses ask of students (understanding a text, producing a message for a reader, speaking with someone, explaining a cultural difference) and saying which of those acts a tool performs on the page and which it leaves to the student.",
   "analyze": "The structural question in languages concerns whose language a tool reproduces. A model writes the standard variety its data favors, flattens regional and heritage varieties, and carries the cultural assumptions of its sources into a translation. For international students in WLEN courses, the same tools sit between a first language and English, and the analysis covers who is suspected of using them, since detectors misflag the writing of students working in an additional language.",
-  "decide": "Since the BA's outcomes set proficiency targets and WLEN students write and speak in a language still being acquired, a decision here concerns what counts as a student's own language. The group decides, outcome by outcome, where tools support practice and where graded work shows unassisted proficiency, and writes the reason in the department's terms (acquisition, proficiency, culture, the relationship between languages)."
+  "decide": "Since the BA's outcomes set proficiency targets and WLEN students write and speak in a language still being acquired, a decision here concerns what counts as a student's own language. For your artifact, decide where tools support practice and where graded work shows unassisted proficiency, and write the reason in the department's terms (acquisition, proficiency, culture, the relationship between languages)."
  },
- "policy_intro": "CWSP read the department-level record for world languages and ESL at 31 universities (land-grant institutions first, then NC State's official peers) on December 9, 2026, reading the language department or school, the basic language program where it posts its own pages, and the ESL or English for academic purposes unit, with every posted handbook, then the field's societies and the nearest departments outside the 31. For each document, the entry gives its scope and CWSP's reading of where its language breaks down, offered for the group to correct.",
+ "policy_intro": "CWSP read the department-level record for world languages and ESL at 31 universities (land-grant institutions first, then NC State's official peers) on December 9, 2026, reading the language department or school, the basic language program where it posts its own pages, and the ESL or English for academic purposes unit, with every posted handbook, then the field's societies and the nearest departments outside the 31. For each document, the entry gives its scope and CWSP's reading of where its language breaks down, offered for you to correct.",
  "policy_finding": "Four language departments or programs of 31 have a written AI rule, and three prohibit: Penn State's Spanish Basic Language Program bars online translators and AI tools in every course, Auburn's Spanish graduate handbook bars AI from all graded work, and Cornell's Romance Studies disqualifies applications using generative AI. Purdue's upper-level Japanese course disallows AI by default with exceptions, while Purdue's Spanish program builds AI feedback into its first two years, a practice described in a news article with no written rule. One ESL unit of ten read, Cornell's English Language Support Office, publishes a position, which makes the tools a subject students examine. ACTFL has issued no AI statement, TESOL calls for ethical integration and opposes displacing the teacher, and outside the 31 Memphis offers instructors two tiers with examples by course level.",
  "plain_finding": "Across 31 universities, four language programs have written about AI, three of them to prohibit it, and the rules treat translators and generative AI as one thing. One ESL office (Cornell) takes a position, and ACTFL has not, so the WLEN and language instructors decide how translation, editing, and generation tools differ for their students.",
- "policy_note": "Because the peer rules fold translation into AI, the group's first decision is whether its own statement does the same.",
+ "policy_note": "Because the peer rules fold translation into AI, the first decision for an artifact is whether it does the same.",
  "policy_minutes": 30,
  "policies": [
   {
@@ -332,5 +334,90 @@
  "folder_url": "https://drive.google.com/drive/folders/1nQY8QADCSJfoja6wSyPlaYCzsbxUY7Mp",
  "baseline_url": "https://docs.google.com/spreadsheets/d/1FMsfUDQvp9o0cFbXcEyVda14beE8AvPXZVbbXlGXzYE/edit",
  "worksheet_url": "",
- "corpus_url": "https://docs.google.com/spreadsheets/d/1Rf3TxL69lKtPRSxQZUX_egaa7y8ZIZ0tKPrSwH_ztow/edit"
+ "corpus_url": "https://docs.google.com/spreadsheets/d/1Rf3TxL69lKtPRSxQZUX_egaa7y8ZIZ0tKPrSwH_ztow/edit",
+ "start_note": "Anything typed here stays in your own browser, and nothing here needs submitting. To keep your notes with the artifact, select Copy my work to a Google Doc under Your progress and paste into a document of your own.",
+ "produces_html": "  <h2 id=\"produces\">What you produce</h2>\n  <p>Each instructor finishes one course artifact, built or revised with a decision about AI (use, limit, or refuse) and the reason for it, stated where students read it. CWSP prepared the example below from World Languages and Cultures to show one such decision, made for an outcome the courses serve:</p>\n  <table class=\"example\"><caption>One decision, as an illustration</caption><tbody>\n    <tr><th scope=\"row\">The outcome as the program wrote it</th><td>2a. Deliver written messages that reflect the content, context, accuracy, and discourse types expected at the Intermediate High ACTFL Proficiency Level of written communication in the target language.</td></tr>\n    <tr><th scope=\"row\">What was decided</th><td>Refuse (students do the work without AI)</td></tr>\n    <tr><th scope=\"row\">Why</th><td>Because outcome 2a certifies what a student produces in the language, graded writing for the outcome is done without translation or generation tools, and the course teaches students to use those tools critically in ungraded practice, where comparing their own sentence with a machine&#x27;s is part of learning.</td></tr>\n    <tr><th scope=\"row\">How the outcome reads now</th><td>Students will deliver written messages at the Intermediate High ACTFL level without translation or generation tools, and will explain how such tools differ from their own choices in the language.</td></tr>\n  </tbody></table>\n  <p>The fill-in frames in <a href=\"#products\">Part 5</a> (an assignment policy, a rubric criterion, a course statement) are there to borrow from as you write the artifact.</p>\n",
+ "saving_html": "  <p>Since each instructor works on one artifact, the parts serve as reference, and the four questions apply to the outcome your artifact serves.</p>\n  <details class=\"panel\"><summary>How saving works</summary><div class=\"panel-body\">\n    <p>Everything typed here stays in this browser until someone clears it. To continue on another computer, select Save and email me a link, and the link opens your notes as you left them.</p>\n  </div></details>",
+ "replace": [
+  [
+   "then answer the first three questions for each outcome in a session.",
+   "then answer the first three questions for the outcome your artifact serves."
+  ],
+  [
+   "<div><dt>Department head</dt><dd>The head of the unit, who convenes the group and names its recorder.</dd></div><div><dt>Recorder</dt><dd>The group member who keeps the unit&#x27;s copy of this workbook and types for the group.</dd></div>",
+   ""
+  ],
+  [
+   "The unit's recorder and others contributing to this copy",
+   "Others contributing to this copy"
+  ],
+  [
+   "which the AI + Communication instructors corrects wherever it misdescribes the field. Answers typed here stay in your own copy, and the recorder enters the group's answers in the recorder's copy.",
+   "which you correct wherever it misdescribes the field. Answers typed here stay in your own copy."
+  ],
+  [
+   "The exercise at the start of Part 4 gives the group evidence for this answer.",
+   "The exercise at the start of Part 4 gives evidence for this answer."
+  ],
+  [
+   "so the unit's own statement avoids the same problems.",
+   "so your artifact avoids the same problems."
+  ],
+  [
+   "so reading this part is enough for a session,",
+   "so reading this part is enough for most artifacts,"
+  ],
+  [
+   "Before mapping, each member tries one of their own assignments",
+   "Before mapping, try your artifact, or the assignment it belongs to,"
+  ],
+  [
+   "Since the recorder's copy holds one set of answers, each member keeps their own notes, on paper or in their own browser, and brings them to the mapping session. There the recorder enters below what the group found across its members, which becomes evidence for the column on what an AI tool does with the work.",
+   "Enter below what you found, which becomes evidence for the column on what an AI tool does with the work."
+  ],
+  [
+   "and it gives the group a view of the whole curriculum",
+   "and it gives a view of the whole curriculum"
+  ],
+  [
+   "In the January session, answer the first three questions for each outcome below. Do the first outcome together, with the facilitator, before dividing the rest. The Start from the worked example button copies the example's answers into any empty boxes, where the group rewrites them for the outcome at hand.",
+   "Answer the first three questions for the outcome your artifact serves. The Start from the worked example button copies the example's answers into any empty boxes, where you rewrite them for it."
+  ],
+  [
+   "In the Lab, the group answers the fourth question for each outcome:",
+   "In this part, answer the fourth question for the outcome your artifact serves:"
+  ],
+  [
+   "Your group's rows",
+   "Your rows"
+  ],
+  [
+   "The table gathers the group's map and decisions, one row per outcome, as the recorder enters them. Nothing needs copying anywhere, since the rows go to CWSP with the workbook when the recorder submits, and the recorder receives a copy by email.",
+   "The table gathers your map and decisions, one row per outcome, as you enter them."
+  ],
+  [
+   "Submit to CWSP</h2>",
+   "Send to CWSP, if you choose</h2>"
+  ],
+  [
+   "After the group submits, CWSP writes to the recorder to confirm the workbook arrived and to offer the group a follow-up meeting. CWSP also files the workbook in the record of the AI Writing and Speaking Studio, where it supports the unit's later work with CWSP. The department keeps the copy emailed to the recorder. With the permission below, CWSP draws on the workbook, without names, in its reports to CHASS and as an example for other units.",
+   "Sending your notes is optional. If you send them, CWSP writes back to confirm they arrived and files them in the record of the AI Writing and Speaking Studio. With the permission below, CWSP draws on them, without names, in its reports to CHASS and as examples for other instructors."
+  ],
+  [
+   "<dt>Lab</dt><dd>The AI Policy Lab sessions, where the group decides.",
+   "<dt>Lab</dt><dd>The AI Policy Lab sessions, where Accelerator groups decide, and Part 5 of this page."
+  ],
+  [
+   "Anything CWSP should know before the next session",
+   "Anything CWSP should know about your artifact"
+  ],
+  [
+   "In this workbook the AI + Communication instructors takes those outcomes one at a time and answers four questions about each:",
+   "For the outcome your artifact serves, answer four questions:"
+  ],
+  [
+   "the way the AI + Communication instructors will answer them for its own.",
+   "the way you answer them for your artifact."
+  ]
+ ]
 }
